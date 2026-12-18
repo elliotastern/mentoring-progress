@@ -678,6 +678,42 @@
         article h3 { font-size: 1.1rem; }
         article ul, article ol { padding-left: 1.25rem; }
       }
+      /* ---- Job type selector (role-filtered guides) ---- */
+      .role-picker {
+        position: sticky; top: 0; z-index: 5;
+        margin: -0.5rem 0 1.75rem; padding: 0.75rem 0.85rem;
+        background: #ffffffee; backdrop-filter: blur(6px);
+        border: 1px solid #d6d3d1; border-radius: 14px;
+        box-shadow: 0 6px 18px -12px #1c191766;
+        font-family: system-ui, sans-serif;
+      }
+      .role-picker-label { margin: 0 0 0.5rem; font-size: 0.85rem; font-weight: 650; color: #44403c; }
+      .role-picker-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+      .role-picker button {
+        font: inherit; font-size: 0.9rem; cursor: pointer;
+        padding: 0.4rem 0.8rem; border-radius: 999px;
+        border: 1px solid #d6d3d1; background: #fff; color: #292524;
+      }
+      .role-picker button:hover { border-color: #14b8a6; }
+      .role-picker button[aria-pressed="true"] {
+        background: #0f766e; border-color: #0f766e; color: #fff; font-weight: 600;
+      }
+      .role-picker-hint { margin: 0.5rem 0 0; font-size: 0.8rem; color: #78716c; }
+      .role-block > :last-child { margin-bottom: 1.05rem; }
+      article hr + h1, article hr + h2 { border-top: 0; padding-top: 0; margin-top: 0; }
+      article.has-role-picker :is(h1, h2, h3, h4) { scroll-margin-top: 8.5rem; }
+      article[data-role="da"] [data-roles]:not([data-roles~="da"]),
+      article[data-role="de"] [data-roles]:not([data-roles~="de"]),
+      article[data-role="ds"] [data-roles]:not([data-roles~="ds"]),
+      article[data-role="mle"] [data-roles]:not([data-roles~="mle"]) { display: none; }
+      @media (max-width: 640px) {
+        .role-picker { padding: 0.5rem 0.55rem; border-radius: 12px; margin-left: -0.3rem; margin-right: -0.3rem; }
+        .role-picker-label { margin-bottom: 0.35rem; font-size: 0.78rem; }
+        .role-picker-pills { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+        .role-picker-pills::-webkit-scrollbar { display: none; }
+        .role-picker button { flex: none; font-size: 0.84rem; padding: 0.35rem 0.7rem; }
+        .role-picker-hint { display: none; }
+      }
     </style>
   </head>
   <body>
@@ -2049,6 +2085,95 @@
         host.replaceWith(box);
       }
 
+      const GUIDE_ROLE_KEY = "guide_role_filter_v1";
+      const GUIDE_ROLES = [
+        { id: "all", label: "All job types" },
+        { id: "da", label: "Data Analyst" },
+        { id: "de", label: "Data Engineer" },
+        { id: "ds", label: "Data Scientist" },
+        { id: "mle", label: "ML Engineer" },
+      ];
+      const ROLE_CODE = {
+        DA: "da", DE: "de", DS: "ds", MLE: "mle",
+        "DATA ANALYST": "da", "DATA ENGINEER": "de", "DATA SCIENTIST": "ds",
+        "MACHINE LEARNING ENGINEER": "mle", "ML ENGINEER": "mle",
+      };
+
+      /** Lists can tag items inline, e.g. "Local UI - DE, DS, MLE". */
+      function tag_role_list_items(root) {
+        const name = "(?:DA|DE|DS|MLE|Data Analyst|Data Engineer|Data Scientist|Machine Learning Engineer|ML Engineer)";
+        const re = new RegExp(`\\s-\\s(${name}(?:\\s*(?:,|or|and)\\s*${name})*)\\s*$`);
+        for (const li of root.querySelectorAll("li")) {
+          let own = "";
+          for (const n of li.childNodes) {
+            if (n.nodeType === 1 && /^(UL|OL)$/.test(n.tagName)) break;
+            own += n.textContent;
+          }
+          const m = own.trim().match(re);
+          if (!m) continue;
+          const ids = m[1].split(/\s*(?:,|\bor\b|\band\b)\s*/).map((c) => ROLE_CODE[c.trim().toUpperCase()]).filter(Boolean);
+          if (ids.length) li.setAttribute("data-roles", ids.join(" "));
+        }
+      }
+
+      function default_guide_role() {
+        const url_role = new URLSearchParams(location.search).get("role");
+        if (GUIDE_ROLES.some((r) => r.id === url_role)) return { id: url_role, from: "link" };
+        try {
+          const saved = localStorage.getItem(GUIDE_ROLE_KEY);
+          if (GUIDE_ROLES.some((r) => r.id === saved)) return { id: saved, from: "saved" };
+        } catch {}
+        const session = guide_session();
+        if (session?.uid) {
+          const picked = selected_role_tracks(guide_load_progress(session.uid).answers || {});
+          const hit = picked.find((id) => ROLE_CODE[id.toUpperCase()]);
+          if (hit) return { id: hit, from: "target" };
+        }
+        return { id: "all", from: "default" };
+      }
+
+      function mount_role_selector(content) {
+        if (!content.querySelector("[data-roles]")) return;
+        content.classList.add("has-role-picker");
+        tag_role_list_items(content);
+        const bar = document.createElement("div");
+        bar.className = "role-picker";
+        bar.setAttribute("data-testid", "role-picker");
+        bar.innerHTML =
+          '<p class="role-picker-label" id="role-picker-label">Show steps for:</p>' +
+          '<div class="role-picker-pills" role="group" aria-labelledby="role-picker-label"></div>' +
+          '<p class="role-picker-hint"></p>';
+        const pills = bar.querySelector(".role-picker-pills");
+        const hint = bar.querySelector(".role-picker-hint");
+        function apply(id, from) {
+          if (id === "all") content.removeAttribute("data-role");
+          else content.setAttribute("data-role", id);
+          for (const b of pills.children) b.setAttribute("aria-pressed", String(b.dataset.role === id));
+          hint.textContent =
+            from === "target" ? "Picked from your Job Target. Tap another job type to switch."
+            : id === "all" ? "Showing every job type. Pick yours to hide the rest."
+            : "Only steps for this job type are shown.";
+        }
+        for (const r of GUIDE_ROLES) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.dataset.role = r.id;
+          b.textContent = r.label;
+          b.addEventListener("click", () => {
+            try { localStorage.setItem(GUIDE_ROLE_KEY, r.id); } catch {}
+            apply(r.id, "click");
+          });
+          pills.appendChild(b);
+        }
+        const first_h1 = content.querySelector(":scope > h1");
+        const intro = first_h1?.nextElementSibling;
+        if (intro && intro.tagName === "P") intro.after(bar);
+        else if (first_h1) first_h1.after(bar);
+        else content.prepend(bar);
+        const start = default_guide_role();
+        apply(start.id, start.from);
+      }
+
       fetch(doc)
         .then((r) => {
           if (!r.ok) throw new Error("Could not load " + doc);
@@ -2060,6 +2185,7 @@
           content.innerHTML = marked.parse(md);
           apply_html_heading_ids(content, heading_ids);
           mount_job_target(content);
+          mount_role_selector(content);
           mount_company_fit_writein(content);
           document.title = document.querySelector("article h1")?.textContent || doc;
           scroll_to_hash();

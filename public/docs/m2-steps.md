@@ -19,11 +19,11 @@ While these steps can seem tedious, they are essential we do them fully:
 - **Readme first** - It takes 12 seconds to make a first impression, this will be the first thing recruiters and hiring managers see, and they might not even see your code
 - **Always MVP**
 - **If you don’t have data, you don't have a project**
-## **Use the** cookie cutter structure **from Github (**[00 - Coding- Cookiecutter Data-Science Project Structure](https://docs.google.com/document/d/1PGYcNkDchiy_piS0xwT7wsf1GORUsUR3Rkii8vbc_UE/edit#heading=h.c9pbecihgfr2)**)**
+## Use the cookie cutter structure from GitHub ([00 - Coding- Cookiecutter Data-Science Project Structure](https://docs.google.com/document/d/1PGYcNkDchiy_piS0xwT7wsf1GORUsUR3Rkii8vbc_UE/edit#heading=h.c9pbecihgfr2))
 
-## **Invite elliotastern to the project on** Github
+## Invite elliotastern to the project on GitHub
 
-# **MVPs**
+# MVPs
 
 ## Assumptions
 
@@ -51,35 +51,56 @@ The example project predicts which sections of water pipes are at high risk of b
 
 If this example feels difficult or you want to review a simple project, here is a less complex housing price project: [BONUS: Simple Housing Example for ML Intuition](https://docs.google.com/document/d/1QC4FLcqLeBZGAfT6IWWZEDPpEI49yjc6QoUd4e5LPIk/edit)
 
-# **MVP 1: End-to-End Data Project Example**
+
+# MVP 1: End-to-End Data Project Example
 
 Timeline based on 10 - 20 hours per week
-—------------------------------------------------------------------------------------------------------------------
-## **Step 1:** Data Collection & Storage (~ 1-3 weeks)
+
+---
+
+## Step 1: Data Collection & Storage (~ 1-3 weeks)
 
 **Description:** Data collection is self-explanatory as this is the part of the process where we collect the data for our project.
+
 **Directions for all projects:**
+
 - **Remember Sample Size:** We want to ensure a sufficient sample size when we collect data. For a regression problem, 50 is the minimum amount of samples we want. For a classification problem, we want to ensure we have enough 20 samples for each class. For example, if we were predicting if credit card payments are fraud or not fraud, and 99% of the data is not fraud, we would need 20+ samples of fraud, which would require 2,000 samples.
-**Directions based on project type:**
-- For **Data Analysts 👨‍💻👩‍💻:** Get CSV of a data set (if the dataset exists, if not go MVP 2)
-- For **Data Engineers 👷👷‍♀️:** Data engineering requires multiple (2-3+) data sources. Merging different types of data is a plus—for example, both an API and web scraping.
-  - For web scraping projects, read this guide:[01 Data Collection- General Scraping Guide](https://docs.google.com/document/d/1K8O9qDXRUCMTcxSFThJedNYnudmD_Ik7-WcL5NDKiMc/edit?usp=sharing)
-- For API projects, read this [API Tutorial](https://realpython.com/python-api/).
-  - Definition of an API:
-  - An API is a way for two computer programs to talk to each other.
-- For **Data Scientists 👨‍🔬🧑‍🔬 and Machine Learning Engineers 🤖:** Collect data with API(s) and/or with web scraping
-- For web scraping projects, read this guide:[01 Data Collection- General Scraping Guide](https://docs.google.com/document/d/1K8O9qDXRUCMTcxSFThJedNYnudmD_Ik7-WcL5NDKiMc/edit?usp=sharing)
-- For API projects, read this [API Tutorial](https://realpython.com/python-api/).
-  - Definition of an API:
-  - An API is a way for two computer programs to talk to each other.
+
+<div class="role-block" data-roles="da">
+
+**Directions for Data Analysts 👨‍💻👩‍💻:**
+
+- Get CSV of a data set (if the dataset exists, if not go MVP 2)
+
+</div>
+
+<div class="role-block" data-roles="de">
+
+**Directions for Data Engineers 👷👷‍♀️:**
+
+- Data engineering requires multiple (2-3+) data sources. Merging different types of data is a plus—for example, both an API and web scraping.
+- For web scraping projects, read this guide: [01 Data Collection- General Scraping Guide](https://docs.google.com/document/d/1K8O9qDXRUCMTcxSFThJedNYnudmD_Ik7-WcL5NDKiMc/edit?usp=sharing)
+- For API projects, read this [API Tutorial](https://realpython.com/python-api/). An API is a way for two computer programs to talk to each other.
+
+</div>
+
+<div class="role-block" data-roles="ds mle">
+
+**Directions for Data Scientists 👨‍🔬🧑‍🔬 and Machine Learning Engineers 🤖:**
+
+- Collect data with API(s) and/or with web scraping
+- For web scraping projects, read this guide: [01 Data Collection- General Scraping Guide](https://docs.google.com/document/d/1K8O9qDXRUCMTcxSFThJedNYnudmD_Ik7-WcL5NDKiMc/edit?usp=sharing)
+- For API projects, read this [API Tutorial](https://realpython.com/python-api/). An API is a way for two computer programs to talk to each other.
+
+</div>
+
 **Example Project (Water Main Breaks) for Data Collecting for downloading off a website:**
 Downloaded from the site: [https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::water-main-breaks/about](https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::water-main-breaks/about)
 
 **Example Project (Bachelorette) finding a dataset on Kaggle:**
 [DA Bachelorette: 1 Get Data](https://docs.google.com/document/d/1EVHnysrMk34QMEYl_rXC87uSW0aKGrLbZB0z3AXJsko/edit?usp=sharing)
 
-—------------------------------------------------------------------------------------------------------------------
-## **Step 2: Data Cleaning** (~ 1-2 weeks)
+## Step 2: Data Cleaning (~ 1-2 weeks)
 
 **Description:** Data cleaning is cleaning our data to be easily analyzed, graphed, modeled, or any other calculation we wish to do.
 
@@ -152,11 +173,19 @@ Here are each of the steps to clean your data:
   - [Notebook Link](https://github.com/js3lliott/water-main-break-prediction-KW/blob/main/notebooks/03_feature_eng_preprocessing.ipynb)
 
 For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.datacamp.com/learn/courses/cleaning-data-in-python)
-**Directions for Data Engineers 👷👷‍♀️**
-- Use Python, not sql for data cleaning
-- Store in a local db (nosql or sql)
-—------------------------------------------------------------------------------------------------------------------
-## **Step 3: Exploratory data analysis (EDA)** ( ~ 1 week)
+
+<div class="role-block" data-roles="de">
+
+**Directions for Data Engineers 👷👷‍♀️:**
+
+- Use Python, not SQL for data cleaning
+- Store in a local db (NoSQL or SQL)
+
+</div>
+
+---
+
+## Step 3: Exploratory data analysis (EDA) (~ 1 week)
 
 **Description:** Exploratory Data Analysis (EDA) is the process of investigating data to uncover its main characteristics and patterns using statistical techniques and visualization tools. We want to display that we can use each of the major graphing libraries, Matplotlib, Seaborn, and Plotly to employers to show our robust skillset.
 
@@ -165,7 +194,10 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
 **Step 3.1:** Visualization Tips:
 - Read these tips for your graphs: [03 - Data Visualization- Tips](https://docs.google.com/document/d/13m02UJUIMwVP03LbBXlA7DjkEQ4D3BobKdgFnXxzr3g/edit?usp=sharing)
 
+<div class="role-block" data-roles="da ds mle">
+
 **Directions for Data Scientists 👨‍🔬🧑‍🔬, Machine Learning Engineers 🤖, and some Data Analysts 👨‍💻👩‍💻:**
+
 **Step 3.2:** Graphing (Use each 1+ of each graph with 7+ in total):
 - Matplotlib
   - [Matplotlib Documentation](https://matplotlib.org/stable/tutorials/introductory/quick_start.html)
@@ -181,12 +213,27 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
   - [Notebook Breakdown Link](https://docs.google.com/document/d/1DXCOPaLZ8SidU_wB1kTJZzNowsrZTPLAOPGrqU74oU0/edit?usp=sharing)
   - [Notebook Link](https://github.com/vlventure/Bachelor_Contestants/blob/main/Bachelor_Data_Final_2021.ipynb)
 
-**Directions for Data Engineers 👷👷‍♀️:**
-- Use Tableau or Power BI
-—------------------------------------------------------------------------------------------------------------------
-## **Step 4: Model Building** (~ 3 weeks)
+</div>
 
-*Data analysts 👨‍💻👩‍💻 and Data Engineers 👷👷‍♀️ can skip this section if they are not building a model.*
+<div class="role-block" data-roles="de">
+
+**Directions for Data Engineers 👷👷‍♀️:**
+
+- Use Tableau or Power BI
+
+</div>
+
+---
+
+## Step 4: Model Building (~ 3 weeks)
+
+<div class="role-block" data-roles="da de">
+
+> **Optional for your role.** Data Analysts and Data Engineers can skip this step unless they are building a model. Pick *All job types* above to see the model steps.
+
+</div>
+
+<div class="role-block" data-roles="ds mle">
 
 **Description:** In the data science process, Model Building is the step where we create a machine learning model to predict or classify outcomes based on input data. This involves the selection of an appropriate algorithm that fits the problem at hand, training this algorithm using a dataset, and then evaluating the model's performance using a separate test set. This cycle of training and evaluation is repeated, with tweaks made to the model parameters until it achieves a desirable level of accuracy, making it ready for deployment in real-world situations.
 **Directions:**
@@ -210,9 +257,20 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
   - [Notebook Link](https://github.com/js3lliott/water-main-break-prediction-KW/blob/main/notebooks/05_baseline_model.ipynb)
 **Step 4.4**: Hyper-Parameter Tuning (~ 0-1 weeks)
 - Tune the most accurate of the 3 algorithms as described in this [Tuning Tutorial](https://www.analyticsvidhya.com/blog/2022/02/a-comprehensive-guide-on-hyperparameter-tuning-and-its-techniques/)
-—------------------------------------------------------------------------------------------------------------------
-**Step 5: Deploy the Model** (~ 2-3 weeks)
-*Data analysts 👨‍💻👩‍💻 and Data Engineers 👷👷‍♀️ can skip this section if they are not building a model.*
+
+</div>
+
+---
+
+## Step 5: Deploy the Model (~ 2-3 weeks)
+
+<div class="role-block" data-roles="da de">
+
+> **Optional for your role.** Data Analysts and Data Engineers can skip this step unless they are building a model. Pick *All job types* above to see the model steps.
+
+</div>
+
+<div class="role-block" data-roles="ds mle">
 
 **Directions:**
 **Step 5.1 :** Create an Updating Dashboard
@@ -220,12 +278,18 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
 **Step 5.2:** Conclusions and Documentation (~ 1 week)
 - Create documentation, create your Github, post on a website [05 - How To Maximize Portfolio - Checklist](https://docs.google.com/document/d/1f83bDSRjLRDBPOyFt_3XsG1glgR05Qt1VwFx9L9ke84/edit#heading=h.s1j4hxx1s59)
 
+</div>
+
+---
+
 # MVP 2: Level Up
 
 ## Step 1: Data Collection & Storage
 
-Options:
-For Data analysts 👨‍💻👩‍💻:
+<div class="role-block" data-roles="da">
+
+**For Data Analysts 👨‍💻👩‍💻:**
+
 - If you are already using web scraping, you are done with this step
 - If you are already using an API, you are done with this step
 If you don’t have web scraping or an API, do 1 of the following:
@@ -237,19 +301,57 @@ If you don’t have web scraping or an API, do 1 of the following:
   - Guide: [01 - Data Collection- General Scraping Guide](https://docs.google.com/document/d/1K8O9qDXRUCMTcxSFThJedNYnudmD_Ik7-WcL5NDKiMc/edit)
   - Tutorial:  [API Tutorial](https://realpython.com/python-api/).
   - Definition of an API: An API is a way for two computer programs to talk to each other.
-**Step 2: Implementation**
-For Data Engineers **👷👷‍♀️**, Data Scientists👨‍🔬🧑‍🔬,and Machine Learning Engineers 🤖 :
+
+</div>
+
+<div class="role-block" data-roles="de ds mle">
+
+- Nothing extra for your role in this step.
+
+</div>
+
+## Step 2: Implementation
+
+<div class="role-block" data-roles="da">
+
+- Nothing extra for your role in this step.
+
+</div>
+
+<div class="role-block" data-roles="de ds mle">
+
+**For Data Engineers 👷👷‍♀️, Data Scientists 👨‍🔬🧑‍🔬, and Machine Learning Engineers 🤖:**
+
 - Functional Programming
   - Guide: [BONUS: Functional Programming](https://docs.google.com/document/d/1OUCkIRdP_gpZ4QNpptWUgMadwQG4doioPB4O3K-O2vo/edit?usp=sharing)
-For Data Scientists👨‍💻👩‍💻, and Machine Learning Engineers 🤖 :
+
+</div>
+
+<div class="role-block" data-roles="ds mle">
+
+**For Data Scientists 👨‍🔬🧑‍🔬 and Machine Learning Engineers 🤖:**
+
 - Experiment Tracking
   - Guide: [BONUS: Experiment Tracking](https://docs.google.com/document/d/1w4a1XNoLxLcTNaLQPBxAlXRVGwzzu9-Nsov3IZhlpGw/edit?usp=sharing)
 
+</div>
+
 ## Step 3: Deployment
 
-For Machine Learning Engineers🤖:
+<div class="role-block" data-roles="mle">
+
+**For Machine Learning Engineers 🤖:**
+
 - Containerization
   - Guide: [BONUS: Containerization](https://docs.google.com/document/d/1_p2JVA2qA2xoQhfeogSnI5ycRZNg5Fe6-wOSb1So_Nk/edit?usp=sharing)
+
+</div>
+
+<div class="role-block" data-roles="da de ds">
+
+- Nothing extra for your role in this step.
+
+</div>
 
 ## Step 4: Marketing & UX Progression
 
@@ -261,20 +363,36 @@ Linkedin Feature Section:
 - Short README overview (talk through the whole project in writing)
 - Add the link to the project's GitHub or website
 - (Optional - recommended) Create a post about it, a great example is an **Example by** [Mireille Nehme](https://www.linkedin.com/in/mireille-nehme?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAtt7eIBAtbgajMhZBXw195zNPJBECaVRZU&lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3BaQFbOIRhQ6evEAY3oVebkQ%3D%3D) ([View Post Here](https://www.linkedin.com/posts/mireille-nehme_careerdevelopment-datascience-dataanalysis-activity-7090684832908804096-vegn?utm_source=share&utm_medium=member_desktop)) - You can learn more information about connect in [module 3 Content Creation doc](https://docs.google.com/document/d/1Ni3wlGlOfnjbH9es_mQ1uvRDMbulZdy96LPJto41YXw/edit?usp=sharing)
-—------------------------------------------------------------------------------------------------------------------
+
+---
+
 # MVP 3: Intermediate
 
-## **Step 1:** Data Collection & Storage
+## Step 1: Data Collection & Storage
 
-For Data analysts 👨‍💻👩‍💻:
+<div class="role-block" data-roles="da">
+
+**For Data Analysts 👨‍💻👩‍💻:**
+
 - If you are already using web scraping, you are done with this step
 - If you are already using an API, you are done with this step
-For Data Engineers **👷👷‍♀️,** Data Scientists 👨‍🔬🧑‍🔬, and Machine Learning Engineers:
+
+</div>
+
+<div class="role-block" data-roles="de ds mle">
+
+**For Data Engineers 👷👷‍♀️, Data Scientists 👨‍🔬🧑‍🔬, and Machine Learning Engineers 🤖:**
+
 - Create DB and store data in DB
+
+</div>
 
 ## Step 2: Implementation
 
-For Data Engineers **👷👷‍♀️** and Machine Learning Engineers:
+<div class="role-block" data-roles="de mle">
+
+**For Data Engineers 👷👷‍♀️ and Machine Learning Engineers 🤖:**
+
 - Object Oriented Programming:
   - Guide: [BONUS: Object Oriented Programming](https://docs.google.com/document/d/103RAIfLSkKbxgshj3HsAWcySE_z9275yHFwq4tghRGE/edit?usp=sharing)
   - More reading:
@@ -283,21 +401,51 @@ For Data Engineers **👷👷‍♀️** and Machine Learning Engineers:
 - Modular Programming
   - Guide: [00 Coding- Modular Programming](https://docs.google.com/document/d/1AkmF0O5wCSxgo73GRaUOn09lKqvDtw1wx5JfH6cwL8Y/edit?usp=sharing)
 
+</div>
+
+<div class="role-block" data-roles="da ds">
+
+- Nothing extra for your role in this step.
+
+</div>
+
 ## Step 3: Deployment
 
-For Data Analysts **👨‍💻👩‍💻**:
+<div class="role-block" data-roles="da">
+
+**For Data Analysts 👨‍💻👩‍💻:**
+
 - Create an Updating Dashboard
   - Follow this Guide:  [05 Data Visualization- Creating an Updating Dashboard](https://docs.google.com/document/d/1LF0Kce_i23ayRgQEkgoI-RW__EaYudcLP_RhgfYGYTw/edit?usp=sharing)
-For Data Scientists 👨‍🔬🧑‍🔬 :
+
+</div>
+
+<div class="role-block" data-roles="ds">
+
+**For Data Scientists 👨‍🔬🧑‍🔬:**
+
 - Containerization
   - Follow this Guide: [BONUS: Containerization](https://docs.google.com/document/d/1_p2JVA2qA2xoQhfeogSnI5ycRZNg5Fe6-wOSb1So_Nk/edit?usp=sharing)
 
-For ML Engineers:
+</div>
+
+<div class="role-block" data-roles="mle">
+
+**For Machine Learning Engineers 🤖:**
+
 - CICD (GitHub Actions)
   - Follow this Guide: [BONUS: CICD](https://docs.google.com/document/d/1HbgeXrtgjwR_QU2UzhegBUdzOYfX6Bebdu44HBXMUjc/edit?usp=sharing)
 - Microservices
   - Follow this Guide: [BONUS: Microservices](https://docs.google.com/document/d/1oHhsXVeKmD5rBSx4wrQJRPya-B4Vedpug8zPybfxmfc/edit)
   - More reading: [A Data Scientist’s Introduction to Microservices | by Chetana Didugu](https://towardsdatascience.com/a-data-scientists-introduction-to-microservices-7772d356fe4d)
+
+</div>
+
+<div class="role-block" data-roles="de">
+
+- Nothing extra for your role in this step.
+
+</div>
 
 ## Step 4: Marketing & UX Progression
 
@@ -305,24 +453,73 @@ For ML Engineers:
 - Website/hosted
 - Business Report - [View this lesson](https://docs.google.com/document/d/14AIKrhb7kVAzQePrRKOCcgm92hx4oiIUHwQOCY_vXcE/edit?usp=sharing) to create one
 
-—------------------------------------------------------------------------------------------------------------------
+---
+
 # MVPs Per Data Role
 
 ## High-Level MVP Per Data Role Table
 
-We will have a high-level table for you to review with more details explaining each MVP per the 4 main roles in Data Analyst, Data Engineer **👷👷‍♀️** , Data Scientist​​👨‍🔬🧑‍🔬 , Machine Learning Engineers 🤖
+What each MVP looks like for your role. Details for each column are in the progression sections below.
 
-|  | Data Analyst; 👨‍💻👩‍💻 | Data Engineer; 👷👷‍♀️ | Data Scientist; 👨‍🔬🧑‍🔬 | Machine Learning Engineer 🤖 |
+<div class="role-block" data-roles="da">
+
+### Data Analyst 👨‍💻👩‍💻
+
+| | Data Collection & Storage | Implementation | Deployment | Marketing & UX |
 | --- | --- | --- | --- | --- |
-| MVP 1 | Data Collection & Storage: ; Manual download (ie CSV, images, etc); ; Implementation: ; Notebooks; ; Deployment: ; ; ; Marketing & UX; Basic information with; Tableau or Power BI; ; | Data Collection & Storage: ; Manual download (ie CSV, images, etc); ; Implementation: ; Organized Notebooks; ; Deployment: ; Local (Storage); ; Marketing & UX ; Basic information with; Tableau or Power BI; ; | Data Collection & Storage: ; Manual download (ie CSV, images, etc); ; Implementation:; Notebooks; ; ; Deployment:; Local (Endpoint); ; Marketing & UX ; Basic information | Data Collection & Storage:; Manual download (ie CSV, images, etc); ; Implementation:; Organized Notebooks ; ; Deployment:; Local (Endpoint & Storage); ; Marketing & UX: ; Basic information |
-| MVP 2 | Data Collection & Storage: ; Automation; Automation to Local DB; ; ; Implementation: ; ; ; Deployment: ; ; Marketing & UX: ; Story; ; | Data Collection & Storage:; Automation with; Multiple data sources; ; Implementation: ; Scripts; ; Deployment: ; Hosted (Storage); ; Marketing & UX: ; Story; | Data Collection & Storage:; Automation; ; Implementation:; Organized Notebooks; ; Deployment:; Hosted (Model); ; Marketing & UX: ; Story; | Data Collection & Storage:; Automation; ; Implementation:; Scripts; ; Deployment:; Hosted (Storage & Model); ; Marketing & UX: ; Story |
-| MVP 3 | Data Collection & Storage: ; Automation to Local DB; ; Implementation: ; ; ; Deployment:; Hosted Dashboard; ; Marketing & UX: ; Presentation | Data Collection & Storage:; Automation to hosted DB; ; Implementation: ; Modular Programming; ; Deployment: ; Scalable (DataOps & DevOps); ; Marketing & UX: ; Presentation; | Data Collection & Storage: ; Automation to Local DB; ; Implementation:; Scripts; ; Deployment:; Production; ; Marketing & UX: ; Presentation; | Data Collection & Storage:; Automation to DB (Local); ; Implementation: ; Modular Programming; ; Deployment: ; Production; ; Marketing & UX: ; Presentation |
-| MVP 4 | Data Collection & Storage:; Automation to hosted DB; ; Implementation:; web dev frameworks; Pipeline (ETL); ; Deployment:; ; Marketing & UX ; Public; | Data Collection & Storage:; Automation (optimized) to hosted DB ; ; Implementation: ; Application; ; Deployment: ; ; ; Marketing & UX ; Public | Data Collection & Storage:; Automation to hosted DB; ; Implementation:; Modular Programming; ; Deployment:; Scalable (MLOps); ; Marketing & UX ; Public | Data Collection & Storage:; Automation to hosted DB; ; Implementation: ; Application; ; Deployment: ; Scalable (MLOps); ; Marketing & UX ; Public |
-| MVP 5 | Data Collection & Storage:; Automation in Cloud; ; Implementation:; ; Deployment:; ; Marketing & UX ; Personal Brand; | Data Collection & Storage:; Automation in Cloud; ; Implementation:; Product; ; Deployment:; Cloud hosted; ; Marketing & UX ; Personal Brand | Data Collection & Storage:; Automation in Cloud; ; Implementation: ; Application; ; Deployment: ; Cloud hosted; ; Marketing & UX ; Personal Brand | Data Collection & Storage:; Automation in Cloud; ; Implementation: ; Product; ; Deployment: ; Cloud hosted; ; Marketing & UX ; Personal Brand |
+| **MVP 1** | Manual download (ie CSV, images, etc) | Notebooks | — | Basic information with Tableau or Power BI |
+| **MVP 2** | Automation to Local DB | — | — | Story |
+| **MVP 3** | Automation to Local DB | — | Hosted Dashboard | Presentation |
+| **MVP 4** | Automation to hosted DB | web dev frameworks, Pipeline (ETL) | — | Public |
+| **MVP 5** | Automation in Cloud | — | — | Personal Brand |
+
+</div>
+
+<div class="role-block" data-roles="de">
+
+### Data Engineer 👷👷‍♀️
+
+| | Data Collection & Storage | Implementation | Deployment | Marketing & UX |
+| --- | --- | --- | --- | --- |
+| **MVP 1** | Manual download (ie CSV, images, etc) | Organized Notebooks | Local (Storage) | Basic information with Tableau or Power BI |
+| **MVP 2** | Automation with Multiple data sources | Scripts | Hosted (Storage) | Story |
+| **MVP 3** | Automation to hosted DB | Modular Programming | Scalable (DataOps & DevOps) | Presentation |
+| **MVP 4** | Automation (optimized) to hosted DB | Application | — | Public |
+| **MVP 5** | Automation in Cloud | Product | Cloud hosted | Personal Brand |
+
+</div>
+
+<div class="role-block" data-roles="ds">
+
+### Data Scientist 👨‍🔬🧑‍🔬
+
+| | Data Collection & Storage | Implementation | Deployment | Marketing & UX |
+| --- | --- | --- | --- | --- |
+| **MVP 1** | Manual download (ie CSV, images, etc) | Notebooks | Local (Endpoint) | Basic information |
+| **MVP 2** | Automation | Organized Notebooks | Hosted (Model) | Story |
+| **MVP 3** | Automation to Local DB | Scripts | Production | Presentation |
+| **MVP 4** | Automation to hosted DB | Modular Programming | Scalable (MLOps) | Public |
+| **MVP 5** | Automation in Cloud | Application | Cloud hosted | Personal Brand |
+
+</div>
+
+<div class="role-block" data-roles="mle">
+
+### Machine Learning Engineer 🤖
+
+| | Data Collection & Storage | Implementation | Deployment | Marketing & UX |
+| --- | --- | --- | --- | --- |
+| **MVP 1** | Manual download (ie CSV, images, etc) | Organized Notebooks | Local (Endpoint & Storage) | Basic information |
+| **MVP 2** | Automation | Scripts | Hosted (Storage & Model) | Story |
+| **MVP 3** | Automation to DB (Local) | Modular Programming | Production | Presentation |
+| **MVP 4** | Automation to hosted DB | Application | Scalable (MLOps) | Public |
+| **MVP 5** | Automation in Cloud | Product | Cloud hosted | Personal Brand |
+
+</div>
 
 ## Data Collection & Storage Progression
 
-Back to Table
+[↑ Back to table](#high-level-mvp-per-data-role-table)
 - Manual download (ie CSV, images, etc.)
 - Automation
   - web scraping, manually call API, and/or script to download csv
@@ -339,7 +536,7 @@ Back to Table
 
 ## Implementation Progression
 
-Back to Table
+[↑ Back to table](#high-level-mvp-per-data-role-table)
 - Notebooks
   - Cookie cutter
   - Start learning [BONUS: Clean Python code](https://docs.google.com/document/d/1RdsgmdO0CFamrP9bn09Dp0JmrWVhezfYyGXI6NJ28qc/edit?usp=sharing)
@@ -369,9 +566,11 @@ Back to Table
   - Unit Testing / Test Driven Developement (TDD)
   - Packaged & Published
 
+<div class="role-block" data-roles="de ds mle">
+
 ## ML Deployment Progression - DE, DS, MLE
 
-Back to Table
+[↑ Back to table](#high-level-mvp-per-data-role-table)
 - Local
   - Endpoint - DS, MLE
   - Storage - DE, DS, MLE
@@ -396,11 +595,13 @@ Back to Table
   - **ModelOps** - An automated method of going from experiment to production - DS or MLE
   - **Continuous Training (CT)** - Models in experiments that are accepted should be automatically passed and trained seamlessly to pass to production automatically
   - **Continuous Monitoring (CM)** - When the model is in production
-- **Cloud Hosted -** under construction
+- **Cloud Hosted** - under construction
+
+</div>
 
 ## Marketing & UI/UX Progression
 
-Back to Table
+[↑ Back to table](#high-level-mvp-per-data-role-table)
 
 - Basic information
   - Readme
