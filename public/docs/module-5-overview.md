@@ -12,7 +12,7 @@
   </div>
 </aside>
 
-## **Overview: **What this module is about
+## **Overview:** What this module is about
 
 - The mindset for interviews
 - How To Prepare For An Interview
@@ -20,7 +20,7 @@
 - What To Do Post-Interview‌
 - What To Do Post-Rejection
 
-## **Takeaways: **After you complete this module you should…
+## **Takeaways:** After you complete this module you should…
 
 - Understand what the interviewer is looking for
 - Understand how to answer the for most common questions (with a template)

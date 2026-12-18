@@ -34,15 +34,15 @@ If we are struggling with easy, that’s great we found something we need to imp
 
 I would suggest spending some time each day to learn more about Python or coding to work our way up to the challenges. I still do this every day.
 
-**NOTE: **View [Learning paths](https://docs.google.com/document/u/0/d/1bol1mA3OLtGlHrRPHwZHYeSDEQEW6l8ZUNvhtT4WaGo/edit) for more info
+**NOTE:** View [Learning paths](https://docs.google.com/document/u/0/d/1bol1mA3OLtGlHrRPHwZHYeSDEQEW6l8ZUNvhtT4WaGo/edit) for more info
 
 I know these assessments may seem pointless to do when you feel like you still have lots of “data science” concepts to learn and I get that, I felt the same. The mind shift that helped me was not focusing on passing but if I learned something instead. You can always learn something from your failures (even if that includes looking at the answer).
 
-One comment I want to add is that the data science interview testing standards are still not perfect and sometimes the tests are not really a fair representation of the work you do.  **NOTE**: Any question that says, you “have” to do it this way or you can’t use libraries or Python tricks is more tailored to developers or software engineers, but you can think of those questions as learning more about the fundamentals of coding.
+One comment I want to add is that the data science interview testing standards are still not perfect and sometimes the tests are not really a fair representation of the work you do. **NOTE**: Any question that says, you “have” to do it this way or you can’t use libraries or Python tricks is more tailored to developers or software engineers, but you can think of those questions as learning more about the fundamentals of coding.
 
 If you wanted to practice your coding while learning data science too I would do the data science-based coding assessments.
 
-**WHERE?**  There are many places to do challenges. These are my top 3, see the link for my reasons.
+**WHERE?** There are many places to do challenges. These are my top 3, see the link for my reasons.
 
 My personal preferences:
 - [Hackerrank](https://www.hackerrank.com/) - I prefer this and there are certificates you can add to your LinkedIn/Resume (2 birds, one stone) It also has data science-related topics.
@@ -52,11 +52,11 @@ Any of these are great choices, remember every little step is one step closer to
 
 BONUS: Here is a great [article](https://medium.com/@aryannayakk/one-year-of-consistent-leetcoding-everyday-5d070d1c590a) about making Leetcode a consistent habit.
 
-**NOTE: **These coding assessments appear in the more coding-heavy positions, such as Machine Learning Engineer, Data Engineer, MLOps Engineer and the bigger companies for data scientist roles.
+**NOTE:** These coding assessments appear in the more coding-heavy positions, such as Machine Learning Engineer, Data Engineer, MLOps Engineer and the bigger companies for data scientist roles.
 
-**(IMPORTANT) NOTE: **I created a video on what to do after you solve the question - see the written notes in this guide
+**(IMPORTANT) NOTE:** I created a video on what to do after you solve the question - see the written notes in this guide
 
-**GOAL:**  I highly suggest starting this on day one of the mentorship and continuing this every day.
+**GOAL:** I highly suggest starting this on day one of the mentorship and continuing this every day.
 
 ## Keeping Track Of Your Struggles Or Problems
 
@@ -65,13 +65,13 @@ BONUS: Here is a great [article](https://medium.com/@aryannayakk/one-year-of-con
 - “When do I do this?”
   - Practicing coding assessments
   - When you are learning something
-  - Issues in your project** **
+  - Issues in your project 
   - This will provide you with more information to talk to employers about what challenges you faced and how you solved them.
   - Every project will have bumps in the road and it is important what caused those problems.
 - This will also keep a record of how far you have gone on your journey. This is great because often we can’t always directly see the results of the hard work we are putting in
-- Suggestion: **Have a Jupyter Notebook (similar to [python_notes](https://drive.google.com/file/d/1hfz9cElpWLQ-5vVqwf0IQOPtR_x-Kyr4/view?usp=sharing)) for your struggles/problems/learnings.
+- **Suggestion:** Have a Jupyter Notebook (similar to [python_notes](https://drive.google.com/file/d/1hfz9cElpWLQ-5vVqwf0IQOPtR_x-Kyr4/view?usp=sharing)) for your struggles/problems/learnings.
 
-**GOAL: **Fail and learn from it every day! :)
+**GOAL:** Fail and learn from it every day! :)
 
 ## Explaining the Complex in Layman
 
@@ -164,7 +164,7 @@ Suggested Extensions to install:
 
 ## **Practicing Screening/Behaviour Interview Questions (Suggested Start: Week 5)**
 
-**This will be **[discussed in Module 5](https://docs.google.com/document/d/1IOQ1smQLmFEX9Sn29WkKKqEGO8Whrr19xSbowaXqIW8/edit?usp=sharing)
+**This will be** [discussed in Module 5](https://docs.google.com/document/d/1IOQ1smQLmFEX9Sn29WkKKqEGO8Whrr19xSbowaXqIW8/edit?usp=sharing)
 - Practice each day
 - Do this when you are doing mindless things (E.g. dishes, laundry, etc)
 
@@ -184,7 +184,7 @@ Suggested Extensions to install:
 - Record it on [Interview Warmup - Grow with Google](https://grow.google/certificates/interview-warmup/) and get feedback (save that feedback in your interview [script document](https://docs.google.com/document/u/0/d/1VxfE474N5r-2PGtqhD5zVkOcIulBHQ7CT0fB-q3nOes/edit))
 - (Optional) Send the video to a mentor for additional feedback
 
-**GOAL: **Practice 10 mins a day. If you spend 6 days (one for each step) for ten mins, you will feel much more confident and you won't just memorize it.
+**GOAL:** Practice 10 mins a day. If you spend 6 days (one for each step) for ten mins, you will feel much more confident and you won't just memorize it.
 
 ## BONUS: Interest Outside of Courses
 
@@ -204,7 +204,7 @@ Remember, just learning or watching it won’t help you in the long run, you mus
 
 It is easy to get overwhelmed so if you feel like that, take a step back and ask yourself “Why do I feel overwhelmed and what can I do right now to not feel like this?” and see if you can find a solution to it.
 
-**TIP: **Follow influencers in the domain, field, industry or sector you’re passionate about on social media or email newsletters
+**TIP:** Follow influencers in the domain, field, industry or sector you’re passionate about on social media or email newsletters
 
 “How do I stay up to date?”
 
@@ -249,7 +249,7 @@ Each topic will be learnt and discussed more in this mentorship.
 - Git push - you should’ve now added your notebook to your remote git repo, to check, go to GitHub in the private repo and now you should see the notebook file
 - Now review the example [.ipynb file](https://drive.google.com/file/d/1hfz9cElpWLQ-5vVqwf0IQOPtR_x-Kyr4/view?usp=sharing) to see how to take notes. This is what you want to do with your notebook that you just added to GitHub, write notes, write your struggles, write code snippets, and write coding challenges.
 
-**GOAL:** If you are new to git, **commit **and **push **once per day, if you are experienced with git, **commit **and **push **for independent tasks
+**GOAL:** If you are new to git, **commit** and **push** once per day, if you are experienced with git, **commit** and **push** for independent tasks
 
 This will help you:
 

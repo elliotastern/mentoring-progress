@@ -4,9 +4,9 @@
 
 - Start with the written Module 3 overview and portfolio checklists below.
 
-- Install **[Grammar Checker and Writing App](https://chrome.google.com/webstore/detail/grammarly-grammar-checker/kbfnbcaeplbcioakkpcpgfkobkghlhen)** Chrome extension. **
+- **Install** [Grammar Checker and Writing App](https://chrome.google.com/webstore/detail/grammarly-grammar-checker/kbfnbcaeplbcioakkpcpgfkobkghlhen) **Chrome extension.** 
 
-- (BONUS) I highly suggest bookmarking **[Hemingway Editor](https://hemingwayapp.com/)**, which grades your writing and informs you of confusing sentences. **
+- **(BONUS) I highly suggest bookmarking** [Hemingway Editor](https://hemingwayapp.com/)**, which grades your writing and informs you of confusing sentences.** 
 
 ## Overview: What this module is about
 

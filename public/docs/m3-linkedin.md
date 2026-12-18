@@ -19,7 +19,7 @@
 
 # “But why would I maximize my LinkedIn?”
 
-If you have a **Complete Profile** then there is **more info about you** which means the **more your profile shows up in search/suggestions, **the more LinkedIn’s algorithm will find **similarities for potential connections** which leads to **higher odds** of:
+If you have a **Complete Profile** then there is **more info about you** which means the **more your profile shows up in search/suggestions,** the more LinkedIn’s algorithm will find **similarities for potential connections** which leads to **higher odds** of:
 - Referrals
 - Recruiters
 - Clients
@@ -59,7 +59,7 @@ They won't help you rebuild it when you're let go.
 
 - Maximizing the words/text/space
 - Concise and clear sentences
-- Detailed descriptions -  **how **you solved a problem not just what you did to solve a problem
+- Detailed descriptions - **how** you solved a problem not just what you did to solve a problem
 - Adding value to your product (you) and your brand (what you have accomplished)
 - Eliminate duplicate information
 
@@ -74,7 +74,7 @@ This is how you do it:
 - Save as PDF into your mentor folder: {NAME} > 01 - Resume + Cover Letter
 # LinkedIn Profile - Checklist
 
-- Picture **
+- **Picture**
   - Should be 80% of your shoulders and above
   - There was a study (I think by Harvard) that showed how a smile in your profile picture brings more traffic to your page because it makes people feel welcome and want to work with you. Thus, I highly suggest your picture has a smile.
   - The picture should be within 2 years of yourself (so they say)
@@ -82,12 +82,12 @@ This is how you do it:
   - Looking straight into the camera
   - Ideally Professional
   - Choose Option “All LinkedIn Members” Or “Public” to allow search engines to find your profile easier
-- Header Picture (Max 10 mins - Don’t overthink this)**
+- **Header Picture (Max 10 mins - Don’t overthink this)**
   - This is free space to add more words as there is a maximum amount of letters that can be used in every other section
   - Quotes or your values are great as they tell others who you are as a person
 The best example I have seen:
 
-- Headline - Use **[Free LinkedIn Headline Analyzer](https://cultivatedculture.com/headline-analyzer/)** **
+- **Headline - Use** [Free LinkedIn Headline Analyzer](https://cultivatedculture.com/headline-analyzer/) 
   - Uncheck “Show current Company in my intro” (unless big company)
   - Uncheck “Show education in my intro” (Unless top tier)
   - Affirmative words
@@ -104,20 +104,20 @@ The best example I have seen:
 - I Teach People How To Land Amazing Jobs Without Applying Online // Need Help With Your Job Search? Text Me 👉 201-479-9511
   - You Don't Need a New Resume, You Need a Better Story 🍊 | Career Strategist featured on ABC, Bloomberg, Wall Street Journal | Creator of Self Made Millennial | Career & Job Search Coach | LinkedIn Trainer
   - Data Scientist | Python, R, Tableau | I help Hospitals Use Big Data To Reduce Readmission Rates By 37%
-- “Open to”**
+- **“Open to”**
 This section is **very important!** There are two modes, one that the public can see and one only that recruiters can see.
 This mode should **ALWAYS BE ON** even if you are not currently looking for a position! Why? Because when your profile is optimized enough you won’t ever have to apply again, recruiters or hiring managers will just come to you. Then even if a position doesn’t interest you, it’s a great live practice for interviews and negotiations. Which will lead to you feeling more comfortable with those stages later on when you are looking for a position and actually like a position. But also if you can guarantee 100% that your employer will never 1) Go out of business 2) Lay you off 3) fire you 4) not value you and 5) be unsatisfied with the employer then fine you have convinced me and you can turn it off :)
-- About section - **Think of this as your cover letter or the summary in your Resume but less formal
+- **About section -** Think of this as your cover letter or the summary in your Resume but less formal
   - What to include:
-  - Catchy Opening sentence - **if your one-liner is not in your header, put it here
-  - Summary of previous experience ** - Add as many keywords to hit the SEO and human-readable. It’s great to include 3-5 of your greatest highlights
-  - Brand yourself - **What makes you special/stand out (ie “The Bee Guy)
-  - Outside Work **- Show your true self, add your interests, and show your personality, mindset, goals, or values. People want to work with whom they get along with.
-  - End with a CTA - **A call to action (CTA) (ie “If you are looking for more info you can email at ____, looking forward to collaborating)
+  - **Catchy Opening sentence -** if your one-liner is not in your header, put it here
+  - **Summary of previous experience** - Add as many keywords to hit the SEO and human-readable. It’s great to include 3-5 of your greatest highlights
+  - **Brand yourself -** What makes you special/stand out (ie “The Bee Guy)
+  - **Outside Work** - Show your true self, add your interests, and show your personality, mindset, goals, or values. People want to work with whom they get along with.
+  - **End with a CTA -** A call to action (CTA) (ie “If you are looking for more info you can email at ____, looking forward to collaborating)
   - Format
   - You have 2600 characters, make them count!
   - Don’t do long paragraphs, no one likes reading long texts
-- Feature Section **
+- **Feature Section**
   - Most impressive links
   - Publications
   - Blogs/posts
@@ -127,22 +127,22 @@ This mode should **ALWAYS BE ON** even if you are not currently looking for a po
   - Add the Name of the project - catchy if you can
   - Add a description just like in your README
   - Screenshot a visualization that’s in your project then put it as the thumbnail
-  - (Optional - recommended) Create a post about it, a great example is an **Example by **[Mireille Nehme](https://www.linkedin.com/in/mireille-nehme?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAtt7eIBAtbgajMhZBXw195zNPJBECaVRZU&lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3BaQFbOIRhQ6evEAY3oVebkQ%3D%3D) ([View Post Here](https://www.linkedin.com/posts/mireille-nehme_careerdevelopment-datascience-dataanalysis-activity-7090684832908804096-vegn?utm_source=share&utm_medium=member_desktop)) - You can learn more information about connect in [module 3 Content Creation doc](https://docs.google.com/document/d/1Ni3wlGlOfnjbH9es_mQ1uvRDMbulZdy96LPJto41YXw/edit?usp=sharing)
+  - (Optional - recommended) Create a post about it, a great example is an **Example by** [Mireille Nehme](https://www.linkedin.com/in/mireille-nehme?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAtt7eIBAtbgajMhZBXw195zNPJBECaVRZU&lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3BaQFbOIRhQ6evEAY3oVebkQ%3D%3D) ([View Post Here](https://www.linkedin.com/posts/mireille-nehme_careerdevelopment-datascience-dataanalysis-activity-7090684832908804096-vegn?utm_source=share&utm_medium=member_desktop)) - You can learn more information about connect in [module 3 Content Creation doc](https://docs.google.com/document/d/1Ni3wlGlOfnjbH9es_mQ1uvRDMbulZdy96LPJto41YXw/edit?usp=sharing)
   - Resume
   - Products
   - Awards
   - Calendar links
-- Projects**
+- **Projects**
   - Add in-progress projects
   - At most 4 bullets for each position/project (unless you have only 1 project/experience)
-  - Every sentence must have what **you **did ** why **and a **“So what”** (Review: [03 - How To Measure Impact](https://docs.google.com/document/d/1c_-GUG9nEFxvq7yt7zZJtOcroiEVdsH0wlJs8bviDPM/edit?usp=sharing))
+  - Every sentence must have what **you** did **why** and a **“So what”** (Review: [03 - How To Measure Impact](https://docs.google.com/document/d/1c_-GUG9nEFxvq7yt7zZJtOcroiEVdsH0wlJs8bviDPM/edit?usp=sharing))
   - No two bullets in the same position/project can start with the same verb to start the bullet
   - Show the tools or techniques you used
   - Add a “Tech Stack:” at the bottom to list the languages/packages/libraries/frameworks/software/etc. This will give the reader a short clear explanation of what you used in the project
   - Example: “Tech Stack: Python, Git, Tensorflow, PostgreSQL, Docker, AirFlow, MLFlow”
-- Connections**:
-  - “Network, Network, Network” =>  the goal is 500+ **meaningful **connections
-  - (**Side Note**:  I had to add this “meaningful” comment because I had a mentee who got 500+ connections in less than 3 weeks haha and there is no way you can make 500+ meaningful connections in 3 weeks lol, you know who you are haha)
+- **Connections**:
+  - “Network, Network, Network” => the goal is 500+ **meaningful** connections
+  - (**Side Note**: I had to add this “meaningful” comment because I had a mentee who got 500+ connections in less than 3 weeks haha and there is no way you can make 500+ meaningful connections in 3 weeks lol, you know who you are haha)
   - “Who to Add”
   - Classmates
   - Influencers
@@ -150,31 +150,31 @@ This mode should **ALWAYS BE ON** even if you are not currently looking for a po
   - Motivators
   - Recruiters
   - People you met at conferences
-  - TIP: **Every connection request you send, should have a **meaningful **message that is towards the other person not for your own reasons. If someone sends you a connection with no message, start the conversation. “Thanks for connecting, you have a very interesting background…” then you can add a question for your sake (E.g. “how did you find the change from academia to industry?”, “what sparked your interest in connecting with me?”
+  - **TIP:** Every connection request you send, should have a **meaningful** message that is towards the other person not for your own reasons. If someone sends you a connection with no message, start the conversation. “Thanks for connecting, you have a very interesting background…” then you can add a question for your sake (E.g. “how did you find the change from academia to industry?”, “what sparked your interest in connecting with me?”
   - Why is this important? Because you want to be remembered and make a meaningful connection. When you see someone in life, do you walk up to them and say “Want to be my friend?” no that’s weird lol and if you do say yes with a “Want to be my friend too?” both nod and walk away lol that’s what it is like when there is no conversation when you first connect on LinkedIn
-- Experience Section**
+- **Experience Section**
   - For each job
   - At most 4 bullets for each position/project (unless you have only 1 project/experience)
-  - Every sentence must have what **you **did **why **and a **“So what”** (Review: [03 - How To Measure Impact](https://docs.google.com/document/d/1c_-GUG9nEFxvq7yt7zZJtOcroiEVdsH0wlJs8bviDPM/edit?usp=sharing)) **TIP:** You can also try using Google’s Resume bullet Format– "Accomplished [X] as measured by [Y], by doing [Z].” (Read here if you want more info [Google’s X by Y by Z formula](https://www.inc.com/bill-murphy-jr/google-recruiters-say-these-5-resume-tips-including-x-y-z-formula-will-improve-your-odds-of-getting-hired-at-google.html))
+  - Every sentence must have what **you** did **why** and a **“So what”** (Review: [03 - How To Measure Impact](https://docs.google.com/document/d/1c_-GUG9nEFxvq7yt7zZJtOcroiEVdsH0wlJs8bviDPM/edit?usp=sharing)) **TIP:** You can also try using Google’s Resume bullet Format– "Accomplished [X] as measured by [Y], by doing [Z].” (Read here if you want more info [Google’s X by Y by Z formula](https://www.inc.com/bill-murphy-jr/google-recruiters-say-these-5-resume-tips-including-x-y-z-formula-will-improve-your-odds-of-getting-hired-at-google.html))
   - No two bullets in the same position/project can start with the same verb to start the bullet
   - Show the tools or techniques you used
   - Add a “Tech Stack:” at the bottom to list the languages/packages/libraries/frameworks/software/etc. This will give the reader a short clear explanation of what you used in the project
   - Example: “Tech Stack: Python, Git, Tensorflow, PostgreSQL, Docker, AirFlow, MLFlow”
-- Certifications Sections**
+- **Certifications Sections**
   - Add a one-sentence description if it is not clear what the certificate was
   - Ex “IBM Data Science Certificate” =>  “IBM Data Science Certificate - Intermediate ____ with building an end-to-end capstone project”
-- Skills **
+- **Skills**
   - Pin the 3 most relevant skills at the top
   - The more you add the more you will be searched on
-  - (NOTE: These have been removed from LinkedIn but the link below is still great practice) LinkedIn assessments** => show employers “you are top 30% in Python upon X amount of users”. Which increases your odds to be viewed on the LinkedIn application and validates your skill in that tool/field.
+  - **(NOTE: These have been removed from LinkedIn but the link below is still great practice) LinkedIn assessments** => show employers “you are top 30% in Python upon X amount of users”. Which increases your odds to be viewed on the LinkedIn application and validates your skill in that tool/field.
   - This [link](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes)will provide practice questions for the assessments. This link is unethical and devalues the assessments on LinkedIn but will provide validation to your profile if you are struggling. My advice would be to use the link, any question you don’t know go learn it and then once you have learned that information then take the LinkedIn assessment because now you do know the information. By learning it, I mean reading/watching it, writing it then applying the knowledge.
   - It is ok to include current learning technology or skills in this section
   - LinkedIn’s search algorithm rewards you if you the more endorsements you have on a skill (E.g. if you have 20 endorsements on “Data Science” then everyone with fewer will show up below you). Of course, more goes into the ranking, but you see the point. People with the *LinkedIn Recruiter *feature will search you by relevant skills. (If you want more information on this, read this [article](https://cultivatedculture.com/linkedin-skills/))
-  - Aim for 5 endorsements on each skil**l -  This will boost SEO. Ask friends and family (ie other mentees in this mentorship in the #-optimizing-portfolio slack channel)
-- Course Section**
+  - **Aim for 5 endorsements on each skil**l - This will boost SEO. Ask friends and family (ie other mentees in this mentorship in the #-optimizing-portfolio slack channel)
+- **Course Section**
   - This shows the base knowledge you know
   - Don’t include courses that don’t add value to the domain, industry or field you are applying for
-- Testimonials**** / Recommendations - At least 3**
+- **Testimonials / Recommendations - At least 3**
   - These allow others to talk about how great you are so you don’t have to
   - Ask others to recommend you
   - Classmates
@@ -188,7 +188,7 @@ Hey, NAME, I currently [say something you are working towards ie “working towa
 —--- wait for them to say yes —-
 
 Thanks so much, I really appreciate your time and effort, it means a lot! If you are struggling how to create it, I’ve found this link is helpful [https://www.themuse.com/advice/your-5minute-guide-to-writing-an-amazing-linkedin-recommendation](https://www.themuse.com/advice/your-5minute-guide-to-writing-an-amazing-linkedin-recommendation)
-**TIP #2**: **USE CHATGPT: ** The easiest way to get recommendations, is to give them first. With ChatGPT you can do this very quickly, here are some potential prompts
+**TIP #2**: **USE CHATGPT:** The easiest way to get recommendations, is to give them first. With ChatGPT you can do this very quickly, here are some potential prompts
 - How do I create a killer LinkedIn testimonial?
 - Can you create me a killer LinkedIn testimonial for a [job title], with the name of [first name], who [experience together - ie mentor, coworker, one consulting call, group member, etc], with [list all attributes you liked about them], [item 2], …, [item x] and led to [result or impact they did or had, numbers are ideal]
 - Can you read the text below and tell me yes or no if it checks off all the steps for a good testimonial? Then review it as if you were a copywriter with 3 potential examples of rewriting it
@@ -203,13 +203,13 @@ This will make it easier to read, type and remember for others, thus means for v
 - Creator Mode - Turn on
   - Add services you provide - think about this as freelancing + networking
   - Add skills you can provide as services
-- Engaging: Posting, commenting, being active, and networking to grow your reach**
-  - Engage**
-  - Find 10+ thought leaders in your target space**
-  - Bookmark their post-feed**
-  - Check their feeds daily**
-  - Leave a supportive, valuable comment on each new post**
-  - Repeat for a min or 30 days**
+- **Engaging: Posting, commenting, being active, and networking to grow your reach**
+  - **Engage**
+  - **Find 10+ thought leaders in your target space**
+  - **Bookmark their post-feed**
+  - **Check their feeds daily**
+  - **Leave a supportive, valuable comment on each new post**
+  - **Repeat for a min or 30 days**
 
 # How to know if your profile is optimized?
 

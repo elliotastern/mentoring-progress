@@ -2,26 +2,26 @@
 
 # Overview
 
-- Why Are Technical Interviews Important?**
-- What Are Technical Interviews?**
-- Overview Of Technical Rounds**
-- Coding Assessments (Soft Eng & Data Science)**
-- Take-Home Assignments**
-- Technical Interviews**
-- Next Steps**
-- What-if**
+- **Why Are Technical Interviews Important?**
+- **What Are Technical Interviews?**
+- **Overview Of Technical Rounds**
+- **Coding Assessments (Soft Eng & Data Science)**
+- **Take-Home Assignments**
+- **Technical Interviews**
+- **Next Steps**
+- **What-if**
 # Why Are Technical Interview Rounds Important?
 
-- It is an unbiased way to demonstrate your ability to perform the job**
+- **It is an unbiased way to demonstrate your ability to perform the job**
 Technical interviews improve that selection is based on facts and data.
 
-- It helps to build your confidence**
+- **It helps to build your confidence**
 There is no better solution to nail a technical interview than preparing. Preparing gives you some level of certainty that you are going to perform well.
 
-- Technical interviews allow you to showcase any additional technical knowledge you have that might give you leverage**
+- **Technical interviews allow you to showcase any additional technical knowledge you have that might give you leverage**
 Don’t forget the purpose of any interview is to sell yourself as a product. The more competitive advantages you have, the better the product
 
-- Technical interviews give the employer the chance to evaluate the interviewee’s perspective on learning.**
+- **Technical interviews give the employer the chance to evaluate the interviewee’s perspective on learning.**
 Most employers appreciate employees who are willing to learn and overcome new challenges. If you pass the technical round, it avoids the subjective resume or lying of skills to determine if you are skilled enough for what they are looking for.
 
 # What Are Technical Interviews?
@@ -29,20 +29,20 @@ Most employers appreciate employees who are willing to learn and overcome new ch
 Technical interviews are a set of questions given by experts to evaluate the candidate’s knowledge and skills in a particular field.
 
 They are mostly used to check for:
-- Technical skills and knowledge related to the job position**
-- Problem-solving skills**
-- Communication skills**
-- Teamwork skills**
-- Adaptability and flexibility**
-- Learning and Growth Potential**
+- **Technical skills and knowledge related to the job position**
+- **Problem-solving skills**
+- **Communication skills**
+- **Teamwork skills**
+- **Adaptability and flexibility**
+- **Learning and Growth Potential**
 
 # Types Of Technical Rounds
 
 There are two types of technical interviews
-- Outside of interview technical rounds**
+- **Outside of interview technical rounds**
   - Assessments
   - Take-home project/assessments
-- Live technical rounds **
+- **Live technical rounds**
 
 ## Assessments
 
@@ -93,12 +93,12 @@ For example for software-related roles (Not typically Data analysts)
 Any of these is a great choice. Remember, every little step is one step closer to your goal!
 
 From a previous Lesson [BONUS: Learning Paths (Module 1)](https://docs.google.com/document/d/1bol1mA3OLtGlHrRPHwZHYeSDEQEW6l8ZUNvhtT4WaGo/edit?usp=sharing) you should have seen the suggested
-- Interview Prep Kit: **This [Coding Interview Prep - freeCodeCamp.org](https://www.freecodecamp.org/learn/coding-interview-prep/) will cover Data structures and algos, best practices and lots of coding practice examples
-- Interview Assessment Practice: **These [Interview Preparation Kits](https://www.hackerrank.com/interview/preparation-kits) include practice questions, many mock tests, and a broken down schedule per week.
-- Study Plans For Interview Assessments:** [Study Plan - LeetCode](https://leetcode.com/study-plan/)
-- Real Company Assessment: **[Mock Assessment - LeetCode](https://leetcode.com/assessment/)
-- Random questions Prep For Interview Assessment:** [Problems - LeetCode](https://leetcode.com/problemset/all/)
-- Particular Company Interview Assessment**: [Explore - LeetCode](https://leetcode.com/explore/)
+- **Interview Prep Kit:** This [Coding Interview Prep - freeCodeCamp.org](https://www.freecodecamp.org/learn/coding-interview-prep/) will cover Data structures and algos, best practices and lots of coding practice examples
+- **Interview Assessment Practice:** These [Interview Preparation Kits](https://www.hackerrank.com/interview/preparation-kits) include practice questions, many mock tests, and a broken down schedule per week.
+- **Study Plans For Interview Assessments:** [Study Plan - LeetCode](https://leetcode.com/study-plan/)
+- **Real Company Assessment:** [Mock Assessment - LeetCode](https://leetcode.com/assessment/)
+- **Random questions Prep For Interview Assessment:** [Problems - LeetCode](https://leetcode.com/problemset/all/)
+- **Particular Company Interview Assessment**: [Explore - LeetCode](https://leetcode.com/explore/)
 I have organized them from the easiest to the hardest.
 ## Take-home assessments
 
@@ -120,7 +120,7 @@ I have broken it down into the 4 main sub-categories for each job type.
 
 ### Take-home assessments: Data Analyst:
 
-**Often Called: **Case studies (which are done not in a live interview)
+**Often Called:** Case studies (which are done not in a live interview)
 - Examples:
   - Watch: [How to SOLVE a Data Analytics CASE STUDY | CUSTOMER CHURN Analysis](https://youtu.be/RxXdMs34lik?si=d1V-wjgh_Y5ARqqj)
 - Typically involves
@@ -147,14 +147,14 @@ They are relatively fun and I believe enjoyable.
 If you don’t enjoy the take-home assignment, it normally breaks down to one of 4 things
 - You don't have time and thus it makes it more stressful
 - You don't feel confident enough thus making it more stressful. Although I would still try it, as it is a free chance to learn an industry-type problem
-- You are worried about the assessment being **perfect **because you want a job now, thus making it more stressful
-- The task is not **enjoyable. ** I recommend you still try it especially if you like the company and you have the time. Basically, it's an indicator of what the job would be like.
-**NOTE: **Remember, the assessments represent the type of teammates you will have.
+- You are worried about the assessment being **perfect** because you want a job now, thus making it more stressful
+- The task is not **enjoyable.** I recommend you still try it especially if you like the company and you have the time. Basically, it's an indicator of what the job would be like.
+**NOTE:** Remember, the assessments represent the type of teammates you will have.
 The harder the interview process, the more experienced and qualified your team will be, which means the more you can learn from others. This is something I learned after I got my last couple of jobs. If you don't have to pass a coding assessment, your team probably can’t code well either. If the data science assessment was more like an analyst position, it could mean the work or the team might be more like data analysts.
 
 ## Technical Interviews
 
-**NOTE: **Most of these technical Interviews will be taught in video with examples in a worksheet [00 - Interview Prep Checklist - Worksheet](https://docs.google.com/document/d/1-3QlFR2AwNi0VhRfUkYwBErkT-iHGyTRvjC1RNeUUiI/edit?usp=sharing)
+**NOTE:** Most of these technical Interviews will be taught in video with examples in a worksheet [00 - Interview Prep Checklist - Worksheet](https://docs.google.com/document/d/1-3QlFR2AwNi0VhRfUkYwBErkT-iHGyTRvjC1RNeUUiI/edit?usp=sharing)
 
 These types of interviews are very different for each company/team/employer.
 
@@ -186,12 +186,12 @@ If you have a software engineering background you have probably heard of the fam
 - Brute force solution
 - Talk out a solution/talk about what you are thinking
 - [UMPIRE approach](https://guides.codepath.com/compsci/UMPIRE-Interview-Strategy) for coding assessments, coding or tech interviews
-- Understand** what the interviewer is asking for by using test cases and questions about the problem.
-- Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming and strategies or patterns in those categories.
-- Plan** the solution with appropriate visualizations and pseudocode.
-- Implement** the code to solve the algorithm.
-- Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
-- Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+- **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+- **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming and strategies or patterns in those categories.
+- **Plan** the solution with appropriate visualizations and pseudocode.
+- **Implement** the code to solve the algorithm.
+- **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
+- **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 ### This method aims at evaluating your:
 
@@ -203,7 +203,7 @@ If you have a software engineering background you have probably heard of the fam
 
 ### Live coding (In-person or Virtually)
 
-**NOTE: **Some interviews will say living coding and they will refer to the previous section of Whiteboarding coding problems or explained below, prepare for both
+**NOTE:** Some interviews will say living coding and they will refer to the previous section of Whiteboarding coding problems or explained below, prepare for both
 
 This type will actually assess your coding skills live and will expect good practice, syntax, and an efficient working solution.
 
@@ -211,7 +211,7 @@ It's not common for data analysts or data scientists (Big tech companies will st
 
 Compared to the whiteboard coding, many of the practices are the same.
 
-### **Evaluation: **
+### **Evaluation:** 
 
 - Coding Knowledge
 - Communication
@@ -232,7 +232,7 @@ Check out the [Interview Prep Worksheet](https://docs.google.com/document/d/1-3Q
 - Review Resources at the bottom
 - Done on a whiteboard or software like Google Drawings to display the system
 
-### Basic Knowledge Tests  - **Under Construction**
+### Basic Knowledge Tests - **Under Construction**
 
 - This is simply testing common knowledge, there are a lot of practice questions in [Extra Resources](https://drive.google.com/drive/folders/1iwFDSMYu5Vv4_BMFHEGE6QKfw38PB4fC?usp=share_link)
   - Ie “What is overfitting?”

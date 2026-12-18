@@ -14,7 +14,7 @@ E.g.* “I am a Data Scientist with a background in Software Engineering and Sta
 
 Use the next 2-3 sentences to make yourself stand out. Talk about your accomplishments/strengths and talk of how they relate with the role. Remember to quantify your achievements to add credibility.
 
-E.g*. “In my previous position, I was promoted 3 times within 3 months each.  I developed a machine learning solution that saved the company over $200k in a month. I Managed benchmarks, metrics and improvement of end-to-end ML pipelines to predict order completion for customer churn responsible for $2M+ in revenue per year. Spearheaded Python, Git, SDLC standards and data reproducibility best practices to reduce time to production by 50%.*
+E.g*. “In my previous position, I was promoted 3 times within 3 months each. I developed a machine learning solution that saved the company over $200k in a month. I Managed benchmarks, metrics and improvement of end-to-end ML pipelines to predict order completion for customer churn responsible for $2M+ in revenue per year. Spearheaded Python, Git, SDLC standards and data reproducibility best practices to reduce time to production by 50%.*
 
 ### Why you’re here
 

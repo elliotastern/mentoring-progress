@@ -16,13 +16,13 @@
 
 # What Does A Data-Related End-To-End Project Look Like?
 
-- End-to-end project ****S****teps Overview** (based on 10 - 20 hours per week)
+- **End-to-end project Steps Overview** (based on 10 - 20 hours per week)
   - Data Collecting (~ 1-3 weeks)
   - Data Cleaning (~ 1-2 weeks)
   - Exploratory data analysis (EDA) ( ~ 1 week)
   - Model Building (~ 3 week)
   - Deploy the model (~ 2-3 weeks)
-- Advanced industry end-to-end projects** **Concepts**
+- **Advanced industry end-to-end projectsConcepts**
   - Database configurations
   - An application (No notebooks)
   - Containers - Isolated, reusable, shareable
@@ -38,14 +38,14 @@
   - Feature Store
   - Metadata
   - MLOps Aspects
-  - DataOps **- Automation and storage of all data-related activities (Collecting, cleaning, ETL, Data engineering, etc)
-  - ModelOps **-  An automated method of going from experiment to production
-  - Continuous Training** (CT) - Models in experiments that are accepted should be automatically passed and trained seamlessly to pass to production automatically
-  - Continuous Monitoring** (CM) - When the model is in production
-  - DevOps **- These are practices and tools to produce fast high-quality software
+  - **DataOps** - Automation and storage of all data-related activities (Collecting, cleaning, ETL, Data engineering, etc)
+  - **ModelOps** - An automated method of going from experiment to production
+  - **Continuous Training** (CT) - Models in experiments that are accepted should be automatically passed and trained seamlessly to pass to production automatically
+  - **Continuous Monitoring** (CM) - When the model is in production
+  - **DevOps** - These are practices and tools to produce fast high-quality software
   - Logging - Errors, traceback. Successes, requests, etc
-  - Continuous Integration** (CI) - validates and tests code automatically
-  - Continuous Deployment** (CD) - Deploys if passes all checks automatically
+  - **Continuous Integration** (CI) - validates and tests code automatically
+  - **Continuous Deployment** (CD) - Deploys if passes all checks automatically
   - Collect the data sources by an API
   - Dashboards - Visualizing data and inference
   - Cloud Platforms
@@ -68,7 +68,7 @@
   - For my data analysts if it stops at exploratory => make interactive visualizations
 
 Examples Portfolio: (You will learn and see more in module 3)
-- Veronica  | [Portfolio](https://veronicaventure.wixsite.com/portfolio/data-projects) | [GitHub](https://github.com/vlventure) | Data Analyst @ Brooklyn Nets (NBA Team) - Landed a $95k+ role in less than a month with **no experience**
+- Veronica | [Portfolio](https://veronicaventure.wixsite.com/portfolio/data-projects) | [GitHub](https://github.com/vlventure) | Data Analyst @ Brooklyn Nets (NBA Team) - Landed a $95k+ role in less than a month with **no experience**
 - Rahul   | [Portfolio](https://rahulvasan.wixsite.com/portfolio) | [GitHub](https://github.com/Rahul-Vasan)| MLE @ C3 AI - Landed a $150k+ MLE
 - Elliot Stern (Mentor)  | [Portfolio](https://elliotastern.com/) | Sport Science Data Scientist Freelancer
 - Jordan  | [Portfolio](https://jsamek.vercel.app/) | GitHub | Self-taught Data Scientist
@@ -78,11 +78,11 @@ Examples Portfolio: (You will learn and see more in module 3)
 
 Let’s learn about how in this mentorship we are going to gain skills that we would normally learn in the industry, this section will help you stand out, show impact and fast-track promotions in your career.
 
-- MVP Style **- We will use an MVP style to replicate in the industry. MVP, an acronym for Minimum Viable Project that is popular in tech, represents a project developed with just enough features to be a working product, yet designed within the shortest time frame. We use the MVP strategy for this project which allows us to quickly add a valuable project to our resume, thereby bolstering our job search. After we create the initial version, dubbed MVP 1, we immediately embark on the second iteration, MVP 2, to refine and enhance the project further. Next, we continue iterating and enhancing our project with MVPs 3, 4, etc.
+- **MVP Style** - We will use an MVP style to replicate in the industry. MVP, an acronym for Minimum Viable Project that is popular in tech, represents a project developed with just enough features to be a working product, yet designed within the shortest time frame. We use the MVP strategy for this project which allows us to quickly add a valuable project to our resume, thereby bolstering our job search. After we create the initial version, dubbed MVP 1, we immediately embark on the second iteration, MVP 2, to refine and enhance the project further. Next, we continue iterating and enhancing our project with MVPs 3, 4, etc.
 
-**NOTE: **This is a reminder that a data project is never done, you could always keep iterating on it to improve it. Thus, if you are waiting for the project to be “done” before your job search, let’s tackle this belief head-on and remind ourselves that data is a continuous learning journey!
+**NOTE:** This is a reminder that a data project is never done, you could always keep iterating on it to improve it. Thus, if you are waiting for the project to be “done” before your job search, let’s tackle this belief head-on and remind ourselves that data is a continuous learning journey!
 
-- Project Management Skill -** The more problems you have solved the more you’ll understand the flow of projects. As we progress through the project together we will incrementally give you more of the project management responsibility to teach you what it is like to be an owner of a product where we can learn those soft skills that are not taught in universities and bootcamps
+- **Project Management Skill -** The more problems you have solved the more you’ll understand the flow of projects. As we progress through the project together we will incrementally give you more of the project management responsibility to teach you what it is like to be an owner of a product where we can learn those soft skills that are not taught in universities and bootcamps
 - Git Best Practices
 
 ## Collaborative Workflow Example
@@ -191,10 +191,10 @@ The worksheet at the end of this module ([here](https://docs.google.com/document
 - Are there any of your interests that you could use to solve a problem (doesn’t have to be a new breakthrough idea)? It is better to pick an idea that interests you to stay motivated and driven by it.
 - What is the problem we are trying to solve?
 - Is the problem descriptive, diagnostic, predictive or prescriptive analytics?
-  - Descriptive **- describes what happened in the past
-  - Diagnostic **- Describes why something happened in the past
-  - Predictive** - Predicts what is most likely to happen in the future
-  - Prescriptive **- Suggests actions you can take to affect the predicted outcomes
+  - **Descriptive** - describes what happened in the past
+  - **Diagnostic** - Describes why something happened in the past
+  - **Predictive** - Predicts what is most likely to happen in the future
+  - **Prescriptive** - Suggests actions you can take to affect the predicted outcomes
 - Does the project include machine learning? If yes, then what subtopic of machine learning are you interested in? (ie Computer Vision (CV), Natural Language Process (NLP), Classification, Regression, Time Series, etc)
 - What type of data collecting needs to be done for the problem? It is recommended to have an original dataset by either collecting/scraping yourself or combining multiple datasets.
 - Are you doing supervised learning or unsupervised learning? If supervised, is the data labelled? If not, then how do you plan on labelling it?
@@ -222,13 +222,13 @@ NOTE: For those mentees that are going towards the data analyst projects remembe
   - BONUS: [Sample Data Analytics Projects Page INSEAD](https://inseaddataanalytics.github.io/INSEADAnalytics/ProjectsMenu.html)
 ### Data Scientist Project
 
-- Clustering**
+- **Clustering**
   - Anomaly detection
   - Social network analysis
   - Image segmentation
   - Predictor of target audiences for ad campaigns - using Facebook’s/Meta’s or Google’s data on users
 
-- Computer Vision**
+- **Computer Vision**
   - Predicting drowsiness while driving
   - Predicting sign language in a video
   - Foul detection in the NBA
@@ -239,7 +239,7 @@ NOTE: For those mentees that are going towards the data analyst projects remembe
   - Action Recognition
   - Object Tracking
 
-- NLP**
+- **NLP**
   - Sentiment analysis
   - Email Spam detector
   - A chatbot to detect if someone has depression
@@ -247,7 +247,7 @@ NOTE: For those mentees that are going towards the data analyst projects remembe
   - Text Summarization
   - Test Classification
 
-- General ideas**
+- **General ideas**
   - Ad click prediction
   - Emotion prediction in video, audio or text
   - Recommendations Systems
@@ -262,7 +262,7 @@ NOTE: For those mentees that are going towards the data analyst projects remembe
 
 ### Project Idea Links:
 
-**(MUST READ)** [Rocket Science - Real case studies per industry](https://rocketscience.one/use-cases/) -  will give you ideas for industry projects, for each sector. On the left-hand side of the link, you can filter via sector.
+**(MUST READ)** [Rocket Science - Real case studies per industry](https://rocketscience.one/use-cases/) - will give you ideas for industry projects, for each sector. On the left-hand side of the link, you can filter via sector.
 
 BONUS: [Top 47 Machine Learning Projects for 2022 [Source Code Included] - DataFlair](https://data-flair.training/blogs/machine-learning-project-ideas/) -  will help you brainstorm project ideas, We want to aim for intermediate or advanced projects but remember to choose based on your time and your skill levels.
 
@@ -303,52 +303,52 @@ Read this [Setting up Machine Learning Projects - Full Stack Deep Learning](http
 - Brainstorm project ideas
   - Choose domain/industry/sector (ie medical, finance, etc)
   - Choose what sub-category of ML (If applicable)
-- MILESTONE: **A chosen domain; A chosen sub-category of ML
+- **MILESTONE:** A chosen domain; A chosen sub-category of ML
 **Week 2:**
 - Have a project idea
 - Have the “Must-have” list of technical skills for the project
 - Have the “Nice to have” list of technical skills for the project
-- MILESTONE: **Have a project planned
+- **MILESTONE:** Have a project planned
 **Week 3:**
 - Start Looking for dataset(s)
-- MILESTONE: **Have several datasets gathered
+- **MILESTONE:** Have several datasets gathered
 **Week 4:**
 - Finalize  datasets
-- MILESTONE: **Chosen dataset(s)
+- **MILESTONE:** Chosen dataset(s)
 **Week 5:**
 - Start data cleaning
 - Start data formatting
-- MILESTONE: **Clean and formatted dataset(s)
+- **MILESTONE:** Clean and formatted dataset(s)
 **Week 6:**
 - Exploratory data analysis (EDA)
 - Start preparing for data engineering
-- MILESTONE: **EDA complete
+- **MILESTONE:** EDA complete
 **Week 7:**
 - Data prep
 - Start preparing for data transformations
-- MILESTONE: **Data-engineered data,
+- **MILESTONE:** Data-engineered data,
 **Week 8:**
 - Data transformations
 - Start preparing for feature selection
-- MILESTONE: **Data Transformed and ready for models
+- **MILESTONE:** Data Transformed and ready for models
 **Week 9:**
 - Feature selection
 - Start Preparing for comparing algorithms/models
-- MILESTONE: **Feature selection data
+- **MILESTONE:** Feature selection data
 **Week 10:**
 - Comparing (experimentation) algorithms/.models
 - Start Preparing hyper-tuning parameters
-- MILESTONE: **Compared multiple models
+- **MILESTONE:** Compared multiple models
 **Week 11:**
 - Hyper-parameter tuning
 - Start Preparing an evaluation of the models
-- MILESTONE: **Have a tuned model
+- **MILESTONE:** Have a tuned model
 **Week 12 - 16**:
 - Deploy model
 - Make the project look good
 - Add any additional advanced features
 - Touch-up comments, readme, documentation, visualizations and inference
-- MILESTONE: **Have a project ready for employers that you are comfortable discussing and proud of!
+- **MILESTONE:** Have a project ready for employers that you are comfortable discussing and proud of!
 
 ## Data Analyst (BI/BA) - under construction
 
@@ -356,36 +356,36 @@ Read this [Setting up Machine Learning Projects - Full Stack Deep Learning](http
 - Read and understand a data-related end-to-end project
 - Brainstorm project ideas
   - Choose domain/industry/sector (ie medical, finance, etc)
-- MILESTONE: **A chosen domain
+- **MILESTONE:** A chosen domain
 **Week 2:**
 - Have a project idea
 - Have the “Must-have” list of technical skills for the project
 - Have the “Nice to have” list of technical skills for the project
-- MILESTONE: **Have a project planned
+- **MILESTONE:** Have a project planned
 **Week 3:**
 - Start Looking for dataset(s)
-- MILESTONE: **Have several datasets gathered
+- **MILESTONE:** Have several datasets gathered
 **Week 4:**
 - Finalize  datasets
-- MILESTONE: **Chosen dataset(s)
+- **MILESTONE:** Chosen dataset(s)
 **Week 5:**
 - Start data cleaning
 - Start data formatting
-- MILESTONE: **Clean and formatted dataset(s)
+- **MILESTONE:** Clean and formatted dataset(s)
 **Week 6:**
 - Exploratory data analysis (EDA)
-- MILESTONE: **EDA complete
+- **MILESTONE:** EDA complete
 **Week 7:**
 - Create a dashboard
 - Automate pipeline and data collection (ETL)
-- MILESTONE: **Completely automated data pipeline
+- **MILESTONE:** Completely automated data pipeline
 
 **Week 8 - 16**:
 - Deploy dashboard
 - Make the project look good
 - Add any additional advanced features
 - Touch-up comments, readme, documentation, visualizations and inference
-- MILESTONE: **Have a project ready for employers that you are comfortable discussing and proud of!
+- **MILESTONE:** Have a project ready for employers that you are comfortable discussing and proud of!
 ## Data Engineer - Under construction
 
 ## Machine Learning Engineer - Under Construction
@@ -400,18 +400,18 @@ Read this [Setting up Machine Learning Projects - Full Stack Deep Learning](http
 
 At this point before you start your industry-like project we should have the basic skills, have industry experience or have several non-industry-like projects under our belt. So please double-check you have the prerequisites before booking your project planning course
 
-- Python Skills **- If >= 80 percentile on Datacamp’s Python Assessment (***Not for Data Analysts)**
-- SQL Analyzing** - If >= 80 percentile on Datacamp’s SQL Data Analysis Assessment
-- SQL Management** - If >= 80 percentile on Datacamp’s SQL Data management assessment
-- Git Skills** - If >= 80% of the git functional checklist in [Roadmap To Data Science - Assessment Checklist](https://docs.google.com/document/d/1rNfVXTi0cAGKPh0KBKviXBBZxoJRgohlJodvQqz3vbw/edit?usp=sharing) (Module 1) If not, complete this [BONUS: Rapid Git Foundations](https://docs.google.com/document/d/1pmZJbl4Z_RI6m0qBHS2Q0iKpnxX9Ut1ooDPajgbXdxk/edit?usp=sharing)
+- Python Skills **- If >= 80 percentile on Datacamp’s Python Assessment (Not for Data Analysts)**
+- **SQL Analyzing** - If >= 80 percentile on Datacamp’s SQL Data Analysis Assessment
+- **SQL Management** - If >= 80 percentile on Datacamp’s SQL Data management assessment
+- **Git Skills** - If >= 80% of the git functional checklist in [Roadmap To Data Science - Assessment Checklist](https://docs.google.com/document/d/1rNfVXTi0cAGKPh0KBKviXBBZxoJRgohlJodvQqz3vbw/edit?usp=sharing) (Module 1) If not, complete this [BONUS: Rapid Git Foundations](https://docs.google.com/document/d/1pmZJbl4Z_RI6m0qBHS2Q0iKpnxX9Ut1ooDPajgbXdxk/edit?usp=sharing)
 
-**NOTE: **If Git is new to you, then you will get lots of practical experience with it in this mentorship. If you are doing a project by yourself then some of the concepts listed in module 1 won’t be practiced but Git is very important in the industry!
+**NOTE:** If Git is new to you, then you will get lots of practical experience with it in this mentorship. If you are doing a project by yourself then some of the concepts listed in module 1 won’t be practiced but Git is very important in the industry!
 
 **NOTE: “Why is Git important?”** At some point or another, you will be working in a team and you will need to know how to efficiently develop alongside your peers.
 
 **GOAL:** To learn one concept and use it in your project per week
 
-- Guided Projects** - If you have experience or think you have enough projects under your belt check this, if unsure ask your mentor.
+- **Guided Projects** - If you have experience or think you have enough projects under your belt check this, if unsure ask your mentor.
   - 2 Excel Guided Projects (DA, DS)
   - 2 SQL Guided Projects (DA, DE, DS)
   - 2 BI Guided Projects (DA, DS)
@@ -419,23 +419,23 @@ At this point before you start your industry-like project we should have the bas
   - 2 ML Guided Projects (DS, MLE)
   - 2 Deploying Guided Projects (MLE)
 
-**TIP: Review this doc for where to get guided projects (**[BONUS: Guided Projects](https://docs.google.com/document/d/1bqqS7DSkmS6hvhpmLf1G-CEAG8ELoFjgsoexFLb63zo/edit?usp=sharing)**) **
+**TIP: Review this doc for where to get guided projects (**[BONUS: Guided Projects](https://docs.google.com/document/d/1bqqS7DSkmS6hvhpmLf1G-CEAG8ELoFjgsoexFLb63zo/edit?usp=sharing)**)** 
 
 ## Next Steps
 
-- Create/Find Public Repo** - If you’re starting a project from scratch for this mentorship: In the public repo you created in module 1 homework. If you are using a project you have already started you are going to use that public repo.
+- **Create/Find Public Repo** - If you’re starting a project from scratch for this mentorship: In the public repo you created in module 1 homework. If you are using a project you have already started you are going to use that public repo.
 
-**NOTE: **We are going to get comfortable with GitHub & Git, if you have little experience with Git, I would suggest taking the recommended Git course in [BONUS: Learning Paths](https://docs.google.com/document/d/1bol1mA3OLtGlHrRPHwZHYeSDEQEW6l8ZUNvhtT4WaGo/edit?usp=sharing)
+**NOTE:** We are going to get comfortable with GitHub & Git, if you have little experience with Git, I would suggest taking the recommended Git course in [BONUS: Learning Paths](https://docs.google.com/document/d/1bol1mA3OLtGlHrRPHwZHYeSDEQEW6l8ZUNvhtT4WaGo/edit?usp=sharing)
 
 Use GitHubcommits daily for the project (start with this when you get more comfortable with Git, commit per feature). Similar to your daily coding practice
 
-- Create a branch in the repo** - give it a meaningful name (ie “creating-project-structure”)
-- Create Cookie Cutter template for project structure** - Add this [Cookie Cutter Data Science Project](https://github.com/drivendata/cookiecutter-data-science) template to the branch. You can do this by downloading the structure and adding it to your branch (local or remote) or you could do this by forking it. View this lesson to do this here - Use the [Cookiecutter Data-Science Project Structure](https://github.com/drivendata/cookiecutter-data-science)
-**BONUS: **Try it out with an **example project guide**:[BONUS: Cookiecutter Data-Science Project Structure](https://docs.google.com/document/d/1PGYcNkDchiy_piS0xwT7wsf1GORUsUR3Rkii8vbc_UE/edit?usp=sharing)
+- **Create a branch in the repo** - give it a meaningful name (ie “creating-project-structure”)
+- **Create Cookie Cutter template for project structure** - Add this [Cookie Cutter Data Science Project](https://github.com/drivendata/cookiecutter-data-science) template to the branch. You can do this by downloading the structure and adding it to your branch (local or remote) or you could do this by forking it. View this lesson to do this here - Use the [Cookiecutter Data-Science Project Structure](https://github.com/drivendata/cookiecutter-data-science)
+**BONUS:** Try it out with an **example project guide**:[BONUS: Cookiecutter Data-Science Project Structure](https://docs.google.com/document/d/1PGYcNkDchiy_piS0xwT7wsf1GORUsUR3Rkii8vbc_UE/edit?usp=sharing)
   - Link to our [Example Project Github](https://github.com/js3lliott/water-main-break-prediction-KW/tree/main) **example** using the Cookiecutter Data-Science Project Structure
-- Understand the cookie-cutter structure** - Your task is to play around and understand the structure
-- Organize existing repo** - Once you understand you will add your existing code (assuming you already have started your project) into the correct directories and for all future files you will know exactly where to put it in the structure. Warning: this is an introduction to modular programming, it can be quite confusing when you start to use project imports. Although it might be confusing, it will help you, your team, and employers understand your project more and practice how to work in an industry project.
-- Create a pull request** - to merge into main/master. If this is your first pull request on GitHub, try to figure it out by googling then message your mentor if you need additional help. **NOTE: **If your mentor has not set up your personal slack channel (called your name) with gitbot then DM them to let them know you have made a pull request for the project structure
-- Complete the Data-related project planning worksheet**
+- **Understand the cookie-cutter structure** - Your task is to play around and understand the structure
+- **Organize existing repo** - Once you understand you will add your existing code (assuming you already have started your project) into the correct directories and for all future files you will know exactly where to put it in the structure. Warning: this is an introduction to modular programming, it can be quite confusing when you start to use project imports. Although it might be confusing, it will help you, your team, and employers understand your project more and practice how to work in an industry project.
+- **Create a pull request** - to merge into main/master. If this is your first pull request on GitHub, try to figure it out by googling then message your mentor if you need additional help. **NOTE:** If your mentor has not set up your personal slack channel (called your name) with gitbot then DM them to let them know you have made a pull request for the project structure
+- **Complete the Data-related project planning worksheet**
 
 Congratulations! You have started your end-to-end industry-like project!

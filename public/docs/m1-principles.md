@@ -16,27 +16,27 @@ This activity reflects on how you have lived your life so far and how you want t
 With values and Principles, you will reap the following benefits plus much more
 # Importance Of Principles And Values
 
-- They guide decision-making**
+- **They guide decision-making**
 They help us make wise choices and stand for what is right.
 
-- They help us relate with teams**
+- **They help us relate with teams**
 Good values and principles help us to treat other people better and even put us in a position to help them
 
-- They guide our direction in life**
+- **They guide our direction in life**
 We know the right path to follow when we have defined principles and values. They also outline the consequences of following the wrong paths
 
-- They build character**
+- **They build character**
 Values like kindness and humility help to strengthen your character. They become the foundation of your moral convictions.
 
-- Helps to boost confidence**
+- **Helps to boost confidence**
 When you adopt quality behaviour and morals, you face people and circumstances more confidently and responsibly.
 
-- They help to build mental strength to cope with stressful situations.**
+- **They help to build mental strength to cope with stressful situations.**
 Everyone is guaranteed to be faced with challenges in life. Principles and values help you discern how to handle challenges and give you the courage to do them.
 
 # What Are Principles And Values
 
-**Personal Values **- General terms that motivate people’s actions and serve as a guide to their lives. They are the character traits we develop and decide to live by to direct our daily behaviour and attitude
+**Personal Values** - General terms that motivate people’s actions and serve as a guide to their lives. They are the character traits we develop and decide to live by to direct our daily behaviour and attitude
 You use values to set your foundational principles.
 
 Examples of Values
@@ -48,26 +48,26 @@ Examples of Values
 - Patience
 - Gratitude
 
-**Principle **- This is a statement that you choose to live by that relates to your values. A principle is a personal rule that you decide to follow. Can also be defined as morals governing behaviour.
+**Principle** - This is a statement that you choose to live by that relates to your values. A principle is a personal rule that you decide to follow. Can also be defined as morals governing behaviour.
 
-For example, if your value is** honesty**, your principle can be something like, **I will always be transparent **
+For example, if your value is **honesty**, your principle can be something like, **I will always be transparent** 
 
 # How To Set Principles And Values
 
-- Self-reflect on your daily life**
+- **Self-reflect on your daily life**
 - What guides you?
 - How do you relate with people?
 - What things despise you?
 - How do you want to live moving forward?
 
-- List down your values and principles**
+- **List down your values and principles**
 - TIP: Google “list of values” and read them off to see if they sound like you.
 
-- Reduce your list to 5 values that you feel represent you best**
+- **Reduce your list to 5 values that you feel represent you best**
 - Write down what each of these values means to you and why they represent you
-- Rank the 5 values in order of priority**
+- **Rank the 5 values in order of priority**
 - 1 being the most prioritized and 5 being the least prioritized
-- Define your principle**
+- **Define your principle**
 - Write a statement that sums up your values and that you want to live by
 # When To Use Your Values And Principles
 

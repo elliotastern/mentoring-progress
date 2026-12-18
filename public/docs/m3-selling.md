@@ -28,13 +28,13 @@ Furthermore, it will also prepare you for the objections (concerns) in your inte
 Lastly, you should remind the employer of what you bring to the table during the contract negotiation stage (more on this topic in module 6).
 # Importance Of Selling Yourself As A Product
 
-- It increases your chances to land a job**
+- **It increases your chances to land a job**
 If you don’t put yourself out there if you don’t optimize your portfolio then don’t feel bad when you don’t get jobs at all or when you get jobs you don’t like. Marketing yourself makes you a magnet for your dream job recruiters.
 
-- Helps you to get referred**
+- **Helps you to get referred**
 Selling yourself to your network helps them recommend you when an opportunity arises. If you market/sell yourself so well, someone doesn’t even have to know you to recommend you.
 
-- Helps your employer to see your value**
+- **Helps your employer to see your value**
 The way you sell yourself even at the job interview helps the employer to understand and appreciate the value you bring to the table. You are most likely to get special opportunities, raises, and promotions.
 
 # The Foundations Of Selling Yourself
@@ -68,7 +68,7 @@ His response was “*A big reason guys get stuck in the G-League is that they do
 
 The point of this quote is, to impress the buyer, you need to know what they are looking for and showcase that. If you are trying to break into the industry with no experience and you want to go straight to only doing Machine Learning, take a step back and remember where you are in your career. Once you get into the company, it is a lot easier to relocate responsibilities.
 
-### **Mirroring strategy**** **
+### **Mirroring strategy** 
 
 Psychology shows that people are naturally connected to people they share similarities. In this book, they discussed a study by many psychologists and sociologists about how you subtly mimic your buyers:
   - Mannerisms
@@ -81,21 +81,21 @@ This can be done in many subtle ways. It takes a lot of patience to understand h
 
 **Example: Selling a service**
 
-If a potential mentee comes to me and says they are confused and they need a **guide **on how to get their **first job** in the industry.
+If a potential mentee comes to me and says they are confused and they need a **guide** on how to get their **first job** in the industry.
 
 Then when am explaining my program, I use
 
-“I help you build a **roadmap **to **break into** the industry”
+“I help you build a **roadmap** to **break into** the industry”
 
 Instead of
 
-“I help you build a **guide **to the land that **first job** in the industry”
+“I help you build a **guide** to the land that **first job** in the industry”
 
 They might not be convinced, right? I should use the latter because it is going to stick more. After all, I used the same terminology as they did.
 
 **Example: Interviewing**
 
-Employer: We are looking for someone with a **coding background **(1) who is comfortable with doing a lot of **different data-related tasks** (2) and can **communicate **(3) effectively with **several **(4) teams. Is that something you are **interested in **(5)?
+Employer: We are looking for someone with a **coding background** (1) who is comfortable with doing a lot of **different data-related tasks** (2) and can **communicate** (3) effectively with **several** (4) teams. Is that something you are **interested in** (5)?
 
 Breakdown of (1):
 
@@ -111,9 +111,9 @@ Good: …where in my previous role I often had the responsibility to do a lot of
 
 Breakdown of (3 & 4):
 
-Bad: … while often having to **discuss** with **many **teams at once
+Bad: … while often having to **discuss** with **many** teams at once
 
-Good:   … while often having to **communicate **with **several **teams at once
+Good: … while often having to **communicate** with **several** teams at once
 
 Breakdown of (5)
 
@@ -123,9 +123,9 @@ Good: … Thus, as my experience and skill align, that is definitely something t
 
 Putting it all together:
 
-Yes, as someone who has a computer science degree, I do have that **coding background **where in my previous role I often had the responsibility to do a lot of **different data-related tasks** while often having to **communicate **with **several **teams at once. Thus as my experience and skills align, that is definitely something that I am **interested in.**
+Yes, as someone who has a computer science degree, I do have that **coding background** where in my previous role I often had the responsibility to do a lot of **different data-related tasks** while often having to **communicate** with **several** teams at once. Thus as my experience and skills align, that is definitely something that I am **interested in.**
 
-**NOTE: **These techniques do take practice and a lot of listening skills but the good thing is you can practice them in any conversation.
+**NOTE:** These techniques do take practice and a lot of listening skills but the good thing is you can practice them in any conversation.
 ## **Buoyancy**
 
 This is the ability to float in a world of rejection.
@@ -163,9 +163,9 @@ Clarity is proving to the buyer that this product is for them. It is built aroun
 In the past, a salesperson had all the information, and the seller would seek the salesperson for information and guidance. Today, the information is everywhere, only one Google search away. Now, they must be experts at curating it.
 
 Become a Curator: 3 Steps
-- **Seek **- get the info
-- **Sense **- find the meaning
-- **Share **- teach someone else
+- **Seek** - get the info
+- **Sense** - find the meaning
+- **Share** - teach someone else
 
 Old salesperson => New salesperson
 Assessing info => curating info
@@ -173,21 +173,21 @@ Answering questions => asking questions
 
 The following five frames can be useful in providing clarity to those you hope to persuade.
 
-- The Less Frame**
+- **The Less Frame**
 This is based on the selling psychology of when there are fewer than 4 options, the more buyers you will get.
 
 Relating this to the job market goes back to the quote, “The jack of all trades is the master of none, though often, better than a master of one”
 
 Meaning sell to the buyer 3 really good strengths but having 6 strengths in your pocket to switch up to the employer depending on their desire.
 
-- The experience Frame**
+- **The experience Frame**
 This means that when you sell something, customer satisfaction is more about the experience than the materialistic object.
 
 Relating this to the job search, you are not just selling the skills you have but the experience the company and team will benefit from your presence.
 
 **A real mentee example:** there was a mentee who framed their skills and passion for
 
-- The Label Frame**
+- **The Label Frame**
 This is when you give a description or a title that influences others by the association of that word and are more likely to believe it.
 
 I will talk about this frame often in my program. It is about removing the bias of other people to stop undervaluing you.
@@ -206,12 +206,12 @@ Examples:
 
 Do you hear/see the difference?
 
-- The Blemished Frame**
+- **The Blemished Frame**
 This is when you add a few negative concepts about your product to say it’s not perfect, but it has a lot of value. This shows your honesty.
 
 If you are using this in an interview, don’t just mention the things you don’t have (your blemishes); turn it around to show how you are working on them. Mention that it’s on your to-do list, and with proper training, you’re sure you'll pick it up in no time.
 
-- The Potential Frame**
+- **The Potential Frame**
 People find potential more interesting than accomplishments since they will think more deeply about it. So don't fixate on only what I have accomplished but what I want to do, your goals, and your aspirations.
 
 The potential frame is good to use when telling your buyer about your experience or what you want in your career.
@@ -220,7 +220,7 @@ You use this to lead the story on your goals and get the employer to imagine the
 
 # The Types Of Pitches
 
-### **The One-word Pitch **
+### **The One-word Pitch** 
 
 This is the use of one word to represent you and your brand. This word has command and forces people to think deeper
   - E.g Data Scientist | Machine Learning Engineer | Limitless
@@ -236,7 +236,7 @@ Marking Data Scientist | Tired of not understanding your marketing data? Tired o
 
 Data Scientist Mentor | Feeling not good enough? Don't think you are fit to be in the data science industry? Feeling lonely, stressed or even depressed? Wondering why you can't break into the industry? Wondering why no one is taking a chance on you? Considering additional education because you don't think you are qualified yet?
 
-### **Rhyme Sales pitch **
+### **Rhyme Sales pitch** 
 
 A sales pitch that rhymes tend to work better since it is easy to remember. It prompts the buyer to think about it more
 
@@ -251,7 +251,7 @@ To be on the advantageous side, draft 2 sales pitches, one using the obviously u
 
 You should be able to get your point across in under 140 characters (ideally 120 so others can share it)
 This calls for you to focus on selling what’s important.
-### **The Pixar Pitch **
+### **The Pixar Pitch** 
 
 This is the use of a “story” to convince your buyer. Stories stick more in people’s heads as compared to resonated facts.
 
@@ -260,12 +260,12 @@ The Guide to every great story
 
 Finding Nemo Example:
 
-***Once upon a time,**** there was a widowed fish, named Marlin, who was extremely protective of his only son, Nemo.*
-***Every day,**** Marlin warned Nemo of the ocean’s dangers and implored him not to swim far away.*
-***One day ****in an act of defiance, Nemo ignores his father’s warnings and swims into the open water.*
-***Because of that,**** he is captured by a diver and ends up in the fish tank of a dentist in Sydney.*
-***Because of that**** Marlin sets off on a journey to recover Nemo, enlisting the help of other sea creatures along the way.*
-***Until finally,**** Marlin and Nemo find each other, reunite and learn that love depends on trust.*
+Once upon a time, there was a widowed fish, named Marlin, who was extremely protective of his only son, Nemo.*
+Every day, Marlin warned Nemo of the ocean’s dangers and implored him not to swim far away.*
+One day in an act of defiance, Nemo ignores his father’s warnings and swims into the open water.*
+Because of that, he is captured by a diver and ends up in the fish tank of a dentist in Sydney.*
+Because of that Marlin sets off on a journey to recover Nemo, enlisting the help of other sea creatures along the way.*
+Until finally, Marlin and Nemo find each other, reunite and learn that love depends on trust.*
 
 Marking Data Scientist Example
 
@@ -304,7 +304,7 @@ A good subject line should contain the following:
 
 **Now Finish the worksheet and write your summary**
 
-**After you finish the worksheet you should have a short description of yourself and what makes you unique. Or you could have a concise and clear message of what you are selling (some examples below) **
+**After you finish the worksheet you should have a short description of yourself and what makes you unique. Or you could have a concise and clear message of what you are selling (some examples below)** 
 
 **Examples:**
 
@@ -334,6 +334,6 @@ I encourage you to post the description of your unique product in the slack # 3-
 
 **You’re a badass!**
 
-**You’re unique! **
+**You’re unique!** 
 
 **Never focus on what you don’t have, appreciate what you have to offer and if someone doesn’t see that, find a new buyer!**

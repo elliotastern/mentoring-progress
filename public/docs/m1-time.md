@@ -31,8 +31,8 @@ Before we discuss time management we should know the **“why”**
 
 These are all very important questions to reflect on to understand the why.
 
-And most of the answers will lead to your **mindset, discipline, **and **habits**.
-Are you willing to improve your **mindset, discipline, **and **habits**? If not, then you probably won’t fix your time management.
+And most of the answers will lead to your **mindset, discipline,** and **habits**.
+Are you willing to improve your **mindset, discipline,** and **habits**? If not, then you probably won’t fix your time management.
 
 Although, before we talk about time management we need to talk about **energy management.**
 
@@ -58,7 +58,7 @@ Experts even say, having a perfect balance between positive and negative thought
 
 Neither does having 2 times positive to negative thoughts!
 
-The number is actually closer to **2.9 times **positive thoughts than negative thoughts.
+The number is actually closer to **2.9 times** positive thoughts than negative thoughts.
 
 Meaning if you don’t have 3 times the amount of positive thoughts compared to negative thoughts then you often won’t feel an overall impact on your well-being.
 
@@ -124,9 +124,9 @@ or “There isn’t enough time”
 
 There are 168 hours each week:
 
-- 56 hours of sleep** - as someone who averaged 4 hours a night for like a decade, it will catch up to you. There is soooooo much research on how sleep impacts your productivity, diet, mental health, emotional health and almost everything in your life.
-- 7 hours of workout/exercise - **Similar to sleep
-- 40 hours of work/school**
+- **56 hours of sleep** - as someone who averaged 4 hours a night for like a decade, it will catch up to you. There is soooooo much research on how sleep impacts your productivity, diet, mental health, emotional health and almost everything in your life.
+- **7 hours of workout/exercise -** Similar to sleep
+- **40 hours of work/school**
 
 **You have 65 hours left. You have enough time!**
 
@@ -163,7 +163,7 @@ You have time, you’re just not making it a priority!
 - Most of our time is in quadrant 1, or so we think
 - Even though it’s the most important, urgent doesn’t mean it should be our number 1 priority. Where you want to be spending most of your time is quadrant 2
 
-**NOTE: **From many books, the feeling of overwhelming, anxiety about our schedule or “not enough time” is mainly due to storing the information in your mind whether that is because the task is “too large” or constant reminding, the solution is the same
+**NOTE:** From many books, the feeling of overwhelming, anxiety about our schedule or “not enough time” is mainly due to storing the information in your mind whether that is because the task is “too large” or constant reminding, the solution is the same
 
 - If it’s in your mind, it’s a waste of time
 - Write it down and/or break it down
@@ -235,22 +235,22 @@ Highly suggest you make your to-do list the night before, it normally takes me 1
 
 **My Tips for to-do lists:**
 
-- You’re the Master** - Remember you’re the master, not the to-do list! Meaning if you don’t follow the to-do list exactly because something came up **be kind to yourself**!
-- One thing at a time** - Give yourself permission to focus on one thing at a time, it’s normal for priorities to change and unforeseen circumstances to throw you off track. You have the choice to adjust and reprioritize
-- Priory tasks** - If you asked yourself if I only do this one task today, will I be satisfied today? And what if you don't do it?
-  - Give yourself at **most **3 primary tasks daily
+- **You’re the Master** - Remember you’re the master, not the to-do list! Meaning if you don’t follow the to-do list exactly because something came up **be kind to yourself**!
+- **One thing at a time** - Give yourself permission to focus on one thing at a time, it’s normal for priorities to change and unforeseen circumstances to throw you off track. You have the choice to adjust and reprioritize
+- **Priory tasks** - If you asked yourself if I only do this one task today, will I be satisfied today? And what if you don't do it?
+  - Give yourself at **most** 3 primary tasks daily
   - Do it first!
   - These should be ideally in your deep work time slots
-- Buffer time** - Give yourself more time than you estimate, it will almost always take longer and you will feel good
-- Too complex** - If the task is complex, break it down into smaller tasks
-- Get it off your mind** - If you have anxiety about a task, then you haven’t broken it down or planned it enough.
-- Know yourself **- Know when you are most productive and plan your deep work then
+- **Buffer time** - Give yourself more time than you estimate, it will almost always take longer and you will feel good
+- **Too complex** - If the task is complex, break it down into smaller tasks
+- **Get it off your mind** - If you have anxiety about a task, then you haven’t broken it down or planned it enough.
+- **Know yourself** - Know when you are most productive and plan your deep work then
 
 Your morning routine is the **most powerful habit** you can do, when you start your day off on the right foot, then it sets up how you will feel, act and do for the rest of the day.
 
 Tips from many books and resources:
 
-- Keep your phone out of reach of the bed**
+- **Keep your phone out of reach of the bed**
 - Keep your notifications off during deep work
 - Don’t snooze, get straight out of bed
 - Read your visions, goals and values
@@ -260,16 +260,16 @@ Tips from many books and resources:
 
 If you feel like a to-do list is not working for you, it is often easier to write a “not-to-do list”. Where you write the things you want to avoid, or stop and stick to it!
 
-**TIP: **If you find yourself skipping the important things, book them in your calendar. Book when you are going to the gym, spending time with loved ones, and schedule your bedtime.
+**TIP:** If you find yourself skipping the important things, book them in your calendar. Book when you are going to the gym, spending time with loved ones, and schedule your bedtime.
 
 ## Day Plan Example
 
 **Top priorities (max 3)**
-- Workout** **
+- Workout 
 - Finish time management doc
 - Start Roadmap activity
 
-**Day By Time example **
+**Day By Time example** 
 - 5:30 - wake up
 - Breakfast
 - 6 - 7- coding question
@@ -290,7 +290,7 @@ If you feel like a to-do list is not working for you, it is often easier to writ
 - Wake up
 - Breakfast
 - coding question
-- Finish time management doc**
+- **Finish time management doc**
   - Ideas
   - Habits
   - Time management
@@ -302,7 +302,7 @@ If you feel like a to-do list is not working for you, it is often easier to writ
 - Lunch
 - Workout
 - Cool down and shower
-- Start Roadmap activity**
+- **Start Roadmap activity**
 
 These are both just examples, either or works, but the “by time” example will make you feel like you are behind if you take longer on a task, so I highly suggest by task (right side example).
 
@@ -385,7 +385,7 @@ Since my body eats so much, I normally keep working while I eat so the time to e
 
 Occasionally I will take longer to make lunches because around lunch is when I am the least productive, thus this is normally when I cook a nicer lunch and call loved ones or listen to a podcast but again I count that as rest time not cooking.
 
-**Total hours for eating/cooking for a month: **~22.25 hours => ~ 5.6 hours per week
+**Total hours for eating/cooking for a month:** ~22.25 hours => ~ 5.6 hours per week
 
 I understand that not many people will agree with these techniques and yes I do eat the same thing for a week straight but that’s ok to me because I value time more than variety.
 
@@ -400,24 +400,24 @@ This is a technique invented in the 1980s by Francesco Cirillo that trains your 
 
 How does this work?
 
-You start your timer and after every **25 **minutes, you take a **5** minutes break.
-If you can focus for longer hours, then the technique suggests that after every **4 **hours, take a **15 to 30** minutes break.
+You start your timer and after every **25** minutes, you take a **5** minutes break.
+If you can focus for longer hours, then the technique suggests that after every **4** hours, take a **15 to 30** minutes break.
 
 25 minutes of work —> 5 minutes break —> 25 minutes of work
 4 hours of work —> 15-30 minutes break —> 4 hours of work
 
 ## **Benefits of using a pomodoro timer**
 
-- It helps you plan your time efficiently**
+- **It helps you plan your time efficiently**
 Sometimes we tend to underestimate or overestimate how long it takes for us to complete a particular task. The Pomodoro technique helps us to divide work into planned chunks such that we have a real sense of how much work we can do within a certain timeframe.
 
-- It helps us overcome procrastination**
+- **It helps us overcome procrastination**
 A task feels more manageable when done in a single-timed session. Instead of putting several hours of work at a go, you will only need to stay focused for 25 minutes which is enough to finish the task without losing focus. This helps you to get more work done and reduce the anxiety that comes with procrastination.
 
-- It reduces distractions**
+- **It reduces distractions**
 Often, we find ourselves doing things which take up the hours we should have been doing meaningful things. The pomodoro timer helps you to remain focused on doing a particular task without having to scroll through social media or do other tasks that might take up your concentration and waste your time.
 
-- It’s simple and flexible**
+- **It’s simple and flexible**
 The method is easy to use and can be used even without special training. You only need to turn on your timer while starting a task and after 25 minutes, you take a break, and repeat.
 
 You can watch these, [1](https://www.youtube.com/watch?v=mNBmG24djoY) or [2](https://www.youtube.com/watch?v=MOouSiUIwzc), videos to learn more about this technique and its benefits.
@@ -450,9 +450,9 @@ I am not going to go into too much detail about these techniques as I am still i
 ## BONUS: Podcast Recommendations
 
 - [Daily Motivations | Podcast on Spotify](https://open.spotify.com/show/1A4raDwUk6CPt2jTYsT7hl?si=fc4bde443abd430b)
-  - Top 3 favourites**
+  - **Top 3 favourites**
   - [DISCIPLINE YOUR MIND - Daily Motivations | Podcast on Spotify](https://open.spotify.com/episode/3tp9rvotYunLFcxILmJuKB?si=cb6ae9c4356347ff)
   - This has been in my morning routine for almost a year now
   - [DISCIPLINE IS EVERYTHING - Daily Motivations | Podcast on Spotify](https://open.spotify.com/episode/3ullTxDsmuVeUjUILfw5oB?si=4f29b9fa9f2f4f94)
   - This has been in my morning routine for almost a year now
-  - [FOCUS ON YOUR GROWTH EVERY DAY - Daily Motivations | Podcast on Spotify](https://open.spotify.com/episode/53Vuc6sRfrfYTiSHsXm6bm?si=a5bbabc1d1934070)** **
+  - [FOCUS ON YOUR GROWTH EVERY DAY - Daily Motivations | Podcast on Spotify](https://open.spotify.com/episode/53Vuc6sRfrfYTiSHsXm6bm?si=a5bbabc1d1934070) 

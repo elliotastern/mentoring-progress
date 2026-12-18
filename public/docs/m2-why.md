@@ -12,11 +12,11 @@
 
 Before we get started, let’s define some common terms
 
-- Full-Stack Project** - The term “full-stack” comes from software where you have the *front-end**** ***where it’s focused on the user interface (UI) and user experience (UX), meaning features that the user uses. Where the *backend *refers to the parts of the application that the user doesn’t use (ie database). Thus, a full-stack project means we have a small product that our user (who doesn’t know data) can interact with and it runs systematically.
+- **Full-Stack Project** - The term “full-stack” comes from software where you have the *front-end* where it’s focused on the user interface (UI) and user experience (UX), meaning features that the user uses. Where the *backend *refers to the parts of the application that the user doesn’t use (ie database). Thus, a full-stack project means we have a small product that our user (who doesn’t know data) can interact with and it runs systematically.
 
-- End-to-end Project - **This is often interchanged with “Full-stack Project” in our mentorship but to note, outside our mentorship, it is often considered for a project from data collection to results which can be done in a notebook. Yes, this can be true but our goal is to separate the User experience and the technical work.
+- **End-to-end Project -** This is often interchanged with “Full-stack Project” in our mentorship but to note, outside our mentorship, it is often considered for a project from data collection to results which can be done in a notebook. Yes, this can be true but our goal is to separate the User experience and the technical work.
 
-- Industry Project** - We define this by combining technical skills and soft skills. For example, we will take this Full-stack project, and teach you how to interact with teammates, git procedures, project planning, stakeholders presentations and business reports to show impact.
+- **Industry Project** - We define this by combining technical skills and soft skills. For example, we will take this Full-stack project, and teach you how to interact with teammates, git procedures, project planning, stakeholders presentations and business reports to show impact.
 # Intro: Why Build A Full-Stack Project?
 
 In the realm of data science, machine learning and other problem-solving roles, success extends beyond technical skills but also the constant navigation of decisions.

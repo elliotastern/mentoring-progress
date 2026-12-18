@@ -1,4 +1,4 @@
-# **Negotiations In General **
+# **Negotiations In General** 
 
 # Outline
 
@@ -12,16 +12,16 @@
 - What-if
 # Why Are Negotiations Important
 
-- They help you get paid for what you’re worth**
+- **They help you get paid for what you’re worth**
 Negotiating helps you get the complete compensation package and get paid your market value.
 
-- They help the employer understand the value you provide**
+- **They help the employer understand the value you provide**
 The employer needs to understand the value you will add to the company from the word go. Always communicate the project/task you are working on and your accomplishments.
 
-- They ensure you are being treated equally as other employees in the company**
+- **They ensure you are being treated equally as other employees in the company**
 It is so easy to get exploited by both the employer and teammates if you do not negotiate. Make sure you are working on the right tasks and you get the rightful compensation package with all the perks/benefits.
 
-- They save time and peace of mind**
+- **They save time and peace of mind**
 As I always say, it’s better to wait for 2-3 months to get a better role than to close an offer you will regret.
 # What Are Negotiations
 
@@ -34,45 +34,45 @@ I know what it feels like to settle for a job you don’t like, being “used”
 Let’s start with the general knowledge
 # Things To Know About Negotiations
 
-- Everything at once** - It’s better to negotiate all things at once so you can leverage other things that may be important to one party.
-- Timing is everything **- It is important to know the big picture of the company
+- **Everything at once** - It’s better to negotiate all things at once so you can leverage other things that may be important to one party.
+- **Timing is everything** - It is important to know the big picture of the company
   - Did they just have a big loss? Employers are willing to give less if the company just took a huge hit
   - Did they lose a big contributor? They are more likely to save you while they are in scramble mode
   - Did they just get a big win or funding? People are more willing to spend when they just got a big payday
   - How long have they tried to solve a problem or have a position open?
   - When is there a fiscal year? Employers are willing to pay more at the beginning of the fiscal year than closer to the end since they could have under-budgeted
-- Always take time **-  Don’t make any irrational decisions, take your time, and think it over with loved ones. Don’t feel pressured by their timeline
-- No one leaves 100% satisfied** - The most important thing is that you both want to leave happy, it is a compromise
-- Don’t mention value first** - The first person to give a **value **almost always loses
-- Do frame first** - The first person to give the **frame **has an advantage
+- **Always take time** - Don’t make any irrational decisions, take your time, and think it over with loved ones. Don’t feel pressured by their timeline
+- **No one leaves 100% satisfied** - The most important thing is that you both want to leave happy, it is a compromise
+- **Don’t mention value first** - The first person to give a **value** almost always loses
+- **Do frame first** - The first person to give the **frame** has an advantage
   - Be the first mover in establishing the right process: shape the terms of future engagement.
-- Be firm on substance, flexible on structure** - “I am looking for something around $120k and I am flexible on how we get there”
-- Address the logic of appropriateness** - Ask them what would someone do in this situation (in your shoes)
-- Show Empathy** - Show empathy for their concerns allowing them to focus on finding solutions rather than continued advocacy
+- **Be firm on substance, flexible on structure** - “I am looking for something around $120k and I am flexible on how we get there”
+- **Address the logic of appropriateness** - Ask them what would someone do in this situation (in your shoes)
+- **Show Empathy** - Show empathy for their concerns allowing them to focus on finding solutions rather than continued advocacy
   - Create Slack for the other person
   - Resisting unfair demands on substance is easier if you push back early on unfairness in the process.
-- Always Prepare** - Be the most prepared person in the room.
+- **Always Prepare** - Be the most prepared person in the room.
   - Know the facts, anticipate the arguments, and understand your weaknesses
   - Have a process strategy, don't just strategize the negotiation process; strategize the implementation process.
   - Leverage the social proof (data and statistics)
-- Negotiate process before substance **- If all parties can’t agree on the process then it will be harder for the substance
+- **Negotiate process before substance** - If all parties can’t agree on the process then it will be harder for the substance
   - Synchronize with the other side of the process.
   - Seek clarity and commitment to the process.
   - Normalize the process and encourage others to normalize it
   - A commitment to a very rigid process is not always possible
   - Keep a low priority for progress on individual issues, but a high priority for approving the final agreement.
-- Reflect on progress** - Misalignment in the process can be a real deal-breaker. Ensure that there is an agreement about what has been accomplished and what the path ahead looks like as early as possible
-- Give up control but clarify conditions - **In negotiations, you don’t need to control the process, the most important part is your conditions are known
+- **Reflect on progress** - Misalignment in the process can be a real deal-breaker. Ensure that there is an agreement about what has been accomplished and what the path ahead looks like as early as possible
+- **Give up control but clarify conditions -** In negotiations, you don’t need to control the process, the most important part is your conditions are known
   - This clarifies for the other side what is and isn’t important to you. Making their life easier keeps either side from “owning” and clinging to its preferred idea or approach
   - Help find a solution by encouraging multiple and often creative proposals
   - Process negotiations can become proxy wars for leverage and legitimacy.
   - Your willingness to incur costs in support of the process sends a credible signal of your commitment.
-- Seek equality, not an advantage - **When standing firm on principle, seek equality, not advantage, and address any substantive concerns that are affected by your stance
-- Don’t be Ambiguous** - Ambiguity contracts are not ideal but can be good if at a standstill
+- **Seek equality, not an advantage -** When standing firm on principle, seek equality, not advantage, and address any substantive concerns that are affected by your stance
+- **Don’t be Ambiguous** - Ambiguity contracts are not ideal but can be good if at a standstill
   - Commitments should be explicit, unambiguous, and informative
-- Credibility matters** - Safeguard your credibility by following through on your commitments, even the small ones.
-- Justify your offer but don’t **EVER **apologize
-- Nothing is official until signed** - Do not make anything public, until signed, and give them time to talk to the higher up
+- **Credibility matters** - Safeguard your credibility by following through on your commitments, even the small ones.
+- Justify your offer but don’t **EVER** apologize
+- **Nothing is official until signed** - Do not make anything public, until signed, and give them time to talk to the higher up
   - Nothing is agreed until everything is agreed!
 # (How)Preparing For The Ask
 

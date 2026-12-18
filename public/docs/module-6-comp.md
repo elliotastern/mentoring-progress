@@ -34,38 +34,38 @@ It helps you make an informed decision on whether to close the offer or find a b
 It helps you make an informed decision on whether to accept the offer or find a better employer who will support all your requirements.
 # The 3 Most Important Concepts In Negotiation
 
-- You should ALWAYS negotiate!**
+- **You should ALWAYS negotiate!**
 No matter how good you feel about the salary, negotiate! I made the mistake of not negotiating only to end up as the lowest-paid employee in my department
-- Know your value**
+- **Know your value**
 Even before you start the negotiation process, have in mind what your value is and what you want to come out with
 
-- Go higher than you think you can get**
+- **Go higher than you think you can get**
 Never give a minimum value while negotiating.
 
 # Types Of Compensation With Value
 
-- Equity or Stocks Share**
+- **Equity or Stocks Share**
   - This is not ideal if you are looking for a short-term role. Often, the company offers a small amount at first and after years, you get the rest.
   - It can be really good if you get it upfront though. (Assuming they are a big company or consistently growing long-term)
-- Pension Plan**.
-- Employer contributions match** - the company matches the amount of money you put in your retirement savings account.
-- Health/dental benefits**
+- **Pension Plan**.
+- **Employer contributions match** - the company matches the amount of money you put in your retirement savings account.
+- **Health/dental benefits**
   - Please make sure you confirm with your employer what it includes and whether it includes dependants and partners.
-- Number of days for vacation**
-- (Paid) Sick days**
-- Parental leave days**
-- Sponsor my career development or Allowance**
+- **Number of days for vacation**
+- **(Paid) Sick days**
+- **Parental leave days**
+- **Sponsor my career development or Allowance**
   - This can be a useful add-on if the pay is lower and you have a planned course you want to take.
   - Having the specifics on the cost and timing of the course will help
-- Ergonomic equipment**
-- Office Supplies or Equipment**
-- Severance** - A payment if the company goes bankrupt or cutbacks
+- **Ergonomic equipment**
+- **Office Supplies or Equipment**
+- **Severance** - A payment if the company goes bankrupt or cutbacks
   - Suggested for start-ups
-- Signing Bonus**
+- **Signing Bonus**
   - In the tech and data field, it is common to ask for a signing bonus from anywhere between $5k - $20k
   - There was a trending post (at the time I wrote this) that was going around about a $100k signing bonus for an entry-level LOL so you never know
   - Signing bonuses are great if you don’t plan to stay there long term but not great if staying long-term as your salary increase will be based on your base salary, thus it’s better to get that to increase the base
-- Paid Phone and/or plan**
+- **Paid Phone and/or plan**
 
 # Types Of Compensation Without Value (A.K.A Benefits)
 
@@ -94,9 +94,9 @@ Never give a minimum value while negotiating.
 No, I mean it, stop!
 
 In your worksheet, go over all the compensation packages and anything else you think of and write out your
-- Must-haves**
-- Nice-to-haves**
-- Rank** them for both this will give you a guide of what is a priority, what is important for you and what you will negotiate the hardest for.
+- **Must-haves**
+- **Nice-to-haves**
+- **Rank** them for both this will give you a guide of what is a priority, what is important for you and what you will negotiate the hardest for.
 I suggest you fill out this worksheet on the progress site (autosaves to your login) so it’s easy to review during negotiation. You can see an example below.
 # Example:
 
@@ -142,12 +142,12 @@ It’s your turn! Fill out your worksheet
   - Sometimes companies reward higher education even if not related
 - How big the company:
   - The larger the company the bigger % you can ask for than the average
-- Look for more than salary** - Try to find any of the additional perks/benefits the company offers.
+- **Look for more than salary** - Try to find any of the additional perks/benefits the company offers.
 # Incorrect Beliefs
 
-- Employer Will Extract The Offer - **Often people don’t negotiate because they think the employer will extract an offer.
+- **Employer Will Extract The Offer -** Often people don’t negotiate because they think the employer will extract an offer.
   - If you’re being reasonable, using data and backing up your points, why would they extract the offer
-- You Don’t Want To Seem Greedy**
+- **You Don’t Want To Seem Greedy**
   - You won’t seem greedy if it is rational and reasonable
   - If you have reasons and proof then it’s not greedy
   - 10% - 20% more than the previous number is pretty normal for medium to large size companies
@@ -246,13 +246,13 @@ In the first one, they're looking for the smallest number they can get away with
 
 At every stage of the interview process, your primary goal is to tell a story about how their company will be better with you on their team. Just keep telling that story over and over again.
 
-Every time they ask you a question, think,** "How can I answer this question in a way that adds another chapter to the story about how their company will be better if they bring me on board?"**
+Every time they ask you a question, think, **"How can I answer this question in a way that adds another chapter to the story about how their company will be better if they bring me on board?"**
 
 If you do change their thinking from "minimum number" to "number big enough to be persuasive", they may forget that you told them your salary expectations and focus on making a compelling offer instead.
 
 That may be enough to break away from your stated salary expectations, but what if you try this and still get an offer that's based on that information?
 
-2.** You already have a job offer**
+2. **You already have a job offer**
 
 You may have experienced something like this:
 
@@ -269,27 +269,27 @@ If that won't work, you can use this technique to negotiate a lowball job offer�
 Your options are slim, but you do have options even if you've already made the most common salary negotiation mistake!
 # To Know/Remember About Asking (For More)
 
-- It is Normal** - You might be nervous but to an HR/Recruiter/manager, it is normal to talk about money
+- **It is Normal** - You might be nervous but to an HR/Recruiter/manager, it is normal to talk about money
   - It’s in their job description to discuss this
   - Talking about money is **normal** because we work for money and we need money to survive
   - If a manager is uncomfortable with talking about THAT, that’s their issue
-- Always prepare**
+- **Always prepare**
   - Practice your ask
   - leverage the social proof (data and statistics)
-- Always research**
-- Not A Request or Gift** - Asking for more is not a request or gift it is a measure of your confidence and skills
-- Avoid sounding greedy/threatening/nervous **
-- Don't ask directly** - “How can we build a path to ___”
+- **Always research**
+- **Not A Request or Gift** - Asking for more is not a request or gift it is a measure of your confidence and skills
+- **Avoid sounding greedy/threatening/nervous**
+- **Don't ask directly** - “How can we build a path to ___”
   - “...including an extra week of vacation”
   - “...move closer to $98000”
   - It puts less pressure on them and won’t feel like such a threat
-- "Upon reflection"** - is a great professional transition to show your proof
-- “Based on Market Value”** - Is another way to say unvalued
-- Never apologize **- Justify your offer but don’t **EVER **apologize
+- **"Upon reflection"** - is a great professional transition to show your proof
+- **“Based on Market Value”** - Is another way to say unvalued
+- **Never apologize** - Justify your offer but don’t **EVER** apologize
   - If someone doesn’t see your value then mutually agree to the breakup
   - You don’t need to prove it to them
-- Salary Structure** - A lot of companies have a salary structure built in thus they can’t put you above it. Sometimes this is great for asking for a signing bonus or other benefits
-- Don’t say your minimum**
+- **Salary Structure** - A lot of companies have a salary structure built in thus they can’t put you above it. Sometimes this is great for asking for a signing bonus or other benefits
+- **Don’t say your minimum**
 - Goal: Disclose salary expectations to the company after receiving an offer.
 
 # Questions To Indirectly Ask About Compensation
@@ -332,7 +332,7 @@ As I mentioned earlier, if the employer doesn’t care about you, you shouldn’
 Make the decision that’s best for YOU.
 # Activity For Preparing For The Ask Or An Uncomfortable Situation
 
-**Tip: **When you plan to ask for more either through contract negotiation or for a raise you want to prepare as much as possible. An activity I do for difficult situations, I plan for how the conversation is going to go. I typically use a mind map to get all my fears, worries, thoughts, and ideas out then I try to make it a step-by-step plan.
+**Tip:** When you plan to ask for more either through contract negotiation or for a raise you want to prepare as much as possible. An activity I do for difficult situations, I plan for how the conversation is going to go. I typically use a mind map to get all my fears, worries, thoughts, and ideas out then I try to make it a step-by-step plan.
 
 Some of the questions are more for general negotiations so I will include an example below.
 

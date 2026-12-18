@@ -107,7 +107,7 @@ This will allow the other person to help you more efficiently.
 It is easy to feel discouraged when you don’t know how to solve a problem.
 Embrace the challenge and use this technique that I believe is fit for anyone looking for a solution.
 
-- Break your problem into smaller manageable problems**
+- **Break your problem into smaller manageable problems**
 If you can’t break down your problem, then you don’t understand it. These questions will help you narrow down to the root source.
 
 - What is the problem?
@@ -115,7 +115,7 @@ If you can’t break down your problem, then you don’t understand it. These qu
 - Does this problem matter if yes then why?
 - What do you know?
 
-- Change your mindset or perspective**
+- **Change your mindset or perspective**
 If you are stuck on a problem, try to view it from someone else’s view. Maybe you are missing the correct angle to view the problem and/or why it is important.
 
 If you change your perspective and you’re still stuck, change your mindset. Feed your mind with positive thoughts and reassure yourself that you’re going to solve the problem.
@@ -128,7 +128,7 @@ Great, so you know when to ask and how to structure your question, it is importa
 
 In this mentorship, two ways ensure effective communication.
 
-- SLACK**
+- **SLACK**
 Direct messaging on Slack.
 
 I have created a channel for each module and general introductions. If you feel that your question can be answered by any other person on the team, not only me, you can send it to the relevant channel.
@@ -136,7 +136,7 @@ I have created a channel for each module and general introductions. If you feel 
 If I am the one your question is meant for, send me a direct message.
 The good thing about Slack is that you can respond to questions on a thread. That way, you don’t mix up topics.
 
-- SCREENSHOTS + SHORT WRITE-UP**
+- **SCREENSHOTS + SHORT WRITE-UP**
 When Slack text is not enough, show the problem with screenshots (or a Zoom screen share) and a short written thought process.
 
 Explain what you tried, what you see, and what you want next. That usually beats a long meeting.

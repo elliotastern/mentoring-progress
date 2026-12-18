@@ -1,4 +1,4 @@
-# Designing Yourself As A Product`
+# Designing Yourself As A Product
 
 # Overview
 
@@ -12,16 +12,16 @@
 
 # Importance Of Designing Yourself As A Product
 
-- Helps you to stay ahead of the competition**
+- **Helps you to stay ahead of the competition**
 Position yourself so that you can uniquely solve your employer's problems. You can do this by leveraging your strengths or taking advantage of opportunities to give yourself an advantage over your competitors.
 
-- Helps employers to find you**
+- **Helps employers to find you**
 Design yourself well so job recruiters can’t stop knocking at your door. Be strategic and relevant, and you will effortlessly land top jobs.
 
-- It puts out your personality**
+- **It puts out your personality**
 Employers look for more than skills and experience; they also consider habits, behavior, talents, and a general work ethic. Your personality really counts towards that. Don’t be shocked if you have fewer skills than the rest but are still picked over by them.
 
-- Employers can easily recommend you**
+- **Employers can easily recommend you**
 Know the value you provide to employers and what you want to get in turn. This will help you to always settle for the best and get the best from employers. Employers recommend you when they know you can get the job done and right.
 # What Is Included In “Designing Yourself As A Product”
 
@@ -105,15 +105,15 @@ Additionally, when you are in a small team/company you won’t necessarily…
 Thus, having a little bit of knowledge of each is great, but most of the time, it is not ideal.
 # The Importance Of Having A Niche
 
-- Fewer competitors**
+- **Fewer competitors**
 Focusing on a small area makes it easier for you to stand out from the competition
-- Greater expertise**
+- **Greater expertise**
 When you focus on a particular niche, you sharpen your skills in the area and become an expert. This in turn makes you attract potential clients
-- Higher rates**
+- **Higher rates**
 When you specialize in a particular niche, you may be able to charge higher rates for your services as you can offer a level of expertise or knowledge that is not readily available elsewhere
-- Better marketing**
+- **Better marketing**
 Marketing yourself to potential clients is easier when you have a niche.
-- Greater job satisfaction**
+- **Greater job satisfaction**
 When you focus on an area you are passionate about, you find work more fulfilling and enjoyable
 Overall, focusing on a niche can help you to differentiate yourself in the market and offer unique value to your clients
 

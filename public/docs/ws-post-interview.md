@@ -27,9 +27,9 @@ After every interview, it is important to reflect. Take a few breaths, go for a 
   - If you think you can improve it then, tweak your answer
   - If you think you got it correct, confirm it online or with someone
 
-**NOTE**: This helps you remember what to improve for next time. My suggestion would be to keep a log of all your interview experience (E.g. [Job Tracker](https://docs.google.com/spreadsheets/u/0/d/1V0nwQSdzex4NIz1En9hU1UnXG2E_a7s2VRNmHKDgHDE/edit) in  Sheet 5 in the notes column, Google Docs, Google Sheets, in-person notebook, etc)
+**NOTE**: This helps you remember what to improve for next time. My suggestion would be to keep a log of all your interview experience (E.g. [Job Tracker](https://docs.google.com/spreadsheets/u/0/d/1V0nwQSdzex4NIz1En9hU1UnXG2E_a7s2VRNmHKDgHDE/edit) in Sheet 5 in the notes column, Google Docs, Google Sheets, in-person notebook, etc)
 
-**Recommend: **Send your mentor a short Slack reflection on the interview
+**Recommend:** Send your mentor a short Slack reflection on the interview
 
 ## Reflection on company/team/compensations
 

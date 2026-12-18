@@ -1,32 +1,32 @@
-**Roadmap To**** Data Science  Assessment Checklist**
+**Roadmap To Data Science Assessment Checklist**
 
-**This image reminds you of what is important in being a data scientist. Yes, you need to know some maths, stats, and computer science but it is also essential to have domain/business knowledge. The list below can vary from position to position. ****View this list as a high-level skill wishlist.**
+**This image reminds you of what is important in being a data scientist. Yes, you need to know some maths, stats, and computer science but it is also essential to have domain/business knowledge. The list below can vary from position to position. View this list as a high-level skill wishlist.**
 
-**NOTE: **You will save one of the below checklists in a future worksheet ([Creating the Optimal Roadmap](https://docs.google.com/document/d/1ZoUIQOJ83esIfYHPdNVa0ATtdhtHLvIxd4g6AIYJ-SI/edit?usp=sharing)), for your own personal assessment.
-I want to remind you that **NO, YOU DO NOT NEED ALL **listed knowledge/skills, this is just a high level. I don’t even have all of these; I have never web crawled or data scraped, it’s been on my list for a while but I was always given the data via projects, data science competitions, internships or experience. Please don’t let this list overwhelm you! The more skilled you are in one aspect, the more you can hide your weaknesses. The more balanced you are, the more beneficial it will be in the long run.
+**NOTE:** You will save one of the below checklists in a future worksheet ([Creating the Optimal Roadmap](https://docs.google.com/document/d/1ZoUIQOJ83esIfYHPdNVa0ATtdhtHLvIxd4g6AIYJ-SI/edit?usp=sharing)), for your own personal assessment.
+I want to remind you that **NO, YOU DO NOT NEED ALL** listed knowledge/skills, this is just a high level. I don’t even have all of these; I have never web crawled or data scraped, it’s been on my list for a while but I was always given the data via projects, data science competitions, internships or experience. Please don’t let this list overwhelm you! The more skilled you are in one aspect, the more you can hide your weaknesses. The more balanced you are, the more beneficial it will be in the long run.
 
 For the following list, some items have a “(stand out)” label to notify which ones will make you stand out
 **Pre-Work Question:**
 **Check the box for how you will be answering the following checklist. Note: You want to check the one with most of the boxes in the checklist checked.**
-- Level 1: Knowledge - **Has learnt it
-- Level 2: Practical (Entry-level) - **Has done or used it in a project or applicable skills
-- Level 3: Data ****Role (ie Scientist/Engineer/Analyst) ****(Intermediate)  - **Confident to do it independently (with Google for support of course) or lead the project/task
-- Level 4: Data ****Role (ie Scientist/Engineer/Analyst) ****(Lead) - **Can teach others on the topic or lead a team to a solution
+- **Level 1: Knowledge -** Has learnt it
+- **Level 2: Practical (Entry-level) -** Has done or used it in a project or applicable skills
+- **Level 3: Data Role (ie Scientist/Engineer/Analyst) (Intermediate) -** Confident to do it independently (with Google for support of course) or lead the project/task
+- **Level 4: Data Role (ie Scientist/Engineer/Analyst) (Lead) -** Can teach others on the topic or lead a team to a solution
 
 <h2 id="ds">Roadmap Data Scientist</h2>
 
-- Mindset & Attitude**
+- **Mindset & Attitude**
   - Willing to continuously and constantly learn
   - Enjoys problem-solving
   - Enjoys open-ended questions
   - Independent Learner
-- Programming**
+- **Programming**
   - Python (But R would be a not-so-close second)
   - Intermediate programming skills (See Appendix)
   - Libraries that manipulate data: Pandas, Numpy, SciPy
   - Libraries for visualization: Matplotlib, Seaborn, Plotly
   - Libraries for web crawling or data scraping: Scrap, BeautifulSoup
-- Mathematics & Statistics **
+- **Mathematics & Statistics**
   - Mathematics
   - Linear algebra
   - Calculus  (Preferably multivariable calculus)
@@ -37,14 +37,14 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Hypothesis and A/B testing
   - Sampling techniques
   - Loss functions
-- Data Preparation**
+- **Data Preparation**
   - Data Cleaning
   - Data Wrangling
   - Data processing
   - Exploratory Data Analysis
   - Feature Engineering
   - Feature Selection
-- Modelling**
+- **Modelling**
   - At least one ML Framework (ie Scikit-learn)
   - Comparing models
   - Hyper-parameter tuning
@@ -55,7 +55,7 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Support Vector Machine (SVM)
   - KNN
   - Etc
-  - Deep Learning (****Niches** - Ideally a good knowledge of at least one)
+  - **Deep Learning (Niches** - Ideally a good knowledge of at least one)
   - At Least one DL Framework (ie TensorFlow or PyTorch)
   - Niches
   - Computer vision
@@ -69,12 +69,12 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Graph Neural Network (GNN)
   - Neural Networks (NN)
 **NOTE**: The more you know, the more problems you could solve
-- Must have non-technical skills**
+- **Must have non-technical skills**
   - Communication
   - Explaining complex topics to someone at a high-level
   - Teamwork/leadership
   - Time/Project Management
-- Interpretation & telling a story with data**
+- **Interpretation & telling a story with data**
   - Presenting findings
   - Public Speaking
   - Inference
@@ -87,7 +87,7 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Visualizing data
   - Inline visualizations
   - Dashboards (at least one tableau, Power BI, Kibana, create your own with Python visualization libraries, etc)
-- Databases & Querying**
+- **Databases & Querying**
   - Relational DBs + SQL
   - Basic to Intermediate Knowledge (
   - Small or medium teams/companies: Medium to high knowledge
@@ -95,7 +95,7 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Complex schemes (snowflake schemes)
   - (Stand Out) Non-relational (NoSQL)
   - (Stand Out) Data warehouses, data lakes and cloud DB
-- (Stand Out) Model Deployment**
+- **(Stand Out) Model Deployment**
   - API’s
   - User Interface (UI) / User Experience (UX)
   - What type of inference will your model perform
@@ -103,7 +103,7 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Pickle
   - JobLib
   - etc
-- (Stand Out) Experimental tracking**
+- **(Stand Out) Experimental tracking**
   - To know:
   - What is it?
   - Why is it important?
@@ -113,27 +113,27 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Weights and Biases
   - Tensorboard
   - Neptune
-- (Stand Out) Pipeline and infrastructure automation**
+- **(Stand Out) Pipeline and infrastructure automation**
   - To know:
   - What is it?
   - Why is it important?
   - ETL
   - Pipelines
-- (Stand Out) Containers and Orchestration**
+- **(Stand Out) Containers and Orchestration**
   - (Intermediate) Docker or any other container platforms
   - To know:
   - What is it?
   - Why is it important?
   - When would you use it?
-- (Stand Out) ML in production (MLOps)**
+- **(Stand Out) ML in production (MLOps)**
 
 <h2 id="da">Roadmap Data Analyst</h2>
 
-- Mindset & Attitude**
+- **Mindset & Attitude**
   - Willing to continuously and constantly learning
   - Enjoys telling a story with data
   - Independent Learner
-- BI Tools - Power BI or Tableau **
+- **BI Tools - Power BI or Tableau**
   - Understand Data Fundamentals:
   - Familiarize yourself with data types (numerical, categorical, date/time).
   - Understand data cleaning and preprocessing techniques.
@@ -169,13 +169,13 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Publish reports and dashboards for sharing within your organization.
   - Understand permissions and sharing settings.
   - Version Control (if applicable) - Learn how to manage different versions of your reports (Power BI Service, Tableau Server).
-- Excel/Goo****gle Sheets**
+- **Excel/Google Sheets**
   - Filters
   - Pivot Tables
   - Programming/equations
   - Visualizations/Charts
   - Data Lookup Functions - LOOKUP, HLOOKUP, VLOOKUP, MATCH and INDEX
-- Databases & Querying**
+- **Databases & Querying**
   - Relational DBs + SQL
   - Intermediate SQL Skills (See Appendix)
   - Small or medium teams/companies: Medium to high knowledge
@@ -183,22 +183,22 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Complex schemes (snowflake schemes)
   - (Stand Out) Non-relational (NoSQL)
   - (Stand Out) Data warehouses, data lakes and cloud DB
-- Statistics **
+- **Statistics**
   - Descriptive statistics
   - Probabilities Distributions (Including conditional and Bayes Theorem)
   - Hypothesis and A/B testing
   - Sampling techniques
-- Data Preparation: **
+- **Data Preparation:**
   - Data Cleaning
   - Data Wrangling
   - Data processing
   - Exploratory Data Analysis
-- Must have non-technical skills**
+- **Must have non-technical skills**
   - Communication
   - Explaining complex topics to someone at a high level
   - Teamwork/leadership
   - Time/Project Management
-- Interpretation & telling a story with data**
+- **Interpretation & telling a story with data**
   - Presenting findings
   - Public Speaking
   - Inference
@@ -212,13 +212,13 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Visualizing data
   - Inline visualizations
   - Dashboards (at least one tableau, Power BI, Kibana, create your own with Python visualization libraries, etc)
-- Programming**
+- **Programming**
   - Preferably Python but R or SAS would be a close second
   - Basic to Intermediate Python skills (See Appendix)
   - Libraries that manipulate data: Pandas, Numpy, SciPy
   - Libraries for visualization: Matplotlib, Seaborn, Plotly
   - Libraries for web crawling or data scraping: Scrap, BeautifulSoup
-- (Stand Out) Pipeline and infrastructure automation**
+- **(Stand Out) Pipeline and infrastructure automation**
   - To know:
   - What is it?
   - Why is it important?
@@ -226,16 +226,16 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Pipelines
 <h2 id="mle">Roadmap Machine Learning Engineering (MLE)</h2>
 
-- Mindset & Attitude**
+- **Mindset & Attitude**
   - Willing to continuously and constantly learning
   - Enjoys problem-solving
   - Enjoys open-ended questions
   - Independent Learner
-- Programming**
+- **Programming**
   - Python
   - Software Engineering Programming skills
   - Libraries that manipulate data: Pandas, Numpy, SciPy
-- Mathematics & Statistics **
+- **Mathematics & Statistics**
   - Mathematics
   - Linear algebra
   - Calculus  (preferably multivariable calculus)
@@ -245,10 +245,10 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Probabilities Distributions (Including conditional and Bayes Theorem)
   - Hypothesis and A/B testing
   - Loss functions
-- Data Preparation: **
+- **Data Preparation:**
   - Feature Engineering
   - Feature Selection
-- Modelling**
+- **Modelling**
   - At least one ML Framework (ie TensorFlow, Pytorch, Scikit-learn, etc)
   - Comparing modules
   - Hyper-parameter tuning
@@ -271,7 +271,7 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Graph Neural Network (GNN)
   - Neural Networks (NN)
 **NOTE**: The more you know, the more problems you could solve
-- Model Deployment**
+- **Model Deployment**
   - API’s
   - User Interface (UI) / User Experience (UX)
   - What type of inference will your model perform
@@ -279,13 +279,13 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Pickle
   - JobLib
   - etc
-- Containers and Orchestration**
+- **Containers and Orchestration**
   - (Intermediate) Docker Kubernetes or any other container solutions
   - To know:
   - What is it?
   - Why is it important?
   - When would you use it?
-- Experimental tracking**
+- **Experimental tracking**
   - To know:
   - What is it?
   - Why is it important?
@@ -295,19 +295,19 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Weights and Biases
   - Tensorboard
   - Neptune
-- Pipeline and infrastructure automation**
+- **Pipeline and infrastructure automation**
   - To know:
   - What is it?
   - Why is it important?
-- ML in production (MLOps)**
+- **ML in production (MLOps)**
   - Model Metrics
   - Monitoring
-- Non-technical skills**
+- **Non-technical skills**
   - Communication
   - Explaining complex topics to someone at a high level
   - Teamwork/leadership
   - Time/Project Management
-- Databases & Querying**
+- **Databases & Querying**
   - Relational DBs + SQL
   - Large teams/companies: Basic Knowledge
   - Small or medium teams/companies: Medium to high knowledge
@@ -315,7 +315,7 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Complex schemes (snowflake schemes)
   - (Stand Out) Non-relational (NoSQL)
   - (Standout) Data warehouses, data lakes and cloud DB
-- (Stand Out) Interpretation & telling a story with data**
+- **(Stand Out) Interpretation & telling a story with data**
   - Presenting findings
   - Public Speaking
   - Inference
@@ -331,33 +331,33 @@ For the following list, some items have a “(stand out)” label to notify whic
 
 <h2 id="de">Roadmap Data Engineer</h2>
 
-- Mindset & Attitude**
+- **Mindset & Attitude**
   - Willing to continuously and constantly learning
   - Enjoys telling a story with data
   - Independent Learner
-- Programming**
+- **Programming**
   - Python, Java, Scala, or similar languages.
   - Software Engineering Programming skills
-- Database Management:**
+- **Database Management:**
   - Relational databases (e.g., PostgreSQL, MySQL, SQL Server).
   - NoSQL databases (e.g., MongoDB, Cassandra, Redis)
-- Data Warehousing:**
+- **Data Warehousing:**
   - Experience with data warehousing solutions like Amazon Redshift, Google BigQuery, or Snowflake.
-- ETL (Extract, Transform, Load):**
+- **ETL (Extract, Transform, Load):**
   - Designing and implementing ETL processes to extract data from various sources, transform it, and load it into a data warehouse.
-- Data Modeling:**
+- **Data Modeling:**
   - Knowledge of dimensional and normalized data modelling techniques.
-- Data Pipeline Orchestration:**
+- **Data Pipeline Orchestration:**
   - Familiarity with tools like Apache Airflow, Luigi, or similar for orchestrating data pipelines.
-- Big Data Technologies:**
+- **Big Data Technologies:**
   - Hadoop ecosystem (HDFS, MapReduce, Hive, Pig, etc.).
   - Apache Spark for distributed data processing.
   - Real-time data processing (Apache Kafka)
-- Data Integration and APIs:**
+- **Data Integration and APIs:**
   - Experience with integrating data from various sources like RESTful APIs, SOAP, etc.
-- Cloud Platforms:**
+- **Cloud Platforms:**
   - Proficiency in cloud platforms like AWS, Google Cloud Platform (GCP), or Azure.
-- DevOps: **
+- **DevOps:**
   - Data Version Control: Using tools like Git for version control of data pipelines and scripts.
   - Data Quality and Testing: Implementing data quality checks and testing procedures.
   - Monitoring and Logging: Setting up monitoring systems for data pipelines and logging for debugging.
@@ -370,40 +370,40 @@ For the following list, some items have a “(stand out)” label to notify whic
   - Why is it important?
   - When would you use it?
 
-- Data Visualization:**
+- **Data Visualization:**
   - Experience with tools like Tableau, Power BI, or similar for data visualization.
 
 <h2 id="ai_research">Roadmap AI Researcher</h2>
 
-- Mindset & Attitude**
+- **Mindset & Attitude**
   - Willing to continuously and constantly learn
   - Comfortable with open-ended, ambiguous problems
   - Enjoys reading papers and questioning assumptions
   - Independent Learner
-- Mathematics & Statistics (depth)**
+- **Mathematics & Statistics (depth)**
   - Linear algebra
   - Multivariable calculus
   - Probability and measure-style intuition (distributions, Bayes)
   - Optimization / loss landscapes
   - Statistical learning theory basics (bias–variance, generalization)
-- Research stack**
+- **Research stack**
   - Python
   - At least one deep learning framework (PyTorch preferred; JAX/TensorFlow ok)
   - Experiment tracking and reproducible training runs
   - Reading and implementing papers from arXiv / conference proceedings
-- Core ML / DL**
+- **Core ML / DL**
   - Classical ML baselines (why they fail for your problem)
   - Neural nets: CNNs / Transformers / sequence models as relevant to your focus
   - Evaluation: metrics, ablations, error analysis
-- Communication & scholarship**
+- **Communication & scholarship**
   - Writing clear experiment notes / READMEs
   - Presenting results (talks, posters, or blog-style writeups)
   - Literature review: related work, citations, honest limitations
-- (Stand Out) Systems for research**
+- **(Stand Out) Systems for research**
   - GPU / cluster basics; job scripts or Colab/Cloud GPUs
   - Version control for code + data/config
   - Reproducing a published result end-to-end
-- (Stand Out) Adjacent applied skills**
+- **(Stand Out) Adjacent applied skills**
   - Light software engineering (tests, packaging) for shareable code
   - Optional: RL, multimodal, or domain specialty matching your target labs/teams
 
@@ -430,7 +430,7 @@ Now check off where you are. Then take the [datacamps Python assessment](https:/
   - Data Structures
   - Comprehensions
   - Collections
-  - args & **kwargs
+  - **args &** kwargs
   - Inheritance
   - Dunder (magic) Methods
   - PIP
@@ -454,7 +454,7 @@ Now check off where you are. Then take the [datacamps Python assessment](https:/
 
 ### (Intermediate) Object Orientation Programming (OOP)
 
-****UNDER CONSTRUCTION - New Version COMING SOON****
+UNDER CONSTRUCTION - New Version COMING SOON
 
 This will be really beneficial for you for the larger companies or the job titles that require more software engineering such as Data Engineer or Machine Learning Engineer.
 
@@ -543,6 +543,6 @@ Now check off where you are. Then take the [datacamps SQL assessments](https://a
   - Unions
   - Subqueries
 - Advanced
-  - Query Optimization** - This competency includes the ability to demonstrate an understanding of the order of operations performed by the database server and can minimize time and space requirements.
-  - Data Modeling** - This competency includes the ability to create effective UML diagrams of tables and relationships.
-  - Indexing, window functions, pivots** - This competency includes understanding the role of indexes in query optimization, design indexes with appropriate keys to assist in query optimization, use window functions to create trailing averages, running sums, and can rotate data using PIVOT.
+  - **Query Optimization** - This competency includes the ability to demonstrate an understanding of the order of operations performed by the database server and can minimize time and space requirements.
+  - **Data Modeling** - This competency includes the ability to create effective UML diagrams of tables and relationships.
+  - **Indexing, window functions, pivots** - This competency includes understanding the role of indexes in query optimization, design indexes with appropriate keys to assist in query optimization, use window functions to create trailing averages, running sums, and can rotate data using PIVOT.

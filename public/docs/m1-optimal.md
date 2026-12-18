@@ -2,7 +2,7 @@
 
 From the Roadmap Data Science, you gathered what skills you need to improve on, now we are going to build them in a week-by-week plan.
 
-**Recall: **Reverse Engineered job search
+**Recall:** Reverse Engineered job search
 
 - Accept an offer ( ~ 3 days)
 - Contract(s) Negotiation ( ~ 1 week)
@@ -43,10 +43,10 @@ With…
 
 **Pre-Work Question:**
 **Check the box for how you will be answering the following checklist. Note: You want to check the one with most of the boxes in the checklist checked.**
-- Level 1: Knowledge - **Has learnt it
-- Level 2: Practical (Entry-level) - **Has done or used it in a project or applicable skills
-- Level 3: Data Scientist (Intermediate)  - **Confident to do it independently (with google for support of course) or lead the project/task
-- Level 4: Data Scientist (Lead) - **Can teach others on the topic or lead a team to a solution
+- **Level 1: Knowledge -** Has learnt it
+- **Level 2: Practical (Entry-level) -** Has done or used it in a project or applicable skills
+- **Level 3: Data Scientist (Intermediate) -** Confident to do it independently (with google for support of course) or lead the project/task
+- **Level 4: Data Scientist (Lead) -** Can teach others on the topic or lead a team to a solution
 
 **{Please copy and paste the checklist here for the role(s) you are targeting}**
 
@@ -70,7 +70,7 @@ With…
   - Data Structures
   - Comprehensions
   - Collections
-  - args & **kwargs
+  - **args &** kwargs
   - Inheritance
   - Dunder (magic) Methods
   - PIP
@@ -105,9 +105,9 @@ With…
   - Unions
   - Subqueries
   - Advanced
-  - Query Optimization** - This competency includes the ability to demonstrate an understanding of the order of operations performed by the database server and can minimize time and space requirements.
-  - Data Modeling** - This competency includes the ability to create effective UML diagrams of tables and relationships.
-  - Indexing, window functions, pivots** - This competency includes understanding the role of indexes in query optimization, design indexes with appropriate keys to assist in query optimization, use window functions to create trailing averages, running sums, and can rotate data using PIVOT.
+  - **Query Optimization** - This competency includes the ability to demonstrate an understanding of the order of operations performed by the database server and can minimize time and space requirements.
+  - **Data Modeling** - This competency includes the ability to create effective UML diagrams of tables and relationships.
+  - **Indexing, window functions, pivots** - This competency includes understanding the role of indexes in query optimization, design indexes with appropriate keys to assist in query optimization, use window functions to create trailing averages, running sums, and can rotate data using PIVOT.
 
 ## From the document [Roadmap To Data Science](https://docs.google.com/document/u/0/d/1rNfVXTi0cAGKPh0KBKviXBBZxoJRgohlJodvQqz3vbw/edit), we saw the different levels of version control, now check off where you are below.
 
@@ -154,14 +154,14 @@ With…
 ## How much time do you have a week? Remember we all got 168 hours in a week and we want to plan without burning out, by giving ourselves a buffer period for our goals. We are going to break down your time, please fill in each specified number of hours per week for each task. If you doing a range, take the max for the total calculation. The point of this exercise is to visualize where we spend most of our time, where we can improve and see how much time we have for our goals.
 
 **Hours of Sleep a week:**
-**Hours of workout/exercise a week: **
-**Hours of work a week: **
-**Hours of school a week: **
-**Hours of Hygiene/self-care a week: **
-**Hours of cooking/eating a week: **
-**Hours of rest/relaxing/dating/fun a week: **
-**Hours of “life” things (groceries, bills, etc) a week: **
-**Hours leftover a week (168 - the total of the above): **
+**Hours of workout/exercise a week:** 
+**Hours of work a week:** 
+**Hours of school a week:** 
+**Hours of Hygiene/self-care a week:** 
+**Hours of cooking/eating a week:** 
+**Hours of rest/relaxing/dating/fun a week:** 
+**Hours of “life” things (groceries, bills, etc) a week:** 
+**Hours leftover a week (168 - the total of the above):** 
 
 ## From the [Time management](https://docs.google.com/document/u/0/d/1K73pgS7lLuVZ4rAZ3HyC155nXHgTrcb54dtr_gklIxA/edit) document, we saw the biggest time wasters, and how can we remove them, batch them, automate them or delegate them. Now you are going to write your biggest time wasters (think about these as anything YOU want to improve), then write how you can slowly get your time back. If you have no idea how to improve them just write down the time-wasters in your life.
 
@@ -172,28 +172,28 @@ With…
 -
 -
 **Day Plan:**
-- Top 3 Priorities:**
+- **Top 3 Priorities:**
 
-- Day**
+- **Day**
 
-- From the **[Time management](https://docs.google.com/document/u/0/d/1K73pgS7lLuVZ4rAZ3HyC155nXHgTrcb54dtr_gklIxA/edit)** document, we learned the importance of the difference between an Optimizer VS Simplifier, please indicate which one is more like yourself. Think about this as goal-based, not task-based. Please fill in what you think you are Locally and Globally below. Then compare it to the ideal local - Simplifier and global - optimizer and plan how you will slowly transition to the ideal. **
+- **From the** [Time management](https://docs.google.com/document/u/0/d/1K73pgS7lLuVZ4rAZ3HyC155nXHgTrcb54dtr_gklIxA/edit) **document, we learned the importance of the difference between an Optimizer VS Simplifier, please indicate which one is more like yourself. Think about this as goal-based, not task-based. Please fill in what you think you are Locally and Globally below. Then compare it to the ideal local - Simplifier and global - optimizer and plan how you will slowly transition to the ideal.** 
 **Locally:**
 **Globally:**
 
 ## Now we are going to practice our goal planning. We just found out what we are lacking and what we need to improve, so you are going to estimate a plan and build out how to improve those skills by adding them to the timeline below. The “Typical project-based week-by-week mentorship plan” is based on the goal of looking to start the next position in 3-4 months with a buffer of 2 months. While assuming 20 hours per week minimum with the goal of being a data scientist. Think of this as a rough draft then you will tailor this in the next meeting with the mentor. If your roadmap is longer than 3 months then we are going only fill the first 3 months and the end goal date. Feel free to add/remove items.
 
 **Task To-do List:**
-- Review the unchecked skills from question 1, now let’s add them to the tentative below, for when you plan to learn them.**
-- Review each item in the **[06 - To Start Learning/Practicing/Doing](https://docs.google.com/document/d/1nj69vyivBhEbScsghnDmV6qmiyaAk7x_ZxHEs-gD3do/edit?usp=sharing)**, then add them to the Tentative Schedule below, for when you plan to learn them.**
-  - Python/coding level**
-  - Git**
-  - Markdown**
-  - etc**
-- If you are working on removing bad habits, I would add them to the habit list as well. (ie Put my phone in another room while working)**
+- **Review the unchecked skills from question 1, now let’s add them to the tentative below, for when you plan to learn them.**
+- **Review each item in the** [06 - To Start Learning/Practicing/Doing](https://docs.google.com/document/d/1nj69vyivBhEbScsghnDmV6qmiyaAk7x_ZxHEs-gD3do/edit?usp=sharing)**, then add them to the Tentative Schedule below, for when you plan to learn them.**
+  - **Python/coding level**
+  - **Git**
+  - **Markdown**
+  - **etc**
+- **If you are working on removing bad habits, I would add them to the habit list as well. (ie Put my phone in another room while working)**
 
 **Tentative Schedule**
 
-**GOAL OF START DATE FOR NEXT POSITION:**** **
+**GOAL OF START DATE FOR NEXT POSITION:** 
 
 **WEEK 1:**
 - HABITS
@@ -214,7 +214,7 @@ With…
   - This Worksheet
 - PROJECT: Brainstorm project ideas
   - Start thinking about what your project should include (if you have no idea where to get started, wait for module 2)
-**WEEK MILESTONE 1: **Have goals set and a road map built
+**WEEK MILESTONE 1:** Have goals set and a road map built
 
 **WEEK 2:**
 - HABITS
@@ -228,8 +228,8 @@ With…
   - Choose a project idea from your list of possibilities
   - Have the “Must-have” list of technical skills for the project
   - Have the “Nice to have” list of technical skills for the project
-**WEEK MILESTONE 2: **Little habits to start early for this journey
-**PROJECT DELIVERABLE 2:  **Have project planned (Tools, skills, deadlines)
+**WEEK MILESTONE 2:** Little habits to start early for this journey
+**PROJECT DELIVERABLE 2:** Have project planned (Tools, skills, deadlines)
 
 **WEEK 3:**
 - HABITS
@@ -244,8 +244,8 @@ With…
   - [GitHub](https://docs.google.com/document/u/0/d/1f83bDSRjLRDBPOyFt_3XsG1glgR05Qt1VwFx9L9ke84/edit)
 - PROJECT:
   - Start to look for dataset(s)
-**WEEK MILESTONE 3: **A plan to optimize portfolio and portfolio reviewed
-**PROJECT DELIVERABLE 3: **Have several datasets gathered
+**WEEK MILESTONE 3:** A plan to optimize portfolio and portfolio reviewed
+**PROJECT DELIVERABLE 3:** Have several datasets gathered
 
 **WEEK 4:**
 - HABITS
@@ -259,8 +259,8 @@ With…
   - [Applying Via LinkedIn](https://docs.google.com/document/d/1DQ8a1qqZk7amkURiIatR2oZTHweW2QHpFWMdVjSjRzM/edit?usp=sharing)
 - PROJECT:
   - Finalize  datasets
-**WEEK MILESTONE 4: **Improved LinkedIn
-**PROJECT DELIVERABLE 4: **Chosen dataset(s)
+**WEEK MILESTONE 4:** Improved LinkedIn
+**PROJECT DELIVERABLE 4:** Chosen dataset(s)
 
 **WEEK 5:**
 - HABITS
@@ -276,7 +276,7 @@ With…
 - PROJECT:
   - Data cleaning
   - Start data formatting
-**WEEK MILESTONE 5: **
+**WEEK MILESTONE 5:** 
 **PROJECT DELIVERABLE 5**: Clean and formatted dataset(s)
 
 **WEEK 6:**
@@ -295,7 +295,7 @@ With…
 - PROJECT:
   - Exploratory data analysis (EDA)
   - Start preparing for data engineering
-**WEEK MILESTONE 6: **Modules complete
+**WEEK MILESTONE 6:** Modules complete
 **PROJECT DELIVERABLE 6**: EDA complete
 
 **WEEK 7:**
@@ -371,7 +371,7 @@ With…
   - Add any additional advanced features
   - Put it on LinkedIn and pin it on GitHub
   - Touch-up comments, readme, documentation, visualizations and inference
-**WEEK(S) MILESTONE: **You have the mindset, confidence and skills to break into the industry!
+**WEEK(S) MILESTONE:** You have the mindset, confidence and skills to break into the industry!
 **PROJECT DELIVERABLE FINAL**: Have a project ready for employers that you are comfortable discussing and proud of!
 
-**GOAL: **
+**GOAL:** 

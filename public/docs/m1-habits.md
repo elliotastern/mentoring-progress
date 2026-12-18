@@ -31,9 +31,9 @@ I remember when I watched an interview with [Micheal Phelps](https://en.wikipedi
 
 If we do the math…
 
-1 day extra * 52 weeks in a year * 24 years, the length of his career = 1248 days more than his competition
+1 day extra 52 weeks in a year 24 years, the length of his career = 1248 days more than his competition
 
-=> 1248  days / 365 = **3.42** years
+=> 1248 days / 365 = **3.42** years
 
 So quite literally, he was years ahead of his competition because of building up a simple habit which is swimming on **Sundays!**
 
@@ -112,7 +112,7 @@ If you want to improve at anything in life you have to be disciplined and put co
 
 ## 7 Habits Of Highly Effective People
 
-- Be proactive**
+- **Be proactive**
 
 Dr. Stephen Covey of the 7 habits of effective people says, “I am not a product of my circumstances, I am a product of my decisions.”
 
@@ -136,35 +136,35 @@ Focusing your energy on things you have little or no control over will have you 
 
 My top-tier value is self-love. Before dealing with everything else, I find ways to make myself and my environment better.
 
-- Have the end in mind**
+- **Have the end in mind**
 
 Have a clear vision and mission statement. Create a detailed strategy on how you plan to achieve all your goals.
 
 If you don’t have a clear vision and SMART goals, then you allow circumstances and people to define and have control over you.
 
-- Put first things first**
+- **Put first things first**
 How clear are your priorities? Have you defined your values and principles? What objectives have you set for your goals?
 
 Allow your life to be guided by principles and values and not by external forces. Have a plan to execute your goals, otherwise, you will be reacting to urgencies and unplanned agendas
 
-- Think win-win**
+- **Think win-win**
 Seek mutual benefit in all human interactions. If you want to go fast, go alone, if you want to go far, go together.
 
 The goal is not to go fast and blindly, the goal is to work as a team and everyone wins. The pie is big enough for everyone to have a bite.
 
 Help others achieve their dreams as you aim to achieve yours.
 
-- Seek first to understand, then to be understood**
+- **Seek first to understand, then to be understood**
 Most people listen with the intention to reply and not to understand. Be intentional!
 
 Empathize with others by deeply understanding their needs and do not be quick to add your opinions
 
-- Synergize**
+- **Synergize**
 What you are struggling with, is what someone else is good at. Be open-minded and collaborate with teams if you want to grow.
 
 You will be shocked at how much you can learn from people. Everyone has a different perspective on how they view things. Another person’s perspective might be a better solution to a problem.
 
-- Sharpen the saw**
+- **Sharpen the saw**
 What good will overworking yourself and neglecting other aspects of your life bring?
 
 Your body is like a saw. If you use it without constantly sharpening(relaxing) it, it becomes blunt(burnt-out).
@@ -247,36 +247,36 @@ The response results in a reward. We chase the rewards because they either teach
 
 ## How To Break Bad Habits
 
-- Be aware of your triggers**
+- **Be aware of your triggers**
 Change your environment, it will help you change your habits.
 
 Be aware of triggers that cause bad habits. If you’re addicted to Netflix, you can avoid the sitting room or the entertainment room. If you are addicted to cookies, you can take an alternative route to avoid your bakery.
 
-- Replace/substitute bad habits with good ones**
+- **Replace/substitute bad habits with good ones**
 Plan for failure. Plan what actions you’re going to take if you get tempted to do your bad habit.
 
 You can use the “If-then” strategy. For example, “If my friends ask to buy me fast food, then I will invite them over we make homemade food.”
 
 Other examples of habits you can replace include
 **Netflix Marathons** ====> **Sleep**
-**Fast Food**  =========> **Home-Made Food**
+**Fast Food** =========> **Home-Made Food**
 **Toxic Friends** =======> **Mentors**
 **TV** ===============> **Exercise**
-**Complaining**  =======> **Gratitude**
-**Overthinking**  =======> **Taking Action**
+**Complaining** =======> **Gratitude**
+**Overthinking** =======> **Taking Action**
 **Blame** ============> **Responsibility**
 
-- Find an accountability partner**
+- **Find an accountability partner**
 How many times have you tried to break a bad habit in private? It is so easy to fail right?
 
 For example, if you are trying to break the habit of taking fast foods and no one else knows, you will fall and give yourself an excuse when you get tempted. It is so easy to compromise your desires and thoughts.
 
 When you join hands with another friend, you will fear, “What if my friend finds me taking fast food?” It will push you some steps back
 
-- Surround yourself with people with the same goal as you or people who live the way you’d like to live.**
+- **Surround yourself with people with the same goal as you or people who live the way you’d like to live.**
 It is said that if you surround yourself with 5 billionaires, you will be the 6th. If you surround yourself with 5 beggars, you will be the 6th.
 
-- Use the word “but” to overcome negative self-talk.**
+- **Use the word “but” to overcome negative self-talk.**
 It is so easy to look down upon yourself if you slip or fall.
 
 If you don’t feed your mind with positive thoughts, you might give up easily. Whenever a negative thought clicks, use “but” to replace it with something positive.
@@ -443,4 +443,4 @@ With all that information, I believe you feel the need to self-reflect your curr
 
 I have prepared a [worksheet to make a change](https://docs.google.com/document/d/1ILtiF78bDJ33pq-_fbriTyX_cAiJcRXZrY-zdgk02kM/edit) that will help you.
 
-**COMING SOON: Habit Tracker **
+**COMING SOON: Habit Tracker** 

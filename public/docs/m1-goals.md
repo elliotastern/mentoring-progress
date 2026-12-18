@@ -33,16 +33,16 @@ Goals are the results we want to achieve in life. They can also be defined as th
 
 # The Importance Of Goals
 
-- They give us direction to work towards**.
+- **They give us direction to work towards**.
 Goals provide a clear optimal path to work towards so that we are not living aimlessly.
 
-- Goals lead to growth**
+- **Goals lead to growth**
 Goals help us to progress our growth curve. You learn and keep the momentum of progress
 
-- They help us determine priorities**
+- **They help us determine priorities**
 When you set precise and clear goals and define your objectives, you rarely find yourself in a fix with conflicting priorities. Setting goals and objectives help us to focus on the right things.
 
-- Goals help us measure progress in life**
+- **Goals help us measure progress in life**
 Through constant monitoring and evaluation, we get to know what direction our lives are moving towards. We can determine whether we are making any progress or we are stagnant.
 
 # Areas In Life That Need Goals
@@ -63,16 +63,16 @@ These are the limitations or restrictions you might encounter while working on y
 
 Below are some questions you can ask yourself to figure out your constraints.
 
-- How much **money **will you need to invest in this goal?
-- What **technologies **(Systems) do you need to use for this goal?
-- What **knowledge **(Processes) do you need to learn for this goal?
-- How much **time & energy **(Competing Priorities) could you afford to put into this goal?
+- How much **money** will you need to invest in this goal?
+- What **technologies** (Systems) do you need to use for this goal?
+- What **knowledge** (Processes) do you need to learn for this goal?
+- How much **time & energy** (Competing Priorities) could you afford to put into this goal?
 - What **skills** do I need to acquire?
-- How much **time & energy **(Competing Priorities) could you afford to put into this goal?
+- How much **time & energy** (Competing Priorities) could you afford to put into this goal?
 - What **skills** do I need to acquire?
 - What is the minimum to achieve this goal?
 - What is the maximum to achieve this goal?
-- What am I **not **willing to compromise to achieve this goal?
+- What am I **not** willing to compromise to achieve this goal?
 - Examples
   - Health
   - Spending time with loved ones
@@ -136,7 +136,7 @@ Take time and reflect on your goals and make them so clear that when you explain
 
 ## Measurable
 
-How will you know whether your goals have been met? How will you know you’re on the right track? Can others monitor the purpose of your goals? Indulge Key Performance Indicators** (KPIs)** to help you measure progress at different stages of your goals.
+How will you know whether your goals have been met? How will you know you’re on the right track? Can others monitor the purpose of your goals? Indulge Key Performance Indicators **(KPIs)** to help you measure progress at different stages of your goals.
 
 For example, if your goal is to lose 60 pounds in 3 months, you can divide that into 20 pounds a month. If you step on the weighing scale at the end of month one and you’re not minus 20 pounds, it then indicates that you might not make it to 60 at the end of month 3. Go back to the drawing book and figure out what you’re missing and work on that before moving forward.
 
@@ -170,12 +170,12 @@ When you set the date, this should not be a wish or a hope but a planned step-by
 
 # How To Set Your Goals
 
-- Clarity -** Clearly define your vision, long-term goals, and short-term goals.
-- The Why -** Write them down and write what each means to you. A goal should never be a one-word statement. Be detailed
-- Prioritize - **Rank your goals according to priorities. Which goals are more important and which ones need to be achieved first
-- Break It Down - **Divide each goal into smaller objectives
-- Add Deadlines - **Set timelines for each objective
-- Accountability - **Write down your accountability plan. I.e. how you are going to monitor your goals and at what stages.
+- **Clarity -** Clearly define your vision, long-term goals, and short-term goals.
+- **The Why -** Write them down and write what each means to you. A goal should never be a one-word statement. Be detailed
+- **Prioritize -** Rank your goals according to priorities. Which goals are more important and which ones need to be achieved first
+- **Break It Down -** Divide each goal into smaller objectives
+- **Add Deadlines -** Set timelines for each objective
+- **Accountability -** Write down your accountability plan. I.e. how you are going to monitor your goals and at what stages.
 
 If no goals come to your mind right away, that’s ok, take some time to reflect, then come back to it.
 
@@ -185,16 +185,16 @@ If no goals come to your mind right away, that’s ok, take some time to reflect
 
 ## Increase The Probability Of Success
 
-- Create a vision that **excites **and **energizes** you
-- Remind yourself of your **vision **regularly (Suggestion: The first thing you read/think of when you wake up and go to sleep)
+- Create a vision that **excites** and **energizes** you
+- Remind yourself of your **vision** regularly (Suggestion: The first thing you read/think of when you wake up and go to sleep)
   - Yes, this is cheesy but how badly do you want it?
   - A Vision board is great for this - Tape it to your wall, make it your home screen
-- Develop a system of **accountability **
+- Develop a system of **accountability** 
   - Schedule or plan it
   - Set reminders
   - Tell a friend or loved one the goal date then ask them to keep you accountable
   - Look for a mentor
-- Create an **incentive structure **to generate **positive reinforcement **around your goals
+- Create an **incentive structure** to generate **positive reinforcement** around your goals
   - “If we hit this goal by this date we will go out for shawarma” (PS. Shawarma is always a good idea :) )
   - “If we hit the goal before the deadline then ___ will happen”
 - Find others who have the same/similar vision and **form a group**
@@ -202,22 +202,22 @@ If no goals come to your mind right away, that’s ok, take some time to reflect
 
 ## Decrease Risk Of Failure
 
-- Ensure your goals are **measurable **based on objective/standardized metrics
-- Create an **enabling environment **of people and resources that make it impossible to fail
+- Ensure your goals are **measurable** based on objective/standardized metrics
+- Create an **enabling environment** of people and resources that make it impossible to fail
 - Develop a clear line of sight on **threats** to achieving your goals and **eliminate them**
   - If you know you burn out easily or often push yourself too hard without taking proper care of yourself, make sure you have something in place to remind yourself or help you manage that risk
 - Cultivate the skill set needed to **overcome adversity** (Book recommendation: Outwriting the Devil)
-- Keep moving forward and adapt as you go. Sustaining **momentum **is key
+- Keep moving forward and adapt as you go. Sustaining **momentum** is key
 
 Starting might be a bit hard but if you keep pushing while passionate, you will reach your long-term goal and then eventually your vision.
 
-Professionals say that you should **avoid **setting goals further than 5 years, why?
+Professionals say that you should **avoid** setting goals further than 5 years, why?
 
 This is because the **world changes too fast** and so do you!
 
 What you may want in your 20s you may not want in your 30s and so on, you will change and so will your goals.
 
-The most **efficient **time frame is to set your vision for **5 years,** have a goal for each year, and then break the year down into quarters. How will you achieve Q1?
+The most **efficient** time frame is to set your vision for **5 years,** have a goal for each year, and then break the year down into quarters. How will you achieve Q1?
 
 Don’t get attached to the outcome, get married to the process.
 
@@ -241,4 +241,4 @@ Don’t get attached to the outcome, get married to the process.
 - You will have defined priorities
 - You will easily measure progress in life
 
-**BONUS:**  [Here](https://docs.google.com/document/u/0/d/10qhFD9SdGwPyqfhBdzIj-NgYJiNXPwggJSB1c5kyFBA/edit), you’ll find a worksheet to fill out your SMART Goals.
+**BONUS:** [Here](https://docs.google.com/document/u/0/d/10qhFD9SdGwPyqfhBdzIj-NgYJiNXPwggJSB1c5kyFBA/edit), you’ll find a worksheet to fill out your SMART Goals.

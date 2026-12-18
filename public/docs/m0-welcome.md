@@ -33,7 +33,7 @@ Awesome, let’s get it! 💪
 
 # **Pre-Work:**
 
-- Get [Speechify to read text](https://share.speechify.com/mzrRgpf) then instal**l the **Google Chrome** **extension or** **[Speechify for Chrome](https://chrome.google.com/webstore/detail/speechify-for-chrome/ljflmlehinmoeknoonhibbjpldiijjmm)** t**o listen to the modules while you read them. (I highly suggest)
+- Get [Speechify to read text](https://share.speechify.com/mzrRgpf) then instal**l the** Google Chrome extension or [Speechify for Chrome](https://chrome.google.com/webstore/detail/speechify-for-chrome/ljflmlehinmoeknoonhibbjpldiijjmm) **t**o listen to the modules while you read them. (I highly suggest)
 - Prefer **Slack** for day-to-day updates: short written notes, screenshots, or a quick Zoom when you need to show your screen.
 - Module 0 extra material overview:
 <aside class="ai-clip" data-clip="m0-extra">
