@@ -714,6 +714,72 @@
         .role-picker button { flex: none; font-size: 0.84rem; padding: 0.35rem 0.7rem; }
         .role-picker-hint { display: none; }
       }
+      /* ---- Step check-offs + celebrations ---- */
+      .step-check-card {
+        position: relative; display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap;
+        margin: 1.6rem 0 1.4rem; padding: 0.8rem 1rem;
+        border: 1.5px dashed #a8a29e; border-radius: 14px; background: #fff;
+        font-family: system-ui, sans-serif; transition: background 0.25s, border-color 0.25s;
+      }
+      .step-check-card.is-done { border-style: solid; border-color: #14b8a6; background: #f0fdfa; }
+      .step-check-btn {
+        display: inline-flex; align-items: center; gap: 0.65rem; cursor: pointer;
+        font: inherit; font-size: 0.95rem; text-align: left; color: #1c1917;
+        background: none; border: 0; padding: 0.15rem 0;
+      }
+      .step-check-btn:disabled { cursor: default; color: #78716c; }
+      .step-check-box {
+        flex: none; width: 1.7rem; height: 1.7rem; border-radius: 8px;
+        border: 2px solid #a8a29e; background: #fff; display: grid; place-items: center;
+        transition: background 0.2s, border-color 0.2s, transform 0.2s;
+      }
+      .step-check-btn:hover:not(:disabled) .step-check-box { border-color: #14b8a6; }
+      .step-check-box svg { width: 1.05rem; height: 1.05rem; stroke: #fff; stroke-width: 3.2; fill: none;
+        stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 24; stroke-dashoffset: 24; }
+      .is-done .step-check-box { background: #0d9488; border-color: #0d9488; }
+      .is-done .step-check-box svg { stroke-dashoffset: 0; transition: stroke-dashoffset 0.35s ease 0.05s; }
+      .step-check-kicker { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em;
+        text-transform: uppercase; color: #0f766e; }
+      .step-check-label { display: block; font-weight: 600; }
+      .step-check-msg { margin-left: auto; font-size: 0.88rem; font-weight: 600; color: #0f766e; min-height: 1.2em; }
+      .step-check-msg.is-showing { animation: step-msg-in 0.4s ease both; }
+      .step-check-hint { font-size: 0.85rem; color: #78716c; }
+      .step-check-hint a { color: #0f766e; }
+      @keyframes step-msg-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+      @keyframes step-pop { 0% { transform: scale(1); } 35% { transform: scale(1.28) rotate(-6deg); } 70% { transform: scale(0.94); } 100% { transform: scale(1); } }
+      @keyframes step-wiggle { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-12deg) scale(1.15); } 50% { transform: rotate(10deg) scale(1.15); } 75% { transform: rotate(-4deg); } }
+      @keyframes step-glow { 0% { box-shadow: 0 0 0 0 #14b8a688; } 100% { box-shadow: 0 0 0 18px #14b8a600; } }
+      .fx-pop .step-check-box { animation: step-pop 0.5s ease; }
+      .fx-wiggle .step-check-box { animation: step-wiggle 0.55s ease; }
+      .fx-glow { animation: step-glow 0.7s ease-out; }
+      .step-progress { margin: 0.55rem 0 0; display: flex; align-items: center; gap: 0.6rem;
+        font-size: 0.82rem; color: #44403c; font-weight: 600; }
+      .step-progress-track { flex: 1; max-width: 220px; height: 7px; border-radius: 99px; background: #e7e5e4; overflow: hidden; }
+      .step-progress-track, .step-progress-fill { display: block; }
+      .step-progress-fill { height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, #14b8a6, #0f766e);
+        transition: width 0.5s cubic-bezier(.2,.8,.2,1); }
+      .fx-layer { position: fixed; inset: 0; pointer-events: none; z-index: 50; overflow: hidden; }
+      .fx-bit { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+      .fx-toast {
+        position: fixed; left: 50%; bottom: 1.5rem; z-index: 51; transform: translateX(-50%);
+        max-width: min(92vw, 30rem); padding: 0.85rem 1.15rem; border-radius: 14px;
+        background: #134e4a; color: #fff; font-family: system-ui, sans-serif; text-align: center;
+        box-shadow: 0 14px 40px -12px #0008; animation: toast-in 0.45s cubic-bezier(.2,.9,.3,1.3) both;
+      }
+      .fx-toast strong { display: block; font-size: 1.05rem; margin-bottom: 0.15rem; }
+      .fx-toast span { font-size: 0.9rem; opacity: 0.9; }
+      .fx-toast.is-leaving { animation: toast-out 0.35s ease both; }
+      @keyframes toast-in { from { opacity: 0; transform: translate(-50%, 16px) scale(0.96); } to { opacity: 1; transform: translate(-50%, 0); } }
+      @keyframes toast-out { to { opacity: 0; transform: translate(-50%, 10px); } }
+      @media (max-width: 640px) {
+        .step-check-card { padding: 0.75rem 0.8rem; }
+        .step-check-msg { margin-left: 2.35rem; width: 100%; }
+        .step-progress-track { max-width: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .fx-pop .step-check-box, .fx-wiggle .step-check-box, .fx-glow, .fx-toast, .step-check-msg.is-showing { animation: none; }
+        .step-progress-fill, .is-done .step-check-box svg { transition: none; }
+      }
     </style>
   </head>
   <body>
@@ -2149,6 +2215,11 @@
           if (id === "all") content.removeAttribute("data-role");
           else content.setAttribute("data-role", id);
           for (const b of pills.children) b.setAttribute("aria-pressed", String(b.dataset.role === id));
+          content.dispatchEvent(new CustomEvent("guide-role-change", { detail: { id } }));
+          const active = pills.querySelector('[aria-pressed="true"]');
+          if (active && pills.scrollWidth > pills.clientWidth) {
+            pills.scrollLeft = Math.max(0, active.offsetLeft - pills.offsetLeft - 12);
+          }
           hint.textContent =
             from === "target" ? "Picked from your Job Target. Tap another job type to switch."
             : id === "all" ? "Showing every job type. Pick yours to hide the rest."
@@ -2174,6 +2245,247 @@
         apply(start.id, start.from);
       }
 
+      /* ---------- Step check-offs with variable celebrations ---------- */
+      const STEP_MESSAGES = [
+        "Nice work!", "Another one down.", "Keep that momentum.", "You're on a roll.",
+        "Solid progress.", "That's how projects get built.", "Checked off. Onward!",
+        "Look at you go.", "One step closer to the offer.", "Proof is piling up.",
+      ];
+      const MVP_NAMES = { start: "Setup", mvp1: "MVP 1", mvp2: "MVP 2", mvp3: "MVP 3" };
+      const MVP_LINES = {
+        start: "Project is set up. Time to build.",
+        mvp1: "You have a working end-to-end project. That's real proof for employers.",
+        mvp2: "Your project just leveled up. Add it to LinkedIn and your resume.",
+        mvp3: "Intermediate-level project. Hiring managers notice this.",
+      };
+      const FX_COLORS = ["#14b8a6", "#0f766e", "#f59e0b", "#f43f5e", "#6366f1", "#22c55e", "#facc15"];
+      let last_msg = -1;
+      let last_fx = "";
+
+      function reduced_motion() {
+        return window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      }
+      function pick(list, avoid) {
+        if (list.length < 2) return 0;
+        let i;
+        do { i = Math.floor(Math.random() * list.length); } while (i === avoid);
+        return i;
+      }
+      function fx_layer() {
+        let layer = document.querySelector(".fx-layer");
+        if (!layer) {
+          layer = document.createElement("div");
+          layer.className = "fx-layer";
+          layer.setAttribute("aria-hidden", "true");
+          document.body.appendChild(layer);
+        }
+        return layer;
+      }
+      /** Burst of particles from a point. kind: sparkle | confetti | stars */
+      function fx_burst(x, y, count, kind, spread) {
+        if (reduced_motion() || !Element.prototype.animate) return;
+        const layer = fx_layer();
+        for (let i = 0; i < count; i++) {
+          const bit = document.createElement("span");
+          bit.className = "fx-bit";
+          const color = FX_COLORS[Math.floor(Math.random() * FX_COLORS.length)];
+          if (kind === "stars") {
+            bit.textContent = ["★", "✦", "✧"][i % 3];
+            bit.style.color = color;
+            bit.style.fontSize = 10 + Math.random() * 12 + "px";
+          } else if (kind === "sparkle") {
+            const d = 5 + Math.random() * 6;
+            Object.assign(bit.style, { width: d + "px", height: d + "px", borderRadius: "50%", background: color });
+          } else {
+            Object.assign(bit.style, { width: 6 + Math.random() * 5 + "px", height: 9 + Math.random() * 7 + "px",
+              borderRadius: "2px", background: color });
+          }
+          layer.appendChild(bit);
+          const angle = Math.random() * Math.PI * 2;
+          const dist = spread * (0.45 + Math.random() * 0.75);
+          const dx = Math.cos(angle) * dist;
+          const dy = Math.sin(angle) * dist - (kind === "confetti" ? spread * 0.35 : 0);
+          const fall = kind === "confetti" ? spread * (0.6 + Math.random() * 0.8) : 0;
+          const spin = (Math.random() - 0.5) * 720;
+          const dur = (kind === "confetti" ? 1100 : 650) + Math.random() * 450;
+          bit.animate(
+            [
+              { transform: `translate(${x}px, ${y}px) scale(0.4) rotate(0deg)`, opacity: 1 },
+              { transform: `translate(${x + dx}px, ${y + dy}px) scale(1) rotate(${spin / 2}deg)`, opacity: 1, offset: 0.45 },
+              { transform: `translate(${x + dx * 1.15}px, ${y + dy + fall}px) scale(0.8) rotate(${spin}deg)`, opacity: 0 },
+            ],
+            { duration: dur, easing: "cubic-bezier(.2,.7,.3,1)", fill: "forwards" }
+          ).onfinish = () => bit.remove();
+        }
+      }
+      /** Confetti raining across the whole screen for big milestones. */
+      function fx_rain(count) {
+        if (reduced_motion() || !Element.prototype.animate) return;
+        const layer = fx_layer();
+        const w = window.innerWidth, h = window.innerHeight;
+        for (let i = 0; i < count; i++) {
+          const bit = document.createElement("span");
+          bit.className = "fx-bit";
+          Object.assign(bit.style, { width: 7 + Math.random() * 6 + "px", height: 10 + Math.random() * 8 + "px",
+            borderRadius: "2px", background: FX_COLORS[i % FX_COLORS.length] });
+          layer.appendChild(bit);
+          const x = Math.random() * w;
+          const drift = (Math.random() - 0.5) * 160;
+          bit.animate(
+            [
+              { transform: `translate(${x}px, -30px) rotate(0deg)`, opacity: 1 },
+              { transform: `translate(${x + drift}px, ${h + 30}px) rotate(${(Math.random() - 0.5) * 900}deg)`, opacity: 0.9 },
+            ],
+            { duration: 1700 + Math.random() * 1300, delay: Math.random() * 500, easing: "cubic-bezier(.3,.2,.6,1)", fill: "forwards" }
+          ).onfinish = () => bit.remove();
+        }
+      }
+      function fx_toast(title, line, ms) {
+        document.querySelector(".fx-toast")?.remove();
+        const t = document.createElement("div");
+        t.className = "fx-toast";
+        t.setAttribute("role", "status");
+        t.innerHTML = "<strong></strong><span></span>";
+        t.querySelector("strong").textContent = title;
+        t.querySelector("span").textContent = line;
+        document.body.appendChild(t);
+        setTimeout(() => {
+          t.classList.add("is-leaving");
+          setTimeout(() => t.remove(), 400);
+        }, ms);
+      }
+      /** Small, varied reaction for a single step. */
+      function celebrate_step(card) {
+        const box = card.querySelector(".step-check-box").getBoundingClientRect();
+        const x = box.left + box.width / 2, y = box.top + box.height / 2;
+        const options = ["pop-sparkle", "wiggle-stars", "glow-confetti", "pop-stars", "wiggle-sparkle"].filter((f) => f !== last_fx);
+        const fx = options[Math.floor(Math.random() * options.length)];
+        last_fx = fx;
+        const [motion, particles] = fx.split("-");
+        const cls = "fx-" + motion;
+        card.classList.remove("fx-pop", "fx-wiggle", "fx-glow");
+        void card.offsetWidth;
+        card.classList.add(cls);
+        setTimeout(() => card.classList.remove(cls), 800);
+        fx_burst(x, y, particles === "confetti" ? 18 : 12, particles, particles === "confetti" ? 70 : 48);
+      }
+
+      function mount_step_checks(content, doc_name) {
+        const hosts = Array.from(content.querySelectorAll(".step-check[data-step]"));
+        if (!hosts.length) return;
+        const session = guide_session();
+        const uid = session?.uid || null;
+        const back = document.getElementById("back")?.href || "../";
+        const prefix = "guide_" + doc_name.replace(/\.md$/, "").replace(/[^a-z0-9]+/gi, "_") + "_";
+        const cards = [];
+
+        function checks() {
+          return uid ? guide_load_progress(uid).checks || {} : {};
+        }
+        function current_role() {
+          return content.getAttribute("data-role") || "all";
+        }
+        function applies(card, role) {
+          if (role === "all") return true;
+          let el = card;
+          while (el && el !== content) {
+            const roles = el.getAttribute?.("data-roles");
+            if (roles && !roles.split(/\s+/).includes(role)) return false;
+            el = el.parentElement;
+          }
+          return true;
+        }
+        function counts(role, mvp) {
+          const c = checks();
+          const list = cards.filter((k) => applies(k, role) && (!mvp || k.dataset.mvp === mvp));
+          return { done: list.filter((k) => c[prefix + k.dataset.step]).length, total: list.length };
+        }
+
+        // Progress line inside the job-type bar (or at the top if there is none).
+        const progress_el = document.createElement("div");
+        progress_el.className = "step-progress";
+        progress_el.setAttribute("data-testid", "step-progress");
+        progress_el.innerHTML = '<span class="step-progress-text"></span><span class="step-progress-track"><span class="step-progress-fill"></span></span>';
+        const picker = content.querySelector(".role-picker");
+        if (picker) picker.appendChild(progress_el);
+        else content.querySelector(":scope > h1")?.after(progress_el);
+
+        function paint_progress() {
+          const { done, total } = counts(current_role());
+          progress_el.querySelector(".step-progress-text").textContent = uid
+            ? `${done} of ${total} steps done`
+            : `${total} steps to check off (sign in to track)`;
+          progress_el.querySelector(".step-progress-fill").style.width = total ? (100 * done) / total + "%" : "0";
+        }
+
+        for (const host of hosts) {
+          const card = document.createElement("div");
+          card.className = "step-check-card";
+          for (const a of ["data-step", "data-mvp", "data-roles"]) {
+            if (host.hasAttribute(a)) card.setAttribute(a, host.getAttribute(a));
+          }
+          card.setAttribute("data-testid", "step-check");
+          const label = host.getAttribute("data-label") || "Step done";
+          card.innerHTML =
+            '<button type="button" class="step-check-btn" aria-pressed="false">' +
+            '<span class="step-check-box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>' +
+            '<span><span class="step-check-kicker">Mark done</span><span class="step-check-label"></span></span></button>' +
+            '<span class="step-check-msg" aria-live="polite"></span>';
+          card.querySelector(".step-check-label").textContent = label;
+          const btn = card.querySelector(".step-check-btn");
+          const msg = card.querySelector(".step-check-msg");
+          if (!uid) {
+            btn.disabled = true;
+            msg.className = "step-check-hint";
+            msg.innerHTML = `<a href="${back}">Sign in on Progress</a> to check this off.`;
+          }
+          function paint(done) {
+            card.classList.toggle("is-done", done);
+            btn.setAttribute("aria-pressed", String(done));
+            card.querySelector(".step-check-kicker").textContent = done ? "Done" : "Mark done";
+          }
+          paint(Boolean(checks()[prefix + host.dataset.step]));
+          btn.addEventListener("click", () => {
+            if (!uid) return;
+            const key = prefix + card.dataset.step;
+            const progress = guide_load_progress(uid);
+            const done = !progress.checks?.[key];
+            const role = current_role();
+            const mvp = card.dataset.mvp;
+            const before_mvp = counts(role, mvp);
+            const before_all = counts(role);
+            guide_save_progress(uid, { ...progress, checks: { ...(progress.checks || {}), [key]: done } });
+            paint(done);
+            paint_progress();
+            msg.classList.remove("is-showing");
+            if (!done) { msg.textContent = ""; return; }
+            last_msg = pick(STEP_MESSAGES, last_msg);
+            msg.textContent = STEP_MESSAGES[last_msg];
+            void msg.offsetWidth;
+            msg.classList.add("is-showing");
+            const after_mvp = counts(role, mvp);
+            const after_all = counts(role);
+            const finished_all = after_all.total > 0 && after_all.done === after_all.total && before_all.done < before_all.total;
+            const finished_mvp = after_mvp.total > 0 && after_mvp.done === after_mvp.total && before_mvp.done < before_mvp.total;
+            if (finished_all) {
+              celebrate_step(card);
+              fx_rain(140);
+              fx_toast("Project complete! 🏆", "Every step is checked off. Send it to your mentor and get it on your resume.", 6000);
+            } else if (finished_mvp) {
+              celebrate_step(card);
+              fx_rain(mvp === "start" ? 40 : 80);
+              fx_toast(`${MVP_NAMES[mvp] || "Section"} complete! 🎉`, MVP_LINES[mvp] || "Great work.", 4500);
+            } else {
+              celebrate_step(card);
+            }
+          });
+          host.replaceWith(card);
+          cards.push(card);
+        }
+        content.addEventListener("guide-role-change", paint_progress);
+        paint_progress();
+      }
+
       fetch(doc)
         .then((r) => {
           if (!r.ok) throw new Error("Could not load " + doc);
@@ -2186,6 +2498,7 @@
           apply_html_heading_ids(content, heading_ids);
           mount_job_target(content);
           mount_role_selector(content);
+          mount_step_checks(content, doc);
           mount_company_fit_writein(content);
           document.title = document.querySelector("article h1")?.textContent || doc;
           scroll_to_hash();

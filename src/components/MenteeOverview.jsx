@@ -119,6 +119,15 @@ export function MenteeOverviewView({ progress, on_close }) {
               </li>
             ))}
           </ul>
+          <Row
+            label="Project steps"
+            value={
+              ov.project_steps.done || ov.project_steps.total
+                ? `${ov.project_steps.done} of ${ov.project_steps.total} done` +
+                  (ov.project_steps.next ? ` · next: ${ov.project_steps.next}` : " · all done")
+                : "—"
+            }
+          />
         </section>
 
         <section className="mentee-ov-section mentee-ov-span">

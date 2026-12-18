@@ -3,6 +3,7 @@
  */
 import { STAGE_PATH } from "../data/stages.js";
 import { FOUNDATIONS } from "../data/foundations.js";
+import { project_step_summary } from "../data/projectSteps.js";
 import { stage_pass_status, highest_unlocked, stage_by_id } from "./gates.js";
 import {
   selected_role_tracks,
@@ -147,6 +148,7 @@ export function build_mentee_overview(progress) {
     },
     portfolio: portfolio_rows(checks),
     modules: module_rows(progress),
+    project_steps: project_step_summary(checks, tracks),
     search: {
       stage: path_short,
       stage_title: current_stage?.title || `Stage ${current_id}`,

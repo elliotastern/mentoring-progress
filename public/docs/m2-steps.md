@@ -19,9 +19,13 @@ While these steps can seem tedious, they are essential we do them fully:
 - **Readme first** - It takes 12 seconds to make a first impression, this will be the first thing recruiters and hiring managers see, and they might not even see your code
 - **Always MVP**
 - **If you don’t have data, you don't have a project**
+
 ## Use the cookie cutter structure from GitHub ([00 - Coding- Cookiecutter Data-Science Project Structure](https://docs.google.com/document/d/1PGYcNkDchiy_piS0xwT7wsf1GORUsUR3Rkii8vbc_UE/edit#heading=h.c9pbecihgfr2))
 
 ## Invite elliotastern to the project on GitHub
+
+<div class="step-check" data-step="setup" data-mvp="start" data-label="Repo set up from cookiecutter and elliotastern invited"></div>
+
 
 # MVPs
 
@@ -43,6 +47,9 @@ When you start, the goal is to quickly investigate to see if the data will work 
   - Author
   - Data sources
   - Dependencies Section
+
+<div class="step-check" data-step="quick" data-mvp="start" data-label="Quick n dirty look at the data"></div>
+
 # Intro
 
 For your project, we will use a previous mentee’s project as our example project *to help guide you:
@@ -100,6 +107,9 @@ Downloaded from the site: [https://open-kitchenergis.opendata.arcgis.com/dataset
 **Example Project (Bachelorette) finding a dataset on Kaggle:**
 [DA Bachelorette: 1 Get Data](https://docs.google.com/document/d/1EVHnysrMk34QMEYl_rXC87uSW0aKGrLbZB0z3AXJsko/edit?usp=sharing)
 
+<div class="step-check" data-step="mvp1_collect" data-mvp="mvp1" data-label="MVP 1 · Step 1: Data collected"></div>
+
+
 ## Step 2: Data Cleaning (~ 1-2 weeks)
 
 **Description:** Data cleaning is cleaning our data to be easily analyzed, graphed, modeled, or any other calculation we wish to do.
@@ -128,6 +138,7 @@ Here are each of the steps to clean your data:
 
 **Step 2.1:** 
 - [The Ultimate Guide to Data Cleaning in SQL | Acho](https://acho.io/blogs/the-ultimate-guide-to-data-cleaning-in-sql)
+
 ### **Python Steps:**
 
 **Step 2.1:** Reshape data (if the data is the wrong shape)
@@ -137,12 +148,14 @@ Here are each of the steps to clean your data:
 - [Reshaping Data with pandas Course | DataCamp](https://www.datacamp.com/courses/reshaping-data-with-pandas) (Paid)
 - **Transpose (flip a dataframe)**
 - [Pandas DataFrame transpose() Method: Swap Rows and Columns](https://www.geeksforgeeks.org/python-pandas-dataframe-transpose/)
+
 **Step 2.2:** Join the data (if there is more than 1 data frame)
 - [01 Data Cleaning- Steps for Joining Data](https://docs.google.com/document/d/1u8oXkX6Q_mTAJWzwqLZrigBp693RGLSwkzmOB591bZg/edit?usp=sharing)
 - [Python Article](https://realpython.com/pandas-merge-join-and-concat/)
 - [Joining DataFrames in pandas Tutorial | DataCamp](https://www.datacamp.com/tutorial/joining-dataframes-pandas)
 - [Python | Pandas Merging, Joining, and Concatenating - GeeksforGeeks](https://www.geeksforgeeks.org/python-pandas-merging-joining-and-concatenating/)
 - [Datacamp Python Data Joining Course (Paid)](https://www.datacamp.com/courses/joining-data-with-pandas?utm_source=google&utm_medium=paid_search&utm_campaignid=1565261270&utm_adgroupid=151092705311&utm_device=c&utm_keyword=&utm_matchtype=&utm_network=g&utm_adpostion=&utm_creative=661435091895&utm_targetid=dsa-2220136287253&utm_loc_interest_ms=&utm_loc_physical_ms=9032829&utm_content=dsa~generic~courses~python&utm_campaign=220808_1-sea~dsa~generic_2-b2c_3-us_4-prc_5-na_6-na_7-le_8-pdsh-go_9-na_10-na_11-na&gad_source=1&gclid=Cj0KCQiA5-uuBhDzARIsAAa21T9L2zb16NvSElytQJy2aF0JxBg-246-mtINfKQYfdxgVIwDeDVcyfYaAihPEALw_wcB)
+
 **Step 2.3:** Clean Missing Values
 - [02 - Data Cleaning- Dealing with Missing Values](https://docs.google.com/document/d/1yS_cPmbbSnKZ_WssGEmAH96niZHUPZsZPpGBBACd2q0/edit)
 - **Example Project (Water Main Break)** Data Cleaning Missing Values
@@ -151,6 +164,7 @@ Here are each of the steps to clean your data:
 - **Example Project (Bachelorette)** Data Cleaning Missing Values
   - [Notebook Breakdown Link](https://docs.google.com/document/d/12OTEORaK5HzcHiqxjtTJQWs1W6mhwrI9gvx9DS7xItk/edit?usp=sharing)
   - [Notebook Link](https://github.com/vlventure/Bachelor_Contestants/blob/main/Bachelor_Data_Final_2021.ipynb)
+
 **Step 2.4:** Cleaning Formats (dates, encoding, trailing, and leading spaces)
 - [Clean Formats Tutorial](https://www.w3schools.com/python/pandas/pandas_cleaning_wrong_format.asp)
 - **Example Project (Water Main Breaks):**
@@ -159,13 +173,16 @@ Here are each of the steps to clean your data:
 - **Example Project (Bachelorette)** Data Cleaning Missing Values
   - [Notebook Breakdown Link](https://docs.google.com/document/d/1-rccnr1XcjRL1iZXUrkFbeMfnP5Aa5T6dPXAxWU7nXk/edit?usp=sharing)
   - [Notebook Link](https://github.com/vlventure/Bachelor_Contestants/blob/main/Bachelor_Data_Final_2021.ipynb)
+
 **Step 2.5:** Clean Duplicate Values (if any exist)
 - [Removing Duplicates Tutorial](https://www.w3schools.com/python/pandas/pandas_cleaning_duplicates.asp)
+
 **Step 2.6:** Standardizing, Normalizing (not necessary for all projects)
 - [Normalization, Standardization Tutorial](https://www.geeksforgeeks.org/ml-feature-scaling-part-2/)
 - **Example Project (Water Main Breaks):**
   - [Notebook Breakdown Link](https://docs.google.com/document/d/1jTQM5avm-CA6hF9Vl-tUGnVX7mHRPPf72GPZ5Z1IqlU/edit?usp=sharing)
   - [Notebook Link](https://github.com/js3lliott/water-main-break-prediction-KW/blob/main/notebooks/03_feature_eng_preprocessing.ipynb)
+
 **Step 2.7:** 1-Hot Encoding
 - [One Hot Encoding Tutorial](https://www.geeksforgeeks.org/ml-one-hot-encoding-of-datasets-in-python/)
 - **Example Project (Water Main Breaks):**
@@ -182,6 +199,9 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
 - Store in a local db (NoSQL or SQL)
 
 </div>
+
+<div class="step-check" data-step="mvp1_clean" data-mvp="mvp1" data-label="MVP 1 · Step 2: Data cleaned"></div>
+
 
 ---
 
@@ -223,6 +243,9 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
 
 </div>
 
+<div class="step-check" data-step="mvp1_eda" data-mvp="mvp1" data-label="MVP 1 · Step 3: EDA done"></div>
+
+
 ---
 
 ## Step 4: Model Building (~ 3 weeks)
@@ -246,19 +269,25 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
 - **Example Project (Water Main Breaks):**
   - [Notebook Breakdown Link](https://docs.google.com/document/d/1tUkqhRt_aFHmbb2ktBInubPXZ_gmZUdS2IxkfnycHLU/edit)
   - [Notebook Link](https://github.com/js3lliott/water-main-break-prediction-KW/blob/main/notebooks/03_feature_eng_preprocessing.ipynb)
+
 **Step 4.2**: Feature and Target Variable Selection (~ 0-1 week)
 - Read this tutorial for an introduction to feature selection: [Feature Selection Techniques Tutorial](https://www.analyticsvidhya.com/blog/2020/10/feature-selection-techniques-in-machine-learning/)
 - [How to pick your Target Variables?](https://docs.google.com/document/d/1lxiMNyamAOE69GSBZb1A6RBwhdWq4JDv5GnO2Zb_h8I/edit)
+
 **Step 4.3:** Pick 3 Algorithms, Create 1 Null Model and do Model Evaluation (~ 1-2 weeks)
 - Guide for choosing your 3 algorithms as well as how to run the algorithms and compare results:
 - [BONUS: Model Evaluation Metrics](https://docs.google.com/document/d/11KpMu8ggR2oQxt_O7fgqsP5foiROq8Hit9ro0pbKSOw/edit?usp=sharing)
 - **Example Project (Water Main Breaks):**
   - [Notebook Breakdown Link](https://docs.google.com/document/d/1tUkqhRt_aFHmbb2ktBInubPXZ_gmZUdS2IxkfnycHLU/edit)
   - [Notebook Link](https://github.com/js3lliott/water-main-break-prediction-KW/blob/main/notebooks/05_baseline_model.ipynb)
+
 **Step 4.4**: Hyper-Parameter Tuning (~ 0-1 weeks)
 - Tune the most accurate of the 3 algorithms as described in this [Tuning Tutorial](https://www.analyticsvidhya.com/blog/2022/02/a-comprehensive-guide-on-hyperparameter-tuning-and-its-techniques/)
 
 </div>
+
+<div class="step-check" data-step="mvp1_model" data-mvp="mvp1" data-label="MVP 1 · Step 4: Model built" data-roles="ds mle"></div>
+
 
 ---
 
@@ -275,10 +304,14 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
 **Directions:**
 **Step 5.1 :** Create an Updating Dashboard
 - Follow this guide:  [BONUS: Creating an Updating Dashboard](https://docs.google.com/document/d/1LF0Kce_i23ayRgQEkgoI-RW__EaYudcLP_RhgfYGYTw/edit?usp=sharing)
+
 **Step 5.2:** Conclusions and Documentation (~ 1 week)
 - Create documentation, create your Github, post on a website [05 - How To Maximize Portfolio - Checklist](https://docs.google.com/document/d/1f83bDSRjLRDBPOyFt_3XsG1glgR05Qt1VwFx9L9ke84/edit#heading=h.s1j4hxx1s59)
 
 </div>
+
+<div class="step-check" data-step="mvp1_deploy" data-mvp="mvp1" data-label="MVP 1 · Step 5: Model deployed and documented" data-roles="ds mle"></div>
+
 
 ---
 
@@ -292,6 +325,7 @@ For more practice, check out [Datacamp Data Cleaning Paid Course](https://app.da
 
 - If you are already using web scraping, you are done with this step
 - If you are already using an API, you are done with this step
+
 If you don’t have web scraping or an API, do 1 of the following:
 - Add your data to a database
   - Move your data frame to a local database (popular databases for data science include SQLite, PostgreSQL, and MySQL)
@@ -309,6 +343,9 @@ If you don’t have web scraping or an API, do 1 of the following:
 - Nothing extra for your role in this step.
 
 </div>
+
+<div class="step-check" data-step="mvp2_collect" data-mvp="mvp2" data-label="MVP 2 · Step 1: Data collection leveled up" data-roles="da"></div>
+
 
 ## Step 2: Implementation
 
@@ -336,6 +373,9 @@ If you don’t have web scraping or an API, do 1 of the following:
 
 </div>
 
+<div class="step-check" data-step="mvp2_impl" data-mvp="mvp2" data-label="MVP 2 · Step 2: Implementation done" data-roles="de ds mle"></div>
+
+
 ## Step 3: Deployment
 
 <div class="role-block" data-roles="mle">
@@ -353,6 +393,9 @@ If you don’t have web scraping or an API, do 1 of the following:
 
 </div>
 
+<div class="step-check" data-step="mvp2_deploy" data-mvp="mvp2" data-label="MVP 2 · Step 3: Containerized" data-roles="mle"></div>
+
+
 ## Step 4: Marketing & UX Progression
 
 Linkedin Feature Section:
@@ -363,6 +406,9 @@ Linkedin Feature Section:
 - Short README overview (talk through the whole project in writing)
 - Add the link to the project's GitHub or website
 - (Optional - recommended) Create a post about it, a great example is an **Example by** [Mireille Nehme](https://www.linkedin.com/in/mireille-nehme?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAtt7eIBAtbgajMhZBXw195zNPJBECaVRZU&lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3BaQFbOIRhQ6evEAY3oVebkQ%3D%3D) ([View Post Here](https://www.linkedin.com/posts/mireille-nehme_careerdevelopment-datascience-dataanalysis-activity-7090684832908804096-vegn?utm_source=share&utm_medium=member_desktop)) - You can learn more information about connect in [module 3 Content Creation doc](https://docs.google.com/document/d/1Ni3wlGlOfnjbH9es_mQ1uvRDMbulZdy96LPJto41YXw/edit?usp=sharing)
+
+<div class="step-check" data-step="mvp2_market" data-mvp="mvp2" data-label="MVP 2 · Step 4: Shared on LinkedIn and resume"></div>
+
 
 ---
 
@@ -387,6 +433,9 @@ Linkedin Feature Section:
 
 </div>
 
+<div class="step-check" data-step="mvp3_collect" data-mvp="mvp3" data-label="MVP 3 · Step 1: Data collection & storage done"></div>
+
+
 ## Step 2: Implementation
 
 <div class="role-block" data-roles="de mle">
@@ -408,6 +457,9 @@ Linkedin Feature Section:
 - Nothing extra for your role in this step.
 
 </div>
+
+<div class="step-check" data-step="mvp3_impl" data-mvp="mvp3" data-label="MVP 3 · Step 2: Implementation done" data-roles="de mle"></div>
+
 
 ## Step 3: Deployment
 
@@ -447,11 +499,17 @@ Linkedin Feature Section:
 
 </div>
 
+<div class="step-check" data-step="mvp3_deploy" data-mvp="mvp3" data-label="MVP 3 · Step 3: Deployment done" data-roles="da ds mle"></div>
+
+
 ## Step 4: Marketing & UX Progression
 
 - LinkedIn Post/content
 - Website/hosted
 - Business Report - [View this lesson](https://docs.google.com/document/d/14AIKrhb7kVAzQePrRKOCcgm92hx4oiIUHwQOCY_vXcE/edit?usp=sharing) to create one
+
+<div class="step-check" data-step="mvp3_market" data-mvp="mvp3" data-label="MVP 3 · Step 4: Post, website and business report"></div>
+
 
 ---
 
