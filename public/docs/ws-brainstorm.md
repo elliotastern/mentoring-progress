@@ -1,4 +1,4 @@
-**Next Position Brainstorming**
+# Next Position Brainstorming
 
 **Fill this in the [Progress app](https://elliotastern.github.io/mentoring-progress/)** (autosaves). Write company names in [Company Fit](https://elliotastern.github.io/mentoring-progress/?ws=company-fit). This sheet no longer edits the list. Use this page only if you need a Drive/print copy.
 

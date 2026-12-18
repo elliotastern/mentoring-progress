@@ -1,4 +1,4 @@
-**Module 1 Overview**
+# Module 1 Overview
 
 **Pre-Work:** 
 - Start with the written Module 1 overview and worksheets below (read docs and worksheets together).

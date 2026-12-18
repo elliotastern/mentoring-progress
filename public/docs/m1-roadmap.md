@@ -1,4 +1,4 @@
-**Roadmap To Data Science Assessment Checklist**
+# Roadmap To Data Science Assessment Checklist
 
 **This image reminds you of what is important in being a data scientist. Yes, you need to know some maths, stats, and computer science but it is also essential to have domain/business knowledge. The list below can vary from position to position. View this list as a high-level skill wishlist.**
 

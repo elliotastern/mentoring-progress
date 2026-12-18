@@ -1,4 +1,4 @@
-**Data-Related Project Planning - Exercise**
+# Data-Related Project Planning - Exercise
 
 **Please save a copy and write on it in the shared Google Drive folder of your name provided by your mentor. You can do this by file > Make a copy then choose where to save it.**
 

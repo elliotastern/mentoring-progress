@@ -1,4 +1,4 @@
-**Module 3 - Portfolio Optimization Overview**
+# Module 3 - Portfolio Optimization Overview
 
 ## Pre-Work:
 
