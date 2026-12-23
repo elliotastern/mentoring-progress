@@ -16,6 +16,7 @@ import { ProgressReport } from "./ProgressReport.jsx";
 import { JobTargetFoldTitle, RoleFitFields, RoleFitPanel } from "./RoleFitPanel.jsx";
 import { CompanyListFields } from "./CompanyListFields.jsx";
 import { FoldSection } from "./FoldSection.jsx";
+import { BonusFreelance } from "./BonusFreelance.jsx";
 import { TipText } from "./Tip.jsx";
 import { worksheet_by_id } from "../data/worksheets.js";
 import {
@@ -1240,6 +1241,7 @@ export function ChecklistApp({
           />
         ))}
       </section>
+      <BonusFreelance progress={p} on_change={patch} doc_url={doc_url} />
     </div>
   );
 }
