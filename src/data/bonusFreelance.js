@@ -2,7 +2,8 @@
  * Optional Bonus Module: Freelancing.
  *
  * Deliberately NOT part of MODULES / FOUNDATIONS / STAGES. Ticks are saved in
- * progress.bonus_freelance (never progress.checks) so they cannot change module
+ * progress.bonus_freelance and write-ins in progress.bonus_freelance_notes
+ * (never progress.checks / answers) so they cannot change module
  * scores, the Progress report, unlocks, or wipe detection.
  */
 const GUIDE = "docs/view.html?doc=bonus-freelance.md";
@@ -19,6 +20,14 @@ export const BONUS_FREELANCE = {
   guides: [
     { href: GUIDE, label: "How To Freelance" },
     { href: "docs/view.html?doc=bonus-freelance-plan.md", label: "9-Week Plan" },
+  ],
+  /** Write-ins. Ids match the step item they tick and the
+   *  <div class="bonus-line" data-note="..."> markers in bonus-freelance.md. */
+  notes_title: "My freelance plan",
+  notes: [
+    { id: "why", label: "Why I want to freelance", placeholder: "e.g. I want extra income and more flexible hours" },
+    { id: "niche", label: "My niche", placeholder: "e.g. Analytics for marketing teams" },
+    { id: "pitch", label: "My pitch", placeholder: "e.g. I help small shops get more sales by building simple dashboards" },
   ],
   steps: [
     {

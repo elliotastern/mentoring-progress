@@ -23,7 +23,7 @@ An optional side path. Your main job search (Modules 0-4) comes first. Put more 
 - **More than one income:** you can do SQL for one company and machine learning for another.
 - **Lower costs:** no commute, office clothes or bought lunches.
 
-**Do this:** write one line on why freelancing matters to you.
+<div class="bonus-line" data-note="why" data-label="Your turn: why do you want to freelance?" data-placeholder="e.g. I want extra income and more flexible hours"></div>
 
 # What Clients Pay For
 
@@ -59,7 +59,11 @@ Examples:
 - Computer vision (working with images) for gyms
 - Computer vision in general
 
+<div class="bonus-line" data-note="niche" data-label="Your turn: what is your niche?" data-placeholder="e.g. Analytics for marketing teams"></div>
+
 Then finish this sentence: "I help **[who]** get **[result]** by **[what I do]**."
+
+<div class="bonus-line" data-note="pitch" data-label="Your turn: what is your pitch?" data-placeholder="e.g. I help small shops get more sales by building simple dashboards"></div>
 
 ## Templated Product
 

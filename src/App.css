@@ -3525,6 +3525,37 @@ a.role-gap-link:hover {
   margin: 0.5rem 0;
 }
 
+.bonus-notes {
+  margin: 0.75rem 0 1rem;
+  padding: 0.7rem 0.9rem 0.2rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--band);
+}
+
+.bonus-notes h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.bonus-notes .answer-field {
+  margin: 0.55rem 0;
+  font-weight: 600;
+}
+
+.bonus-notes textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+  resize: vertical;
+}
+
 .bonus-count {
   display: flex;
   align-items: center;

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { BONUS_FREELANCE, GIG_IDEAS, bonus_freelance_stats } from "../data/bonusFreelance.js";
 import { ROLE_TRACKS, selected_role_tracks } from "../lib/roleFit.js";
 import { FoldSection } from "./FoldSection.jsx";
@@ -35,10 +35,12 @@ function BonusList({ items, ticks, on_toggle, doc_url }) {
   );
 }
 
-/** Optional module. Reads and writes progress.bonus_freelance only. */
+/** Optional module. Reads and writes progress.bonus_freelance and bonus_freelance_notes only. */
 export function BonusFreelance({ progress, on_change, doc_url }) {
   const [cheer, set_cheer] = useState(null);
   const ticks = progress.bonus_freelance || {};
+  const notes = progress.bonus_freelance_notes || {};
+  const text_on_focus = useRef("");
   const { done, total } = bonus_freelance_stats(ticks);
   const all_done = done === total;
   const tracks = selected_role_tracks(progress.answers || {}).filter((id) => GIG_IDEAS[id]);
@@ -66,6 +68,11 @@ export function BonusFreelance({ progress, on_change, doc_url }) {
     );
   }
 
+  /** Finishing a write-in ticks its step; it never unticks one. */
+  function finish_note(id, text) {
+    if (text.trim() && text !== text_on_focus.current && !ticks[id]) toggle(id, true);
+  }
+
   function new_client() {
     const next = { ...ticks };
     for (const item of BONUS_FREELANCE.client_items) next[item.id] = false;
@@ -90,6 +97,27 @@ export function BonusFreelance({ progress, on_change, doc_url }) {
             </a>
           ))}
         </p>
+        <div className="bonus-notes" data-testid="bonus-notes">
+          <h3>{BONUS_FREELANCE.notes_title}</h3>
+          {BONUS_FREELANCE.notes.map((note) => (
+            <label key={note.id} className="answer-field">
+              <span>{note.label}</span>
+              <textarea
+                rows={2}
+                data-note={note.id}
+                value={notes[note.id] || ""}
+                placeholder={note.placeholder}
+                onFocus={(e) => {
+                  text_on_focus.current = e.target.value;
+                }}
+                onChange={(e) =>
+                  on_change({ bonus_freelance_notes: { ...notes, [note.id]: e.target.value } })
+                }
+                onBlur={(e) => finish_note(note.id, e.target.value)}
+              />
+            </label>
+          ))}
+        </div>
         <div className="bonus-count">
           <span data-testid="bonus-count">
             {done} of {total} done

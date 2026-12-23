@@ -721,6 +721,16 @@
         border: 1.5px dashed #a8a29e; border-radius: 14px; background: #fff;
         font-family: system-ui, sans-serif; transition: background 0.25s, border-color 0.25s;
       }
+      .bonus-line-card {
+        margin: 1.4rem 0; padding: 0.8rem 1rem; border: 1.5px dashed #a8a29e; border-radius: 14px;
+        background: #fff; font-family: system-ui, sans-serif; font-size: 0.95rem;
+      }
+      .bonus-line-card label { display: block; font-weight: 600; }
+      .bonus-line-card textarea {
+        display: block; width: 100%; box-sizing: border-box; margin-top: 0.45rem; padding: 0.5rem 0.65rem;
+        border: 1px solid #d6d3d1; border-radius: 8px; font: inherit; font-weight: 400; resize: vertical;
+      }
+      .bonus-line-status { margin-top: 0.35rem; min-height: 1.2em; font-size: 0.82rem; color: #57534e; }
       .step-check-card.is-done { border-style: solid; border-color: #14b8a6; background: #f0fdfa; }
       .step-check-btn {
         display: inline-flex; align-items: center; gap: 0.65rem; cursor: pointer;
@@ -2486,6 +2496,64 @@
         paint_progress();
       }
 
+      /** Write-in lines for the Freelancing Bonus Module. Same data as "My freelance plan" on Progress. */
+      function mount_bonus_lines(content) {
+        const hosts = Array.from(content.querySelectorAll(".bonus-line[data-note]"));
+        if (!hosts.length) return;
+        const uid = guide_session()?.uid || null;
+        const fields = [];
+        for (const host of hosts) {
+          const id = host.dataset.note;
+          const card = document.createElement("div");
+          card.className = "bonus-line-card";
+          card.innerHTML = '<label><span></span><textarea rows="2"></textarea></label><div class="bonus-line-status" role="status"></div>';
+          card.querySelector("span").textContent = host.dataset.label || "Your answer";
+          const box = card.querySelector("textarea");
+          const status = card.querySelector(".bonus-line-status");
+          box.placeholder = host.dataset.placeholder || "";
+          box.setAttribute("data-note", id);
+          if (uid) {
+            box.value = guide_load_progress(uid).bonus_freelance_notes?.[id] || "";
+            status.textContent = "Saves as you type. You can also edit it in the Bonus Module.";
+            box.addEventListener("input", () => {
+              const progress = guide_load_progress(uid);
+              guide_save_progress(uid, {
+                ...progress,
+                bonus_freelance_notes: { ...(progress.bonus_freelance_notes || {}), [id]: box.value },
+              });
+              status.textContent = "Saved to your Bonus Module.";
+            });
+            // Finished writing: tick the matching checklist step.
+            box.addEventListener("change", () => {
+              const progress = guide_load_progress(uid);
+              if (!box.value.trim() || progress.bonus_freelance?.[id]) return;
+              guide_save_progress(uid, {
+                ...progress,
+                bonus_freelance: { ...(progress.bonus_freelance || {}), [id]: true },
+              });
+              status.textContent = "Saved and checked off. Nice work!";
+            });
+          } else {
+            box.disabled = true;
+            const link = document.createElement("a");
+            link.href = home_href;
+            link.textContent = "Sign in on Progress";
+            status.append(link, " to write and save this.");
+          }
+          host.replaceWith(card);
+          fields.push({ id, box });
+        }
+        if (!uid) return;
+        // Keep up with edits made in the Bonus Module in another tab.
+        window.addEventListener("storage", (e) => {
+          if (e.key !== guide_progress_prefix() + uid) return;
+          const notes = guide_load_progress(uid).bonus_freelance_notes || {};
+          for (const { id, box } of fields) {
+            if (box !== document.activeElement || !document.hasFocus()) box.value = notes[id] || "";
+          }
+        });
+      }
+
       fetch(doc)
         .then((r) => {
           if (!r.ok) throw new Error("Could not load " + doc);
@@ -2499,6 +2567,7 @@
           mount_job_target(content);
           mount_role_selector(content);
           mount_step_checks(content, doc);
+          mount_bonus_lines(content);
           mount_company_fit_writein(content);
           document.title = document.querySelector("article h1")?.textContent || doc;
           scroll_to_hash();

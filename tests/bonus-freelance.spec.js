@@ -79,6 +79,42 @@ test.describe("bonus module: freelancing", () => {
     }
   });
 
+  test("write-ins sync between the guide and the module, and never change progress", async ({ page, context }) => {
+    const bonus = await open_bonus(page);
+    const before_scores = await scores(page);
+    const before = await saved(page);
+
+    const guide = await context.newPage();
+    await guide.goto(`${BASE}/docs/view.html?doc=bonus-freelance.md#why-freelance`, { waitUntil: "networkidle" });
+    await expect(guide.locator("textarea[data-note]")).toHaveCount(3);
+    await guide.locator('textarea[data-note="why"]').fill("More freedom");
+    await guide.locator('textarea[data-note="why"]').blur();
+
+    // Guide -> open Progress tab, live
+    await expect(bonus.locator('textarea[data-note="why"]')).toHaveValue("More freedom");
+    await expect(bonus.locator('[data-bonus-id="why"] input')).toBeChecked();
+
+    // Progress tab -> open guide, live
+    await bonus.locator('textarea[data-note="why"]').fill("More freedom and income");
+    await bonus.locator('textarea[data-note="niche"]').fill("Sports analytics");
+    await bonus.locator('textarea[data-note="niche"]').blur();
+    await expect(bonus.locator('[data-bonus-id="niche"] input')).toBeChecked();
+    await expect(guide.locator('textarea[data-note="why"]')).toHaveValue("More freedom and income");
+    await expect(guide.locator('textarea[data-note="niche"]')).toHaveValue("Sports analytics");
+
+    await page.reload({ waitUntil: "networkidle" });
+    await expect(bonus.locator('textarea[data-note="why"]')).toHaveValue("More freedom and income");
+    expect(await scores(page)).toEqual(before_scores);
+    const after = await saved(page);
+    expect(after.checks).toEqual(before.checks);
+    expect(after.answers).toEqual(before.answers);
+
+    // Clearing a line stays cleared
+    await bonus.locator('textarea[data-note="niche"]').fill("");
+    await page.reload({ waitUntil: "networkidle" });
+    await expect(bonus.locator('textarea[data-note="niche"]')).toHaveValue("");
+  });
+
   test("fits a phone screen", async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await open_bonus(page);
