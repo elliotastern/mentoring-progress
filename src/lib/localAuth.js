@@ -52,6 +52,13 @@ export const SEEDED_USERS = [
     salt: "seed_salt_Simon_v1",
     role: "mentee",
   },
+  {
+    username: "Tommaso",
+    displayName: "Tommaso",
+    password: "jig7*gnfier",
+    salt: "seed_salt_Tommaso_v1",
+    role: "mentee",
+  },
 ];
 
 /** Default mentee for localhost auto sign-in and Playwright. Always Elliot unless user says otherwise. */
